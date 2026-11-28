@@ -1,6 +1,16 @@
 {
- "updated": "2026-11-28T21:47:54.830Z",
+ "updated": "2026-11-28T22:57:55.251Z",
  "news": [
+  {
+   "cat": "FOX SPORTS",
+   "title": "World Cup question Matildas must answer; Kerr intrigue explained — Talking Pts",
+   "iso": "2026-11-28T22:13:28.000Z",
+   "link": "https://www.foxsports.com.au/en-AU/news/football/matildas-2026-australia-defeats-colombia-score-result-match-report-talking-points-latest-football-news/13li5ucmrz2vy17v90076v8ar3",
+   "lede": "The Matildas might’ve started their final six-game push towards next year’s FIFA Women’s World Cup with a 3-1 victory over world number 19 Colombia in Canberra, but you get the sense the learnings were more important than the result for coach Joe Montemurro. On the surface, victory against a side of the calibre of Colombia, who are better than their ranking suggests, should be cause for celebration, but Montemurro knows he only has so much time to ensure all the wrinkles are ironed out of the game plan before the biggest tournament in the game gets underway. It is these things that concerned his thoughts most of all after full-time. Watch live coverage of UEFA Women's Champions League football on Kayo Sports | Get Kayo now > The Matildas could’ve been 2-1 up or easily 3-1 down at half-time.",
+   "image": "https://images.daznservices.com/di/library/foxtel_news/1/a5/matildas-talking-points_1t5uvjas230hq1wu1ifrcwl42b.jpg?t=683619858",
+   "emoji": "⚽",
+   "bg": "#1d6f42"
+  },
   {
    "cat": "CARIBBEAN NATIONAL WEEKLY",
    "title": "Samuda salutes Reggae Girlz’ historic World Cup-Olympic double",
@@ -8,8 +18,8 @@
    "link": "https://www.caribbeannationalweekly.com/posts/samuda-salutes-reggae-girlz-historic-world-cup-olympic-double",
    "lede": "Jamaica Olympic Association (JOA) President Christopher Samuda has described the Reggae Girlz’ qualification for the 2028 Los Angeles Olympic Games and the 2027 FIFA Women’s World Cup in Brazil as a landmark achievement that captures the spirit, resilience and unity of the Jamaican people. The national women’s football team has secured its third consecutive World Cup appearance while also breaking new ground by qualifying for its first Olympic Games, prompting Samuda to salute the players and their wider support network for delivering a moment of immense national significance. He said the accomplishment extended beyond sporting success, reflecting the values at the heart of the Olympic movement and the determination required to excel at the highest level.",
    "image": "https://mspuvrxvxla8izul.public.blob.vercel-storage.com/Christopher-samuda-joa-caribbean-games-scaled-5-1200x630.jpg",
-   "emoji": "⚽",
-   "bg": "#1d6f42"
+   "emoji": "🏆",
+   "bg": "#3a2d6b"
   },
   {
    "cat": "CARIBBEAN NATIONAL WEEKLY",
@@ -18,18 +28,38 @@
    "link": "https://www.caribbeannationalweekly.com/posts/girlz-make-history-again--jamaica-secures-third-consecutive-world-cup-first-olympic-berth",
    "lede": "The Reggae Girlz continued their remarkable rise in international football, securing a third consecutive FIFA Women’s World Cup qualification with a commanding 3-0 victory over Costa Rica in Friday’s Concacaf W Championship quarter-final at Texas Health Mansfield Stadium. Jamaica’s triumph not only guaranteed their place at next year’s World Cup in Brazil, but also secured qualification for the 2028 Los Angeles Olympic Games, marking the first time a Jamaican team has qualified for an Olympic Games. Goals from Jody Brown, Kalyssa ‘Kiki’ Van Zanten and captain Khadija ‘Bunny’ Shaw propelled the Girlz into Tuesday’s semi-final, where they will face the United States for a place in the championship final.",
    "image": "https://mspuvrxvxla8izul.public.blob.vercel-storage.com/Khadija-Shaw-reggae%20girlz-1-1200x630.avif",
-   "emoji": "🏆",
-   "bg": "#3a2d6b"
-  },
-  {
-   "cat": "3NEWS",
-   "title": "Samson Deen: Ghana's Amputee World Cup triumph rekindles memories of 2006 and 2010",
-   "iso": "2026-11-28T18:47:47.000Z",
-   "link": "https://3news.com/sports/samson-deen-ghanas-amputee-world-cup-triumph-rekindles",
-   "lede": "African Paralympic Committee President Samson Deen believes Ghana's historic triumph at the 2026 Amputee World Cup has rekindled the spirit of national pride and sporting excitement that characterised the country's memorable football moments in 2006 and 2010. “In these few weeks, I can see that the atmosphere we used to know during our first World Cup in 2006 is coming back. What I saw in 2010 is coming back,” Deen said, as quoted by 3Sports. His comments come on the back of Ghana's remarkable achievement at the 2026 Amputee World Cup in Mexico, where the Black Challenge defeated Morocco 1-0 to become the second African country ever to win the competition.",
-   "image": "https://media.3news.com/onuaonline-010a80e0af1a076845f448651614e5fd.jpg",
    "emoji": "🏟️",
    "bg": "#7a5b16"
+  },
+  {
+   "cat": "YEN NEWS",
+   "title": "Ghana vs Ecuador: Black Queens stage late comeback win in World Cup play-offs",
+   "iso": "2026-11-28T21:03:31.000Z",
+   "link": "https://yen.com.gh/sports/football/316580-2027-womens-world-cup-play-offs-ghana-surprise-ecuador-epic-comeback/",
+   "lede": "Ghana’s top stories, now easier to find. Discover our new search feature! Ghana's Black Queens kept their FIFA Women's World Cup dream alive with a 2-1 comeback win over Ecuador in their opening intercontinental play-off match at the Mohammed VI Football Complex in Morocco on Saturday, November 28. The result gives Ghana a vital edge in a preliminary group that also features Uzbekistan, South Africa, Chinese Taipei and Papua New Guinea, with only the top two sides advancing to the final play-off stage in February and March 2027, where three World Cup spots will be decided.",
+   "image": "https://cdn.yen.com.gh/images/1200x675/2c8defadde90a7c9.jpeg?v=1",
+   "emoji": "🔥",
+   "bg": "#7a2424"
+  },
+  {
+   "cat": "FOX SPORTS",
+   "title": "'Come up trumps': Experiment yields masterstroke as Tillies down Columbia in fiery clash",
+   "iso": "2026-11-28T20:50:00.000Z",
+   "link": "https://www.foxsports.com.au/en-AU/news/football/matildas-defeat-colombia-world-cup-preperations-match-wrap-scores-results-highlights/m7b9m9qrqr9l1sw3yw5ynlr8l",
+   "lede": "The Matildas ensured Steph Catley’s 150th appearance for the national team would be an occasion to remember with a 3-1 win over Colombia in Canberra on Saturday night. After surviving a first-half onslaught from Colombian star Linda Caicedo, the Australians took control of the contest after half-time as they upped the ante in their preparations for next year’s FIFA Women’s World Cup. Stalwart defender Catley got the result she deserved in her milestone match, and played a part in the Matildas’ second goal of the night with a corner that led to Colombian defender Daniela Arias turning the ball into her own net. Watch live coverage of UEFA Women's Champion League football on Kayo Sports | Get Kayo now > Catley’s inclusion was one of five changes Matildas coach Joe Montemurro made to the team that started in Australia’s last-start 7-1 thrashing of Haiti in France last month.",
+   "image": "https://images.daznservices.com/di/library/foxtel_news/a2/7b/foord_19ievfls8t0vb13hie5ssyzvru.png?t=601196370",
+   "emoji": "🌎",
+   "bg": "#1f4b7a"
+  },
+  {
+   "cat": "CHELSEA FOOTBALL CLUB",
+   "title": "Internationals: Buchanan books World Cup place | News | Official Site",
+   "iso": "2026-11-28T20:00:00.000Z",
+   "link": "https://www.chelseafc.com/en/news/article/internationals-buchanan-books-world-cup-place",
+   "lede": "Kadeisha Buchanan’s Canada sealed a 4-0 win over Panama on Saturday to advance to the semi-finals of the Concacaf W Championship. Progressing to the next round also means they have booked their place at the 2027 FIFA Women’s World Cup and the 2028 Olympic Games. Buchanan began on the bench for Canada, who started the match on the front foot. They took the lead after just 13 minutes through Shelina Zadorsky, ghosting in at the back post to fire into an empty net after a deep cross evaded the Panama keeper.",
+   "image": "https://res.cloudinary.com/chelsea-production/image/upload/c_fit,h_630,w_1200/v1/editorial/news/2026/11/28/GettyImages-2164864230",
+   "emoji": "🎯",
+   "bg": "#0c5c2e"
   },
   {
    "cat": "LIVESCORE",
@@ -38,8 +68,8 @@
    "link": "https://www.livescore.com/en/news/football/more/emma-hayes-sets-new-goals-for-uswnt-after-2027-world-cup-qualification-si/",
    "lede": "U.S. women’s national team manager Emma Hayes is putting the pressure on her squad to close the “gap” to Spain and Japan following the Stars and Stripes’ triumph in the Concacaf W Championship quarterfinals.All eyes were on the reigning Olympic gold medalists when they faced off with El Salvador on Friday. Not only was the USWNT playing for a place in the semifinals, but it also needed to win to book its spot in Brazil next summer at the 2027 Women’s World Cup.Hayes’s women were the heavy favorites heading into the encounter at Texas Health Mansfield Stadium, even without the injured Trinity Rodman , and they soon showed why. The hosts romped their way to a 8–0 victory, in which Ashley Sanchez bagged a hat trick and five other players got on the scoresheet.The USWNT will now play Jamaica in the semifinals on Tuesday, a match that has Hayes’s full attention.",
    "image": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_36,w_1024,h_576/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/voltaxMediaLibrary/mmsport/si/01m8hgrx67kawbw2k5m7.jpg",
-   "emoji": "🔥",
-   "bg": "#7a2424"
+   "emoji": "📣",
+   "bg": "#5b2d6b"
   },
   {
    "cat": "JAMAICA GLEANER",
@@ -48,36 +78,6 @@
    "link": "http://jamaica-gleaner.com/article/news/20261128/tremendous-pride-grange-hails-reggae-girlz-world-cup-qualification",
    "lede": "Sports Minister Olivia Grange says the qualification of Jamaica’s senior national women’s football team for a third straight FIFA World Cup is a moment of tremendous pride for the country. The Reggae Girlz assured themselves a place at the 2027 FIFA Women’s World Cup, to be held in Brazil, with a 3-0 win over Costa Rica in their quarter-finals match of the CONCACAF W championship played in Texas, in the United States. Grange said the accomplishment by the Reggae Girlz’ marks another outstanding achievement in the history of Jamaican football.",
    "image": "http://jamaica-gleaner.com/sites/default/files/styles/1_1_large/public/media/article_images/2026/11/28/3529363/8558864.jpg?h=6bae50aa&itok=xvBG1k15",
-   "emoji": "🌎",
-   "bg": "#1f4b7a"
-  },
-  {
-   "cat": "FOX SPORTS",
-   "title": "A-League Champions Auckland earn big win over Mariners",
-   "iso": "2026-11-28T21:18:35.000Z",
-   "link": "https://www.foxsports.com.au/en-AU/news/football/a-league-champions-auckland-earn-big-win-over-mariners/b2314owypd0o3b9nhgon77hac",
-   "lede": "",
-   "image": "https://images.daznservices.com/di/library/foxtel_news/68/66/28922889cf335a856320d9e5dheaderteaser_a5780c355babb64774cb67dcb20aebf5.png?t=676919922",
-   "emoji": "🎯",
-   "bg": "#0c5c2e"
-  },
-  {
-   "cat": "FOX SPORTS",
-   "title": "Man United suffer another huge loss, Leeds continue to fire",
-   "iso": "2026-11-28T20:25:31.000Z",
-   "link": "https://www.foxsports.com.au/en-AU/news/football/man-united-suffer-another-huge-loss-leeds-continue-to-fire/dxm3u8qd16st64782z58qebxr",
-   "lede": "",
-   "image": "https://images.daznservices.com/di/library/foxtel_news/4a/f1/ecf2f09fd41f81358031c4b7dheaderteaser_e790ad8bcd4db03aac9b4ca9a7bb525f.png?t=670384434",
-   "emoji": "📣",
-   "bg": "#5b2d6b"
-  },
-  {
-   "cat": "FOX SPORTS",
-   "title": "Matildas hold off Columbia in Canberra",
-   "iso": "2026-11-28T20:24:00.000Z",
-   "link": "https://www.foxsports.com.au/en-AU/news/football/matildas-hold-off-columbia-in-canberra/bfhmnrr6f1ctms1f9qckcagx1",
-   "lede": "",
-   "image": "https://images.daznservices.com/di/library/foxtel_news/35/3c/b143cb583cc4d5b20310610f3headerteaser_7c5816de00bb1640c5d94cbd6afa2b90.png?t=671139858",
    "emoji": "🧤",
    "bg": "#2f5d2a"
   }
