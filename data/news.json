@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T20:38:44.897Z",
+ "updated": "2026-11-29T20:56:52.570Z",
  "news": [
   {
    "cat": "FRIENDS OF FOOTBALL",
@@ -12,13 +12,23 @@
    "bg": "#1d6f42"
   },
   {
+   "cat": "VAVEL.COM",
+   "title": "Poland face Republic of Ireland in decisive 2027 Women's World Cup play-off",
+   "iso": "2026-11-29T12:34:03.000Z",
+   "link": "https://www.vavel.com/en/football/2026/11/29/womens-football/1281403-poland-v-republic-of-ireland-world-cup-qualification-looms.html",
+   "lede": "Poland host the Republic of Ireland in Gdańsk in the first leg of their double-header tie to qualify for the 2027 Women's World Cup in Brazil. Qualification for the 2027 Women’s World Cup sits in the hands of both Poland and the Republic of Ireland in a double-header tie over the international break where the team who wins will be in Brazil in the summer. Poland hope to qualify for the Women’s World Cup for the first time and be on a plane to Brazil in June 2027, especially after they had just been at the recent 2025 Women’s European Championship in Switzerland. To get to this stage of the qualification, Poland beat Belgium 4-3 on penalties in the second leg of the tie after a 3-3 draw on aggregate over the two legs.",
+   "image": "https://img.vavel.com/c169_polsatplusarenagdansk-1795954663529-mz6d8t.jpg",
+   "emoji": "🏆",
+   "bg": "#3a2d6b"
+  },
+  {
    "cat": "THE NEW YORK TIMES",
    "title": "Mikaela Shiffrin reaches 100th World Cup slalom podium, but Camille Rast wins",
    "iso": "2026-11-29T20:11:13.000Z",
    "link": "https://www.nytimes.com/athletic/7822067/2026/11/29/mikaela-shiffrin-world-cup-slalom-camille-rast-killington-olympics/",
    "lede": "",
-   "emoji": "🏆",
-   "bg": "#3a2d6b"
+   "emoji": "🏟️",
+   "bg": "#7a5b16"
   },
   {
    "cat": "THE NEW YORK TIMES",
@@ -26,8 +36,17 @@
    "iso": "2026-11-29T20:09:20.000Z",
    "link": "https://www.nytimes.com/athletic/7820931/2026/11/29/ap-top-25-college-football-week-13-rankings/",
    "lede": "",
-   "emoji": "🏟️",
-   "bg": "#7a5b16"
+   "emoji": "🔥",
+   "bg": "#7a2424"
+  },
+  {
+   "cat": "ASAASE RADIO",
+   "title": "“It hasn’t been easy at all”: Amputee football secretary recounts World Cup journey",
+   "iso": "2026-11-29T20:00:26.000Z",
+   "link": "https://asaaseradio.com/it-hasnt-been-easy-at-all-amputee-football-secretary-recounts-world-cup-journey/",
+   "lede": "",
+   "emoji": "🌎",
+   "bg": "#1f4b7a"
   },
   {
    "cat": "THE NEW YORK TIMES",
@@ -35,8 +54,8 @@
    "iso": "2026-11-29T16:49:58.000Z",
    "link": "https://www.nytimes.com/athletic/7538205/2026/11/29/fantasy-football-start-sit-advice-lineup-tips-player-rankings/",
    "lede": "",
-   "emoji": "🔥",
-   "bg": "#7a2424"
+   "emoji": "🎯",
+   "bg": "#0c5c2e"
   },
   {
    "cat": "INSIDE THE GAMES",
@@ -44,32 +63,14 @@
    "iso": "2026-11-29T15:39:07.000Z",
    "link": "https://www.insidethegames.biz/articles/womens-world-cups-embrace-joint-hosting",
    "lede": "",
-   "emoji": "🌎",
-   "bg": "#1f4b7a"
+   "emoji": "📣",
+   "bg": "#5b2d6b"
   },
   {
    "cat": "THE NEW YORK TIMES",
    "title": "College Football Playoff bracket predictions: Iowa in, Alabama out and an Indiana-UCLA play-in",
    "iso": "2026-11-29T15:06:12.000Z",
    "link": "https://www.nytimes.com/athletic/7820427/2026/11/29/college-football-playoff-bracket-predictions-iowa-alabama/",
-   "lede": "",
-   "emoji": "🎯",
-   "bg": "#0c5c2e"
-  },
-  {
-   "cat": "THE NEW YORK TIMES",
-   "title": "Oregon-Washington delayed by raining ponchos as Ducks fans protest pass interference calls - The Athletic",
-   "iso": "2026-11-29T15:05:00.000Z",
-   "link": "https://www.nytimes.com/athletic/7819877/2026/11/28/oregon-fans-throw-ponchos-pi-calls-washington/",
-   "lede": "",
-   "emoji": "📣",
-   "bg": "#5b2d6b"
-  },
-  {
-   "cat": "THE NEW YORK TIMES",
-   "title": "What BYU’s win over Cincinnati means for the CFP at-large race - The Athletic",
-   "iso": "2026-11-29T15:05:00.000Z",
-   "link": "https://www.nytimes.com/athletic/7819712/2026/11/28/byu-college-football-playoff-at-large-bids/",
    "lede": "",
    "emoji": "🧤",
    "bg": "#2f5d2a"
