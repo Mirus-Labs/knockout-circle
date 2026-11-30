@@ -1,35 +1,15 @@
 {
- "updated": "2026-11-30T11:51:15.595Z",
+ "updated": "2026-11-30T12:22:48.905Z",
  "news": [
   {
    "cat": "BBC",
-   "title": "Erin Cuthbert seeks golf with Andy Murray & relishing Scotland's underdog status",
+   "title": "Cuthbert seeks golf with Murray & relishing Scotland's underdog status",
    "iso": "2026-11-30T11:30:21.000Z",
-   "link": "https://www.bbc.com/sport/football/articles/cmd6136xyq19o",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmd6136xyq19o",
    "lede": "Erin Cuthbert has been a mainstay for Scotland. Scotland have to \"enjoy being underdogs\" as they prepare to face Sweden in their Women's World Cup play-off final. Erin Cuthbert was just 20 when Scotland were last at the major tournament and has been in a reflective mood as they prepare for the chance to reach another, eight years later. A win over the two legs would all but secure their place at next summer's tournament in Brazil.",
    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/55c7/live/3c1d1d60-ec17-11f1-b11d-3991e70125bb.jpg",
    "emoji": "⚽",
    "bg": "#1d6f42"
-  },
-  {
-   "cat": "DAZN",
-   "title": "Republic of Ireland vs. Ivory Coast: How to watch FIFA U-17 World Cup on DAZN, date, kick-off times, prediction",
-   "iso": "2026-11-30T11:30:00.000Z",
-   "link": "https://www.dazn.com/en-GB/news/football/ireland-vs-ivory-coast-fifa-u-17-world-cup-2026-how-to-watch-dazn-date-kick-off-times-preview/426rmoup2j9e14d59p0zi0qgz",
-   "lede": "Find out all the key information ahead of Republic of Ireland and Ivory Coast's FIFA U-17 World Cup showdown. Watch it all live on DAZN. The Republic of Ireland have progressed to the FIFA U-17 World Cup knockout stages for a second successive year and face Ivory Coast in the round of 32.",
-   "image": "https://images.daznservices.com/di/library/DAZN_News/a5/53/joshua-oconnor_vtjrbtc6gf0q1kh8ego0oaq2b.jpg?t=777381922",
-   "emoji": "🏆",
-   "bg": "#3a2d6b"
-  },
-  {
-   "cat": "SPORTS MOLE",
-   "title": "Aston Villa transfer news: Mexico World Cup star 'still interesting' Unai Emery",
-   "iso": "2026-11-30T10:45:28.000Z",
-   "link": "https://www.sportsmole.co.uk/football/aston-villa/transfer-talk/news/aston-villa-retain-interest-in-mexico-world-cup-star_610192.html",
-   "lede": "Aston Villa have reportedly retained an interest in signing Mexico World Cup star Julian Quinones. With Villa currently on a seven-match winless streak in all competitions, Unai Emery is coming under pressure to spark a turnaround at the West Midlands outfit. They will begin the latest batch of English top-flight fixtures sitting in 13th position in the Premier League table, a result of just three wins from 12 matches. Meanwhile, Emery has come under scrutiny for his use of Alejandro Garnacho, with the Chelsea loanee having essentially been banished from the squad after just seven substitute outings.",
-   "image": "https://www.sportsmole.co.uk/thumbor/nyW69eovNu7UWn0PqFzARwOK1Xk=/1200x630/smart/filters:format(webp)/https%3A%2F%2Fsportsmole-media-prod.s3.gra.io.cloud.ovh.net%2Fuploads%2F2026%2F09%2Fismaila-sarr-update-duplicated-email-sportmole-1-6a9c9b8e27ad2673693112.jpg",
-   "emoji": "🏟️",
-   "bg": "#7a5b16"
   },
   {
    "cat": "CITY AM",
@@ -38,18 +18,58 @@
    "link": "https://www.cityam.com/2030-world-cup-spain-collision-course-fifa-election/",
    "lede": "Spain is on a collision course with Fifa over its hosting of the 2030 World Cup after Sunday’s snap election paved the way for a right-wing coalition to take power. Alberto Nunez Feijoo is set to replace socialist Pedro Sanchez as prime minister after his Partido Popular won the most seats. They fell short of a majority but are expected to form a coalition with the far-right Vox party, which made big gains. Feijoo has previously warned he would withdraw Spain as a co-host of the 2030 World Cup – it is sharing the tournament with Portugal and Morocco – if it is not awarded the final.",
    "image": "https://www.cityam.com/wp-content/uploads/2026/09/GettyImages-2288710039-2-1-e1789392067985.jpg",
+   "emoji": "🏆",
+   "bg": "#3a2d6b"
+  },
+  {
+   "cat": "懂球帝",
+   "title": "Paraguay beat Morocco 7-2 to win 2026 low-stature football World Cup; Argentina third",
+   "iso": "2026-11-30T09:34:00.000Z",
+   "link": "https://m.dongqiudi.com/en/news/292903",
+   "lede": "Live StreamsLive ScoresTV GuideBest PicksOdds. Paraguay won the 2026 low-stature football World Cup on Sunday in Rabat, Morocco, defeating the host nation 7-2 in the final. The result gave the Paraguayan side, known as the Karapé, the title and reversed the outcome of the 2023 final in Buenos Aires, where they lost to Argentina and finished as runners-up. Argentina, the defending champion, were unable to retain the crown.",
+   "image": "https://www.analisisdigital.com.ar/sites/default/files/styles/grande_900x507/public/imagenes/noticiasDigitales/argentina-talla-baja.jpg.webp?h=75236aa7&itok=6p2XFaaI",
+   "emoji": "🏟️",
+   "bg": "#7a5b16"
+  },
+  {
+   "cat": "懂球帝",
+   "title": "Ticket sales for 2027 Women's World Cup in Brazil open Tuesday with three FIFA packages",
+   "iso": "2026-11-30T09:34:00.000Z",
+   "link": "https://m.dongqiudi.com/en/news/292878",
+   "lede": "Live StreamsLive ScoresTV GuideBest PicksOdds. Ticket sales for the 2027 Women's World Cup, to be held in eight Brazilian cities from June 24 to July 25, open on Tuesday at 10am Brasília time and run until December 8. In this first phase, fans can only buy one of three packages offered by FIFA, and purchases are online only through fifa.com/tickets after registering. More than 900,000 registrations have already been made.",
+   "image": "https://m.dongqiudi.com/_zb/img/vcg/VCG31N2284814196.jpg",
    "emoji": "🔥",
    "bg": "#7a2424"
   },
   {
-   "cat": "DAZN",
-   "title": "Watch Brazil, Argentina and Republic of Ireland in the FIFA U-17 World Cup round of 32 today",
-   "iso": "2026-11-30T10:00:00.000Z",
-   "link": "https://www.dazn.com/en-GB/news/football/fifa-u-17-world-cup-round-of-32-brazil-argentina-ireland-free/1qzcc9mbr52di1rl9non0z1c99",
-   "lede": "There are eight round of 32 games available to watch today in the FIFA U-17 World Cup 2026, with Republic of Ireland, Brazil and Argentina in action. The FIFA U-17 World Cup round of 32 starts today as 16 sides battle it out for a place in the next round. If teams are level at 90 minutes, they go straight to.",
-   "image": "https://images.daznservices.com/di/library/DAZN_News/bb/c5/alan-alcaraz_1u41y932yym5y10mnbt8g75r5c.jpg?t=765202114",
+   "cat": "懂球帝",
+   "title": "2027 Women's World Cup tickets go on sale December 1 in Brazil, packages from R$ 205",
+   "iso": "2026-11-30T09:33:00.000Z",
+   "link": "https://m.dongqiudi.com/en/news/292871",
+   "lede": "Live StreamsLive ScoresTV GuideBest PicksOdds. Ticket sales for the 2027 Women's World Cup open on Tuesday, December 1, at 10am Brasília time, the organisers announced. The tournament will be held in Brazil from June 24 to July 25, with matches spread across eight cities. The first sales phase runs until December 8 and is available exclusively online, requiring registration on FIFA's official website.",
+   "image": "https://i0.wp.com/agendadopoder.com.br/wp-content/uploads/2025/11/mega-sena-agencia-brasil-1-.png?resize=770%2C459&ssl=1",
    "emoji": "🌎",
    "bg": "#1f4b7a"
+  },
+  {
+   "cat": "PRESS INSIDER",
+   "title": "Netflix, Amazon and Fox compete for US World Cup rights",
+   "iso": "2026-11-30T08:55:47.000Z",
+   "link": "https://pressinsider.com/business/netflix-amazon-fox-2030-world-cup-us-rights/",
+   "lede": "Netflix, Amazon and Fox are among the companies competing for US broadcasting rights to the 2030 men’s football World Cup, Bloomberg reported on Sunday, in an auction that could determine how millions of American viewers watch the tournament. The Fédération Internationale de Football Association (FIFA) formally launched a tender in October for media rights in the US and Puerto Rico. Bidders have the option of securing rights to the 2034 edition as well as the tournament in 2030. FIFA has not announced a winner or disclosed the value of any bids.",
+   "image": "https://pressinsider.com/wp-content/uploads/2026/11/home-of-fifa-zurich-headquarters.jpg",
+   "emoji": "🎯",
+   "bg": "#0c5c2e"
+  },
+  {
+   "cat": "LIVESCORE",
+   "title": "\"He will define an era\": Astonishing numbers! How Morocco's great hope for a home World Cup matches Mbappe and Co",
+   "iso": "2026-11-30T08:45:31.000Z",
+   "link": "https://www.livescore.com/en/news/football/more/he-will-define-an-era-astonishing-numbers-how-moroccos-great-hope-for-a-home-world-cup-matches-mbappe-and-co-goal/",
+   "lede": "Yassir Zabiri plays for a promoted club but is putting up LaLiga numbers alongside Kylian Mbappe and Co. His rapid rise has raised hopes of repeating Morocco's Under-20 World Cup triumph of just over a year ago on a far bigger scale at home in 2030. Yassir Zabiri leaned forward casually to speak into the microphone. At his official unveiling as a Racing Santander signing in early August, a journalist asked the striker how many goals he was targeting for the coming season.",
+   "image": "https://storage.lsmedia1.com/images/web/medium/news_article_default_image_2.jpg",
+   "emoji": "📣",
+   "bg": "#5b2d6b"
   },
   {
    "cat": "BEIN SPORTS",
@@ -58,24 +78,6 @@
    "link": "https://www.beinsports.com/en-au/football/womens-world-cup-qualifying/united-states-vs-jamaica-2026-12-02",
    "lede": "Texas Health Mansfield Stadium-Semi Finals.",
    "image": "https://www.beinsports.com/images/bein_logo_social.webp",
-   "emoji": "🎯",
-   "bg": "#0c5c2e"
-  },
-  {
-   "cat": "THE NEW YORK TIMES",
-   "title": "The upshot of all that football, plus an MLB signing frenzy",
-   "iso": "2026-11-30T11:20:25.000Z",
-   "link": "https://www.nytimes.com/athletic/7823356/2026/11/30/nfl-playoff-picture-the-pulse-2/",
-   "lede": "",
-   "emoji": "📣",
-   "bg": "#5b2d6b"
-  },
-  {
-   "cat": "EXPRESS AND STAR",
-   "title": "‘Would mean the world’ - Wolves star has World Cup dream in sight",
-   "iso": "2026-11-30T11:19:00.000Z",
-   "link": "https://www.expressandstar.com/sport/football/wolverhampton-wanderers/would-mean-the-world-wolves-star-has-world-cup-dream-in-sight-9382072",
-   "lede": "",
    "emoji": "🧤",
    "bg": "#2f5d2a"
   }
