@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T02:25:32.191Z",
+ "updated": "2026-12-01T02:57:15.868Z",
  "news": [
   {
    "cat": "NEWS.SBS.CO.KR",
@@ -12,72 +12,67 @@
    "bg": "#1d6f42"
   },
   {
+   "cat": "SKY SPORTS",
+   "title": "Lionesses reporter notebook: Three key questions ahead of pivotal World Cup playoff with Ukraine",
+   "iso": "2026-11-30T21:05:14.000Z",
+   "link": "https://www.skysports.com/football/news/13618501/lionesses-reporter-notebook-three-key-questions-ahead-of-pivotal-world-cup-playoff-with-ukraine",
+   "lede": "There are three questions looming over the England squad going into this must-win World Cup playoff against Ukraine. Are too many key players coming into these games lacking form? How much are England missing some of their most experienced players? How much weight does going into a World Cup playoff add to a depleted squad?",
+   "image": "https://e0.365dm.com/26/11/1600x900/skysports-russo-england-toone_7420884.png?20261130205219&outputformat=webp",
+   "emoji": "🏆",
+   "bg": "#3a2d6b"
+  },
+  {
+   "cat": "THE NEW YORK TIMES",
+   "title": "Colorado State puts football coach Jim Mora, AD and others on leave: Source",
+   "iso": "2026-12-01T02:47:00.000Z",
+   "link": "https://www.nytimes.com/athletic/7826688/2026/11/30/colorado-state-jim-mora-john-weber-administrative-leave/",
+   "lede": "",
+   "emoji": "🏟️",
+   "bg": "#7a5b16"
+  },
+  {
+   "cat": "BBC",
+   "title": "Football Scores & Fixtures",
+   "iso": "2026-12-01T01:40:14.000Z",
+   "link": "https://www.bbc.co.uk/sport/football/scores-fixtures/2026-12-01",
+   "lede": "All the football fixtures, latest results & live scores for all leagues and competitions on BBC Sport, including the Premier League, Championship, Scottish Premiership & more.",
+   "image": "https://static.files.bbci.co.uk/core/website/assets/static/sport/bbc-sport-logo.ebbfcde41a.webp",
+   "emoji": "🔥",
+   "bg": "#7a2424"
+  },
+  {
+   "cat": "MINISTRY OF SPORT",
+   "title": "United States Overtakes Germany to Become World’s Second-Largest Football Media Rights Market",
+   "iso": "2026-12-01T01:23:18.000Z",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNOXNfUG16ck1XZ3FvQTV2WXk2QWRiMjZwWUJDY0RTS3NoS1JHaUlEZ3lzdDNlN2UxZktoUlgxWEJKZldHWEFjMEY1UEY4TEtMN2kzNDFsWGozOXZHc3dCVXQ5T2xicW9kNWN3MDA3UFpWUHFRWGtrbjVRYnpFcTdhUi00TGo3V1lmNTFGdzQ0dmVoZHFOM3hrc0puX1hDSk02cHU1bk5XTGlVRUI2VDhWcDM0NURTcWMzYlctcm1B?oc=5",
+   "lede": "",
+   "emoji": "🌎",
+   "bg": "#1f4b7a"
+  },
+  {
    "cat": "懂球帝",
    "title": "Tim Cone calls Gilas Pilipinas' 85-72 loss to Iran 'devastating' in World Cup qualifying",
    "iso": "2026-12-01T00:47:00.000Z",
    "link": "https://m.dongqiudi.com/en/news/300070",
-   "lede": "NBA scores, schedule & predictionsNBA PlayoffsLive StreamsLive ScoresTV GuideLatest News. Gilas Pilipinas head coach Tim Cone described the Philippines' 85-72 defeat to Iran on Sunday in Seremban, Malaysia, as \"devastating\" for the country's bid to reach the 2027 FIBA World Cup in Doha, Qatar. Cone said his team was not ready for the physicality and intensity Iran brought to the qualifier. \"We weren't prepared for their intensity and physicality, and that's something we really needed to embrace.",
-   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/11/30/1330284.png",
-   "emoji": "🏆",
-   "bg": "#3a2d6b"
+   "lede": "",
+   "emoji": "🎯",
+   "bg": "#0c5c2e"
   },
   {
    "cat": "懂球帝",
    "title": "Mexico Women train for Canada Concacaf semi-final after sealing Brazil 2027 World Cup spot",
    "iso": "2026-12-01T00:47:00.000Z",
    "link": "https://m.dongqiudi.com/en/news/300091",
-   "lede": "Live StreamsLive ScoresTV GuideBest PicksOdds. Mexico's women's national team has already secured its places at the 2027 World Cup in Brazil and the Olympic Games, but the squad is back at work under coach Pedro López preparing for its next match, according to Águilas Monumental. The World Cup ticket was clinched with a victory over Haiti. Players from Club América Femenil — Itzel Velasco, Kimberly Rodríguez, Nancy Antonio, Montserrat Saldívar and Scarlett Camberos — were part of the group that achieved the goal.",
-   "image": "https://media.bolavip.com/wp-content/uploads/sites/13/2026/11/30174457/Diseno-sin-titulo-2026-11-30T174447.481-1200x740.webp",
-   "emoji": "🏟️",
-   "bg": "#7a5b16"
+   "lede": "",
+   "emoji": "📣",
+   "bg": "#5b2d6b"
   },
   {
    "cat": "懂球帝",
    "title": "Chile host Dominican Republic in final home FIBA window game for 2027 World Cup",
    "iso": "2026-12-01T00:32:00.000Z",
    "link": "https://m.dongqiudi.com/en/news/300044",
-   "lede": "NBA scores, schedule & predictionsNBA PlayoffsLive StreamsLive ScoresTV GuideLatest News. Chile's men's basketball team will play its final home game of the FIBA windows on the road to the 2027 World Cup on Monday, November 30, when it hosts the Dominican Republic at the Centro Ismenia Pauchard in the Parque Deportivo Estadio Nacional. The game is scheduled for 19:40 and will be broadcast on D Sports. Chile kept its qualification hopes alive on Friday with a hard-fought 66-64 win over Mexico, coming back from a deficit that reached 15 points.",
-   "image": "https://www.adnradio.cl/resizer/v2/ZOJEJOTTZVGRPKAD3CHRB3ZXZY.jpg?auth=eaaa3c55ab1ac6b39c8afb92ea26ab0a81637776b40d8c368df5b1b92669b800&quality=70&width=1200&height=675&smart=true",
-   "emoji": "🔥",
-   "bg": "#7a2424"
-  },
-  {
-   "cat": "懂球帝",
-   "title": "Vietnam U17 ran 109.9km per game at World Cup 2026, more than Spain and Argentina",
-   "iso": "2026-12-01T00:32:00.000Z",
-   "link": "https://m.dongqiudi.com/en/news/300049",
-   "lede": "Live StreamsLive ScoresTV GuideBest PicksOdds. Vietnam U17 covered an average of 109.9km per match during the group stage of the U17 World Cup 2026 in Qatar, according to FIFA Training Centre data. That figure placed Cristiano Roland's team 29th among the 48 sides at the tournament, ahead of football nations such as Argentina, Uruguay, Spain and South Korea. Within their own group, however, Vietnam U17 recorded the lowest average distance.",
-   "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/11/30/u17-viet-nam-chu-ngoc-nguyen-luc-edit-1795507101401531471932-1795909529863515191252-78-0-1274-2285-crop-17960810371271228734388.jpg",
-   "emoji": "🌎",
-   "bg": "#1f4b7a"
-  },
-  {
-   "cat": "懂球帝",
-   "title": "Brazil, Spain, Argentina and Italy reach U17 World Cup 2026 round of 16",
-   "iso": "2026-12-01T00:32:00.000Z",
-   "link": "https://m.dongqiudi.com/en/news/300048",
-   "lede": "Live StreamsLive ScoresTV GuideBest PicksOdds. Brazil, Spain, Argentina and Italy all booked their places in the round of 16 of the U17 World Cup 2026 with convincing wins on 30 November, while Croatia and Republic of Ireland needed penalty shootouts to progress. Brazil produced the biggest margin of the day, beating Mozambique 5-0. Rodrigo Jr opened the scoring in the 52nd minute and Joao Couto doubled the lead.",
-   "image": "https://cdnmedia.webthethao.vn/wttstudio/media/public/01-12-2026/8-u17-world-cup-2026-web-landscape.jpg",
-   "emoji": "🎯",
-   "bg": "#0c5c2e"
-  },
-  {
-   "cat": "懂球帝",
-   "title": "Jacopo Landi scores first U17 World Cup goal for Italy, targets going all the way",
-   "iso": "2026-11-30T23:02:00.000Z",
-   "link": "https://m.dongqiudi.com/en/news/299480",
-   "lede": "Live StreamsLive ScoresTV GuideBest PicksOdds. Jacopo Landi, a Lazio Primavera striker, scored his first goal of the U17 World Cup in Italy's match against Tajikistan and has spoken about the experience with Gazzetta Regionale. \"Rappresentare il mio Paese è un'emozione speciale e motivo di grandissimo orgoglio,\" he said, describing the squad's mood as positive and united. Landi said the group is aware of its own quality and potential, but also knows that humility, sacrifice and concentration will be needed.",
-   "image": "https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/b1/b16981fb27042650192e2cec0073435e-68441-1522o155o2290o923z131a.jpeg",
-   "emoji": "📣",
-   "bg": "#5b2d6b"
-  },
-  {
-   "cat": "懂球帝",
-   "title": "Italy U18 face Tajikistan in last 32 with Cassano suspended",
-   "iso": "2026-11-30T21:51:00.000Z",
-   "link": "https://m.dongqiudi.com/en/news/298894",
-   "lede": "Live StreamsLive ScoresTV GuideBest PicksOdds. Italy U18 will face Tajikistan on Monday in the round of 32, with coach Franceschini still working out some selection questions. He will be without Cassano, who was sent off in the team's final group match against Uzbekistan and is suspended for the tie. Okon Engstler is expected to keep the playmaking role.",
-   "image": "https://cdn.tuttosport.com/images/2026/11/28/095042282-86c5bd08-8ac2-4a48-89ba-d172e9d3c41e.jpg",
+   "lede": "",
    "emoji": "🧤",
    "bg": "#2f5d2a"
   }
