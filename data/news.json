@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T16:13:24.090Z",
+ "updated": "2026-12-02T16:38:54.026Z",
  "news": [
   {
    "cat": "WALES ONLINE",
@@ -12,14 +12,34 @@
    "bg": "#1d6f42"
   },
   {
-   "cat": "THE NIGERIAN OBSERVER",
-   "title": "Morocco claim silver as Paraguay win 2026 world dwarf football cup",
-   "iso": "2026-12-02T12:19:51.000Z",
-   "link": "https://nigerianobservernews.com/2026/12/morocco-claim-silver-as-paraguay-win-2026-world-dwarf-football-cup/",
-   "lede": "Hosts Morocco finished runners-up at the 2026 World Dwarf Football Cup after suffering a 7-2 defeat to Paraguay in the fina. The Moroccan side fell short of lifting the trophy on home soil as Paraguay delivered an impressive performance to claim the championship title. Despite the disappointing outcome in the final, Morocco can take pride [&hellip;].",
-   "image": "https://nigerianobservernews.com/wp-content/uploads/2026/12/images-2026-12-02T124502.084.jpeg",
+   "cat": "LIVESCORE",
+   "title": "VIDEO: Classy Arsene! Arsenal legend Wenger sends inspiring message to Mozambique captain Diego Pelembe after crushing U-17 World Cup exit",
+   "iso": "2026-12-02T12:52:35.000Z",
+   "link": "https://www.livescore.com/en/news/football/more/video-classy-arsene-arsenal-legend-wenger-sends-inspiring-message-to-mozambique-captain-diego-pelembe-after-crushing-u-17-world-cup-exit-goal/",
+   "lede": "Former Arsenal manager Arsene Wenger has once again demonstrated his eye for young talent by delivering a personal message of encouragement to Mozambique’s teenage captain. Despite seeing his side eliminated from the U-17 World Cup at the hands of Brazil, Diego Pelembe received a significant boost from one of football's most respected figures. Brazil end Mozambique's historic run in Qatar Mozambique's U-17 World Cup debut campaign began in memorable fashion before ending abruptly in the round of 32. They progressed from a strong Group C as one of the best third-placed sides, taking four points from Denmark and Australia and thrashing the Danes 4-0.",
+   "image": "https://storage.lsmedia1.com/images/web/medium/news_article_default_image_4.jpg",
    "emoji": "🏆",
    "bg": "#3a2d6b"
+  },
+  {
+   "cat": "3NEWS",
+   "title": "President Mahama to host world champions Black Challenge at special reception on Saturday",
+   "iso": "2026-12-02T12:38:07.000Z",
+   "link": "https://3news.com/sports/football/president-mahama-host-world-champions-black-challenge",
+   "lede": "President John Dramani Mahama is set to host Ghana’s national amputee football team, the Black Challenge, at a special reception in Accra on Saturday, December 5, following their historic triumph at the 2026 Amputee Football World Cup in Mexico, 3Sports understands. The Black Challenge made history on November 22 after defeating Morocco 1-0 in the final to become only the second African nation to win the Amputee Football World Cup. Ghana’s remarkable campaign also saw Mohammed Mubarik emerge as the tournament’s top scorer, winning the Golden Boot with seven goals. The reception will provide an opportunity to celebrate the players and technical team for their outstanding achievement on the global stage.",
+   "image": "https://media.3news.com/HYEpvIIXgAA9-lw-1200x630.jpg",
+   "emoji": "🏟️",
+   "bg": "#7a5b16"
+  },
+  {
+   "cat": "GHANAWEB",
+   "title": "Mahama to host Black Challenge at Jubilee House after historic World Cup triumph",
+   "iso": "2026-12-02T15:39:37.000Z",
+   "link": "https://www.ghanaweb.com/GhanaHomePage/SportsArchive/Mahama-to-host-Black-Challenge-at-Jubilee-House-after-historic-World-Cup-triumph-2064117",
+   "lede": "President John Dramani Mahama will host Ghana’s national amputee football team, the Black Challenge, at a special reception at Jubilee House in Accra on Saturday, December 5, 2026, following their historic triumph at the 2026 Amputee Football World...",
+   "image": "https://cdn.ghanaweb.com/imagelib/pics/541/54115604.jpg",
+   "emoji": "🔥",
+   "bg": "#7a2424"
   },
   {
    "cat": "THE GUARDIAN",
@@ -27,8 +47,17 @@
    "iso": "2026-12-02T15:19:00.000Z",
    "link": "https://www.theguardian.com/football/2026/dec/02/england-lionesses-next-generation-womens-world-cup-transition",
    "lede": "",
-   "emoji": "🏟️",
-   "bg": "#7a5b16"
+   "emoji": "🌎",
+   "bg": "#1f4b7a"
+  },
+  {
+   "cat": "THE NEW YORK TIMES",
+   "title": "Manchester United director of football Jason Wilcox leaves club - The Athletic",
+   "iso": "2026-12-02T15:11:00.000Z",
+   "link": "https://www.nytimes.com/athletic/7622694/2026/12/01/jason-wilcox-manchester-united-leaves/",
+   "lede": "",
+   "emoji": "🎯",
+   "bg": "#0c5c2e"
   },
   {
    "cat": "THE NEW YORK TIMES",
@@ -36,41 +65,14 @@
    "iso": "2026-12-02T14:49:04.000Z",
    "link": "https://www.nytimes.com/athletic/7829786/2026/12/02/premier-league-english-coaches/",
    "lede": "",
-   "emoji": "🔥",
-   "bg": "#7a2424"
+   "emoji": "📣",
+   "bg": "#5b2d6b"
   },
   {
    "cat": "THE NEW YORK TIMES",
    "title": "Swimming World Championships: Six more short-course world records fall; U.S. adds three",
    "iso": "2026-12-02T14:48:34.000Z",
    "link": "https://www.nytimes.com/athletic/7830778/2026/12/02/world-championships-swimming-25m-world-records/",
-   "lede": "",
-   "emoji": "🌎",
-   "bg": "#1f4b7a"
-  },
-  {
-   "cat": "THE NEW YORK TIMES",
-   "title": "Fantasy football team matchup rankings: Week 13 strength of schedule",
-   "iso": "2026-12-02T14:44:39.000Z",
-   "link": "https://www.nytimes.com/athletic/7830714/2026/12/02/fantasy-football-team-matchup-rankings-week-13-strength-of-schedule/",
-   "lede": "",
-   "emoji": "🎯",
-   "bg": "#0c5c2e"
-  },
-  {
-   "cat": "THE NEW YORK TIMES",
-   "title": "College Football Playoff odds: Georgia is title favorite; Indiana controls fate; Alabama’s out",
-   "iso": "2026-12-02T14:44:33.000Z",
-   "link": "https://www.nytimes.com/athletic/7830284/2026/12/02/college-football-playoff-odds-georgia-indiana-ucla-usc/",
-   "lede": "",
-   "emoji": "📣",
-   "bg": "#5b2d6b"
-  },
-  {
-   "cat": "THE NEW YORK TIMES",
-   "title": "College Football Playoff rankings: Iowa moves into bracket, with USC and Alabama out - The Athletic",
-   "iso": "2026-12-02T14:41:00.000Z",
-   "link": "https://www.nytimes.com/athletic/7826197/2026/12/01/college-football-rankings-bracket-prediction-alabama/",
    "lede": "",
    "emoji": "🧤",
    "bg": "#2f5d2a"
