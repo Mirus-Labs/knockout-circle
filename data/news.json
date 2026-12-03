@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-03T18:16:40.620Z",
+ "updated": "2026-12-03T18:28:49.924Z",
  "news": [
+  {
+   "cat": "WISEVOTER",
+   "title": "Qatar's U-17 World Cup Expands Accessible Fan Access",
+   "iso": "2026-12-03T18:12:04.000Z",
+   "link": "https://wisevoter.com/world/2026/12/03/fifa-u17-world-cup-qatar-accessibility-fans",
+   "lede": "The FIFA U-17 World Cup Qatar 2026 offers accessibility tickets, a mobile sensory room and audio description for fans with disabilities. The FIFA U-17 World Cup Qatar 2026, currently underway at the Competition Complex in Aspire Zone, offers Accessibility Tickets with seating for wheelchair users and fans with limited mobility. A mobile sensory room in the Fan Zone, delivered with Qatar Foundation, serves fans with neurodivergent needs.",
+   "image": "https://images.highwise.com/stories/484655-1796321632700.jpg",
+   "emoji": "⚽",
+   "bg": "#1d6f42"
+  },
+  {
+   "cat": "SPORTSJOE.IE",
+   "title": "Ireland U17 v Spain: World Cup exit after 1-0 defeat",
+   "iso": "2026-12-03T17:57:10.000Z",
+   "link": "https://www.sportsjoe.ie/football/ireland-u17-spain-world-cup-last-16-366463",
+   "lede": "John Cotter's Ireland U17s gave a good account of themselves but fell short in the World Cup last 16, beaten 1-0 by an early Spain header. The Ireland U17s are out of the FIFA U17 World Cup after a 1-0 defeat to Spain in the last 16 in Qatar on Thursday evening. Ebrima Tunkara’s header after just four minutes proved the difference, and while John Cotter’s side gave a good account of themselves against one of the tournament favourites, they couldn’t find the equaliser that would have taken them into a historic quarter-final. It was the worst possible start for the Boys in Green.",
+   "image": "https://www.sportsjoe.ie/wp-content/uploads/2026/12/rocco-vata-ireland-u17.jpg",
+   "emoji": "🏆",
+   "bg": "#3a2d6b"
+  },
   {
    "cat": "ACLSPORTS",
    "title": "Tshabalala impressed by Banyana Banyana World Cup play-off start",
@@ -8,8 +28,8 @@
    "link": "https://www.aclsports.com/tshabalala-impressed-by-banyana-banyana-world-cup-play-off-start/",
    "lede": "Former South Africa star Siphiwe Tshabalala said he was impressed by Banyana Banyana start to the preliminary phase of the 2027 FIFA Women’s World Cup Play-Off Tournament in Rabat, Morocco. “I am so proud of them and have been impressed with their start to the play-offs. Two wins from two and how solid they have been defensively,” Tshabalala told ACLSports at the 2026 CAF Awards in Lagos. “They have also responded well and put the disappointment of the 2026 WAFCON behind them.",
    "image": "https://www.aclsports.com/wp-content/uploads/2026/12/Siphiwe-Tshabalala-e1796318943900.jpeg",
-   "emoji": "⚽",
-   "bg": "#1d6f42"
+   "emoji": "🏟️",
+   "bg": "#7a5b16"
   },
   {
    "cat": "NZ HERALD",
@@ -18,8 +38,18 @@
    "link": "https://www.nzherald.co.nz/sport/football/football-ferns/football-ferns-coach-insists-team-will-be-ready-for-2027-fifa-womens-world-cup-despite-big-challenges/premium/ZCHQBGIJIZAKXL56SQF53WP7UA/",
    "lede": "Reminder, this is a Premium article and requires a subscription to read. Indiah-Paige Riley (right) celebrates a goal against the Philippines with teammate Katie Kitching. Time is running out for the Football Ferns – but they will be ready for the 2027 Fifa Women’s World Cup. That’s the view of Ferns coach Michael Mayne, as he contemplates a diminishing runway ahead of the tournament.",
    "image": "https://www.nzherald.co.nz/resizer/v2/GGKAHCMLS5AS5A6KJDS7FXH2SE.jpg?auth=df67c1b6bc4522de85d364ee20b9c7591d538d71744a58d424e8d783ae72bd04&width=1200&height=675&quality=70&smart=true",
-   "emoji": "🏆",
-   "bg": "#3a2d6b"
+   "emoji": "🔥",
+   "bg": "#7a2424"
+  },
+  {
+   "cat": "DAZN",
+   "title": "Happy birthday David Villa, a Spanish legend and 2010 World Cup winning hero",
+   "iso": "2026-12-03T16:38:44.000Z",
+   "link": "https://www.dazn.com/en-GB/news/football/david-villa-spain-barcelona-world-cup-fifa/z3i426y8nxxy17nfab4g4zib9",
+   "lede": "Spanish football is going through another dominant generation right now. England's defeat of the Spanish national team last month was made all the sweeter because they had beaten a side who had failed to lose a game for two years and who are currently the European and world champions. However, this isn't the first time Spain have defined an era. Back in the late noughties and early 2010s, they boasted a squad full of legendary names such as Xavi, Iniesta, Ramos, Casillas and more.",
+   "image": "https://images.daznservices.com/di/library/DAZN_News/2b/c0/david-villa-espana-mundial-2010_1jze4adfoeel51pylxx8mnpdaw.jpg?t=698018031",
+   "emoji": "🌎",
+   "bg": "#1f4b7a"
   },
   {
    "cat": "RNZ",
@@ -28,8 +58,8 @@
    "link": "https://www.rnz.co.nz/news/sport/2983897/world-cup-bound-football-ferns-testing-growth-theory",
    "lede": "Football Ferns coach Michael Mayne has revealed how he sees the sport evolving and it highlights a surprising comparison to a different code. Mayne will be at the 2027 Football World Cup draw in Rio de Janeiro next week, where the Football Ferns will find out who they will play in the group stage of the 32-team tournament in Brazil. Unlike the All Whites at this year's global tournament, the Football Ferns will not be the lowest-ranked team to qualify. But that does not mean the task will be any easier.",
    "image": "https://media.rnztools.nz/rnz/image/upload/s--soZAtyO0--/t_tohu-badge-facebook/f_auto/q_auto/4JEEA2F_261129FFernsPhilippines_069_JPG",
-   "emoji": "🏟️",
-   "bg": "#7a5b16"
+   "emoji": "🎯",
+   "bg": "#0c5c2e"
   },
   {
    "cat": "SPORTSTAR",
@@ -38,45 +68,16 @@
    "link": "https://sportstar.thehindu.com/football/botafogo-relegated-brazil-serie-b-club-world-cup-psg/article71772917.ece",
    "lede": "Rio de Janeiro Just 18 months after beating Paris Saint-Germain at the Club World Cup, storied club Botafogo has been relegated to the Brazilian second tier on Wednesday. Since September, led by Brazil’s 2022 World Cup coach Tite, Botafogo lost to Santos 4-0 in the last round to finish 17th, having just won the Brazilian Serie A two years ago. “This season’s sporting performance fell far short of the club’s stature,” said Botafogo. ALSO READ: Former Brazil international Palhinha dies in traffic accident: club https://sportstar.thehindu.com/football/palhinha-brazil-footballer-death-car-accident-sao-paulo-cruzeiro/article71771845.ece In 2024, Botafogo was also the South American champion by winning the Copa Libertadores to earn a place in the expanded 32-team Club World Cup in June-July 2025.",
    "image": "https://ss-i.thgim.com/public/incoming/7yfk7v/article71772902.ece/alternates/LANDSCAPE_1200/botafogo.jpg",
-   "emoji": "🔥",
-   "bg": "#7a2424"
-  },
-  {
-   "cat": "HERALDLIVE",
-   "title": "Thembi Kgatlana backs Banyana Banyana to seal World Cup qualifying spot after Ecuador win",
-   "iso": "2026-12-03T15:04:01.000Z",
-   "link": "https://theherald.co.za/sport/soccer/2026-12-03-kgatlana-backs-banyana-to-edge-closer-to-world-cup-qualification/",
-   "lede": "Striker reflects on opportunistic winner as SA hit top gear in Rabat. Forward Thembi Kgatlana believes Banyana Banyana have given themselves a strong chance of reaching the next stage of the 2027 FIFA Women's World Cup qualifiers after recording back-to-back victories in the preliminary playoffs in Morocco. Banyana moved to six points from two matches after Tuesday night's hard-fought 1-0 victory over Ecuador, with Kgatlana scoring the decisive goal shortly after half-time. SA beat Chinese Taipei in their opener, leaving them just one point away from securing qualification for the final playoff phase.",
-   "image": "https://images.newsteam.io/image/400/GbSdY1y2zcja4ejyLJZMfvWUT3E1msbC6ZNANBZJV3HbevVyektYR8DQCV34kT3Td78aFUVqfmBGK665ehcpHngeXUYMM8xMcqiYHJuxpL8BSwPQdmK4cR7zoRPhU9FmzkLSYNCJnLxtuf2Bi91GF",
-   "emoji": "🌎",
-   "bg": "#1f4b7a"
-  },
-  {
-   "cat": "THE STRAITS TIMES",
-   "title": "Current and former internationals call for Players' Council inside FIFA",
-   "iso": "2026-12-03T14:47:00.000Z",
-   "link": "https://www.straitstimes.com/sport/football/current-and-former-internationals-call-for-players-council-inside-fifa?ref=latest-headlines",
-   "lede": "The open letter to FIFA, calling for the creation of a Players’ Council, comes in the wake of calls for FIFA president Gianni Infantino (above) to resign, following his attempt in July to bring private investors into a new FIFA commercial entity. A group of current and former international footballers led by former France midfielder Mathieu Flamini has called on FIFA to create a permanent, independent Players’ Council with representation inside the sport’s governing structure. In an open letter addressed to FIFA president Gianni Infantino and members of the FIFA Council, the players said the body should be made up of professional players representing every continent and selected by players themselves.",
-   "image": "https://cassette.sphdigital.com.sg/image/straitstimes/ee935dd68be0f1187cb7e2896c9b4ef76c39e7ce1302120fa6d2853485dec582?t=og",
-   "emoji": "🎯",
-   "bg": "#0c5c2e"
-  },
-  {
-   "cat": "BBC",
-   "title": "Women's World Cup praised for not pricing out fans",
-   "iso": "2026-12-03T14:24:16.000Z",
-   "link": "https://www.bbc.com/sport/football/articles/cmx29pk5nplvo",
-   "lede": "The Maracana Stadium, Rio de Janeiro, will host the final of next year's women's World Cup. \"Excessive\" and \"insulting\" were just some of the ways fans described ticket prices for last summer's men's World Cup. The high costs left some fans feeling priced out by 'dynamic pricing' - with fees changing based on demand. This week, the first batch of tickets for next summer's women's World Cup in Brazil went on sale but attracted far fewer headlines.",
-   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/6fd9/live/b650bea0-ef16-11f1-ac3d-8f9cc99cd63e.jpg",
    "emoji": "📣",
    "bg": "#5b2d6b"
   },
   {
-   "cat": "YAHOO SPORTS",
-   "title": "U17 World Cup: Italy to face Brazil in Monday’s quarter final",
-   "iso": "2026-12-03T17:55:47.000Z",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVG1aSjdwNWxKbUJudlFuRWZJT01FN3pNWkxWbnR4RmJYMjFKNVRyZlZZU3NWYTdXVWNWUGlTTTFEOU5rRUVZUlZtRDE0dzRjWWZvaFc2dmZqeG14WDI4N0paNlNDQ1RVVjdxYzRXMmc0VjBFclpWTmFFX0p3QmFsVFp5STZTbTQ?oc=5",
-   "lede": "",
+   "cat": "FOOTBALL ITALIA",
+   "title": "Italy book U17 World Cup quarter-final spot with 2-0 victory over Belgium",
+   "iso": "2026-12-03T15:25:05.000Z",
+   "link": "https://football-italia.net/italy-book-u17-world-cup-quarter-final-spot/",
+   "lede": "The Italy squad are into the quarter-finals at the U17 World Cup thanks to a 2-0 round of 16 victory over Belgium on Thursday afternoon: Federico Croci and Giampaolo Bonifazi providing the first-half goals. The Azzurrini have a 100% win record at the tournament thanks to group stage victories over Jamaica, the Ivory Coast and Uzbekistan, a round of 32 victory over Tajikistan earlier this week and Thursday’s 2-0 victory over Belgium. Thursday’s round of 16 clash was a repeat of the U17 European Championship final held earlier this year, which Italy won on penalties. Their status as reigning European champions puts them among the favourites to go all the way at the U17 World Cup.",
+   "image": "https://icdn.football-italia.net/wp-content/uploads/2026/11/2306069278-jpg-1.jpg",
    "emoji": "🧤",
    "bg": "#2f5d2a"
   }
