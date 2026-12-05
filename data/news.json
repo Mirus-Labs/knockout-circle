@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T01:24:38.754Z",
+ "updated": "2026-12-05T01:37:56.001Z",
  "news": [
   {
    "cat": "THE STAR",
@@ -22,24 +22,32 @@
    "bg": "#3a2d6b"
   },
   {
-   "cat": "懂球帝",
-   "title": "Poland women lose 0-1 to Ireland in World Cup play-off final first leg",
-   "iso": "2026-12-04T20:32:00.000Z",
-   "link": "https://m.dongqiudi.com/en/news/336214",
-   "lede": "Live StreamsLive ScoresTV GuideBest PicksOddsAcca TipsATS Table. Poland's women's team lost 0-1 at home to Ireland in Gdansk in the first leg of the play-off final for the 2027 World Cup, leaving Nina Patalon's side needing to overturn a deficit in the return match. The only goal of the game came from a penalty, and the decision to award it provoked considerable controversy. The second leg will be played in Ireland on Saturday 5 December at 18:00.",
-   "image": "https://bi.im-g.pl/im/41/9f/1f/z33160257IER,Ewa-Pajor.jpg",
+   "cat": "조선일보",
+   "title": "Japanese Fans Dream of Winning World Cup by 2050 After U-17 Upsets",
+   "iso": "2026-12-05T01:35:46.000Z",
+   "link": "https://www.chosun.com/english/sports-en/2026/12/05/PXTWFC4DNNHDFKSEDUF7OHAPNY/",
+   "lede": "",
+   "image": "https://www.chosun.com/resizer/v2/GUZTIMBQMJRTOOBWMU3WIN3BMU.png?auth=c09db63749cb1858aabc23c1a513e08af6e35651305502f6bd186855755d52cb&width=650&height=341&smart=true",
    "emoji": "🏟️",
    "bg": "#7a5b16"
   },
   {
-   "cat": "懂球帝",
-   "title": "Venezuela and Colombia exit U-17 World Cup as Mali and Japan reach quarter-finals",
-   "iso": "2026-12-04T19:02:00.000Z",
-   "link": "https://m.dongqiudi.com/en/news/335450",
-   "lede": "Live StreamsLive ScoresTV GuideBest PicksOddsAcca TipsATS Table. Venezuela and Colombia were both eliminated as the quarter-final line-up at the 2026 U-17 World Cup was completed on Friday. Venezuela, the Vinotinto, lost 2-0 to Mali, while Colombia went down 2-1 to Japan, leaving Brazil and Argentina as the only South American teams still in the tournament in Doha, Qatar. Mali's reward is a quarter-final against another African side, Senegal, who knocked out Greece 1-0.",
-   "image": "https://imagenes.montevideo.com.uy/imgnoticias/202612/_W1200/981791.jpg",
+   "cat": "THE NEW YORK TIMES",
+   "title": "Alabama mulls opting out of bowls if SEC doesn’t let Tide skip top games: Source",
+   "iso": "2026-12-05T01:01:25.000Z",
+   "link": "https://www.nytimes.com/athletic/7837359/2026/12/04/alabama-football-bowl-game-opt-out-skip/",
+   "lede": "",
    "emoji": "🔥",
    "bg": "#7a2424"
+  },
+  {
+   "cat": "THE NEW YORK TIMES",
+   "title": "49ers QB Brock Purdy questionable to return vs. Giants with wife expecting second child - The Athletic",
+   "iso": "2026-12-05T00:56:15.000Z",
+   "link": "https://www.nytimes.com/athletic/7837226/2026/12/04/brock-purdy-49ers-quarterback-giants-mac-jones/",
+   "lede": "",
+   "emoji": "🌎",
+   "bg": "#1f4b7a"
   },
   {
    "cat": "THE NEW YORK TIMES",
@@ -47,8 +55,8 @@
    "iso": "2026-12-05T00:56:15.000Z",
    "link": "https://www.nytimes.com/athletic/7837610/2026/12/04/ohio-state-football-bowl-opt-out-college-football-playoff/",
    "lede": "",
-   "emoji": "🌎",
-   "bg": "#1f4b7a"
+   "emoji": "🎯",
+   "bg": "#0c5c2e"
   },
   {
    "cat": "THE NEW YORK TIMES",
@@ -56,25 +64,15 @@
    "iso": "2026-12-05T00:47:00.000Z",
    "link": "https://www.nytimes.com/athletic/7837560/2026/12/04/tony-petitti-big-ten-playoff-bids-usc/",
    "lede": "",
-   "emoji": "🎯",
-   "bg": "#0c5c2e"
-  },
-  {
-   "cat": "懂球帝",
-   "title": "Serbia U17 Goals Stats 2026 (U17 World Cup): Over 2.5, BTTS and Clean Sheets | All Football",
-   "iso": "2026-12-04T23:15:52.000Z",
-   "link": "https://m.dongqiudi.com/en/stats/goals/50009555-26349",
-   "lede": "Serbia U17 in the U17 World Cup 2026: 4W 0D 1L, 8 scored and 3 conceded in 5 matches. Over 2.5 goals in 20%, both teams scored in 20%, 3 clean sheets, HT/FT and every match.",
-   "image": "https://m.dongqiudi.com/allfootball/icon-192.png",
    "emoji": "📣",
    "bg": "#5b2d6b"
   },
   {
    "cat": "THE NEW YORK TIMES",
-   "title": "How to watch Big 12 Championship No. 8 Texas Tech vs. No. 2 Utah: TV channel and streaming options for December 4",
-   "iso": "2026-12-04T23:10:16.000Z",
-   "link": "https://www.nytimes.com/athletic/7836440/2026/12/04/texas-tech-vs-utah-stream-how-to-watch-dec-4-2/",
-   "lede": "",
+   "title": "Cádiz vs Sporting de Gijón Box Score - December 16, 2026 - The Athletic",
+   "iso": "2026-12-04T23:36:45.000Z",
+   "link": "https://www.nytimes.com/athletic/football/game/c%C3%A1diz-vs-sporting-de-gij%C3%B3n/4Whjt7CgCJ9LJ2or/",
+   "lede": "Get real-time Copa del Rey coverage and scores as Cádiz take on Sporting de Gijón at 12:00am GMT on December 16, 2026. The Athletic brings you the latest stats, scores, and analysis of your favorite teams.",
    "emoji": "🧤",
    "bg": "#2f5d2a"
   }
