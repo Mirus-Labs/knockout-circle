@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-06T08:14:43.471Z",
+ "updated": "2026-12-06T08:56:38.813Z",
  "news": [
+  {
+   "cat": "BBC",
+   "title": "Republic of Ireland: Women's World Cup 'the absolute pinnacle' for Brazil-bound Carla Ward",
+   "iso": "2026-12-06T08:16:02.000Z",
+   "link": "https://www.bbc.com/sport/football/articles/cmvg25j4g0jwo",
+   "lede": "Republic of Ireland qualified for a second successive World Cup with a 3-0 aggregate win over Poland. Carla Ward can point to the moment when she started to believe her side could qualify for the 2027 World Cup. It was October 2025, when her side beat Belgium 4-2 in the first leg of their Nations League promotion-relegation play-off. A 2-1 defeat followed in the second leg, but Abbie Larkin's last-gasp goal ensured they won promotion to League A on aggregate.",
+   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/cc87/live/1470bfe0-f105-11f1-881a-0f11ae8a8f1e.jpg",
+   "emoji": "⚽",
+   "bg": "#1d6f42"
+  },
   {
    "cat": "KARLOBAG.EU",
    "title": "Ireland 2-0 Poland: Women's World Cup 2027 place secured",
@@ -8,8 +18,8 @@
    "link": "https://karlobag.eu/en/sports/ireland-beat-poland-2-0-in-dublin-to-qualify-for-the-2027-women-s-world-cup-in-b-p6ehq/",
    "lede": "Ireland defeated Poland 2-0 in the playoff second leg in Dublin to secure a place at the 2027 FIFA Women's World Cup in Brazil. The match at Aviva Stadium drew 50,549 spectators, a record attendance for a women's football match in Ireland and a landmark night for the national team. AI illustration — this image is not a real photograph and does not depict an actual event. What does AI illustration mean?",
    "image": "https://karlobag.eu/images/upload/d2dbh.jpg",
-   "emoji": "⚽",
-   "bg": "#1d6f42"
+   "emoji": "🏆",
+   "bg": "#3a2d6b"
   },
   {
    "cat": "SPORTSTAR",
@@ -18,8 +28,8 @@
    "link": "https://sportstar.thehindu.com/football/womens-football/which-teams-qualified-for-fifa-women-world-cup-2027-brazil-who-can-still-qualify-soccer-wc/article71783166.ece",
    "lede": "Chennai The qualification for FIFA Women’s World Cup 2027 is reaching its business end, with most of the teams securing their spots in the tournament, set to take place in Brazil next year. Brazil will be hosting the Women’s World Cup for the first time, having staged the men’s edition a decade ago, in 2016. The upcoming women’s quadrennial showpiece is scheduled between June 24 and July 25 next year. The 2027 edition will continue to have 32 teams, expanded from 24 before the 2023 World Cup in Australia and New Zealand.",
    "image": "https://ss-i.thgim.com/public/incoming/cturzs/article71783170.ece/alternates/LANDSCAPE_1200/Brazil_Womens_World_Cup_Soccer_94682.jpg",
-   "emoji": "🏆",
-   "bg": "#3a2d6b"
+   "emoji": "🏟️",
+   "bg": "#7a5b16"
   },
   {
    "cat": "NL TIMES",
@@ -28,8 +38,28 @@
    "link": "https://nltimes.nl/2026/12/06/netherlands-women-side-book-world-cup-spot-comfortable-victory-slovenia",
    "lede": "The Netherlands women's team secured their place at the 2027 World Cup with a comfortable 3-0 victory over Slovenia in Utrecht on Tuesday. The Dutch will compete at the tournament in Brazil for the fourth consecutive time and the fourth time overall. Their best performance came in 2019, when they reached the final. The result completed a convincing 7-1 aggregate victory for the Netherlands, who had already beaten Slovenia 4-1 away from home in the first leg.",
    "image": "https://nltimes.nl/sites/nltimes.nl/files/styles/news_article_full_desktop_2x/public/2020/03/depositphotos_87227362_ds.jpg?h=addb096a",
-   "emoji": "🏟️",
-   "bg": "#7a5b16"
+   "emoji": "🔥",
+   "bg": "#7a2424"
+  },
+  {
+   "cat": "懂球帝",
+   "title": "England, Ireland and Norway qualify for 2027 Women's World Cup",
+   "iso": "2026-12-06T04:49:00.000Z",
+   "link": "https://m.dongqiudi.com/en/news/347559",
+   "lede": "Live StreamsLive ScoresTV GuideBest PicksOddsAcca TipsATS Table. England booked its place at a seventh Women's World Cup on Saturday, beating Ukraine 3-0 at Wembley to complete a 7-0 aggregate victory in its two-legged European qualifying playoff. The European champion, runner-up to Spain at the 2023 World Cup, had taken a 4-0 lead in the first leg and finished the job at home. The 2027 tournament will be held in Brazil from June 24 to July 25.",
+   "image": "https://ss-i.thgim.com/public/incoming/h4guk7/article71783091.ece/alternates/LANDSCAPE_1200/2026-12-05T202848Z_1644868501_UP1EMC51DFMLG_RTRMADP_3_SOCCER-WORLDCUP-ENG-UKR.JPG",
+   "emoji": "🌎",
+   "bg": "#1f4b7a"
+  },
+  {
+   "cat": "DECCAN CHRONICLE",
+   "title": "Ireland, England, Italy Qualify For Women's World Cup; Iceland Make Historic Debut",
+   "iso": "2026-12-06T04:40:41.000Z",
+   "link": "https://www.deccanchronicle.com/sports/football/ireland-england-italy-qualify-for-womens-world-cup-iceland-make-historic-debut-2011289",
+   "lede": "Iceland qualified for the Women's World Cup for the first time on Saturday, and was joined by Ireland, England, Italy, the Netherlands, Norway and Sweden. Norway and Sweden secured aggregate playoff wins over Wales and Scotland, respectively, to preserve the Scandinavian countries' record of playing at every World Cup. Switzerland's hopes of qualifying for next year's tournament in Brazil were dashed when Barcelona star Sydney Schertenleib missed a late penalty in a 1-1 second leg playoff draw with Austria in Vienna, giving Austria a 2-1 win on aggregate after its 1-0 win in Bern on Tuesday. Austria faced an anxious wait to see if it qualified directly as one of the seven best-ranked European playoff winners, before learning it faces another intercontinental playoff qualification tournament.",
+   "image": "https://www.deccanchronicle.com/h-upload/2026/12/06/2122939-qualified.jpg",
+   "emoji": "🎯",
+   "bg": "#0c5c2e"
   },
   {
    "cat": "SPORTSTAR",
@@ -38,45 +68,16 @@
    "link": "https://sportstar.thehindu.com/football/womens-football/fifa-women-world-cup-2027-qualifiers-results-england-ireland-norway-qualify-for-wc-in-brazil/article71783092.ece",
    "lede": "London England secured a place at a seventh Women’s World Cup on Saturday, beating Ukraine 3-0 at Wembley to complete a 7-0 ​aggregate victory in its two-legged European qualifying playoff. The European champion and runner-up to Spain ‌at the 2023 World Cup established a 4-0 lead in the ​first leg and completed the formalities in front of the ⁠home crowd to secure another appearance on football’s biggest stage, which will be held from June 24 to July 25 in Brazil. At Wembley, Alessia Russo struck in ‌the 15th minute when she pounced on a chipped ball from ‌Keira ⁠Walsh following a scramble in the Ukraine penalty area, steering a ⁠first-time finish past Kateryna Samson from close range. Beth Mead struck in the 79th minute, while Georgia Stanway padded England’s lead with an 81st-minute goal.",
    "image": "https://ss-i.thgim.com/public/incoming/h4guk7/article71783091.ece/alternates/LANDSCAPE_1200/2026-12-05T202848Z_1644868501_UP1EMC51DFMLG_RTRMADP_3_SOCCER-WORLDCUP-ENG-UKR.JPG",
-   "emoji": "🔥",
-   "bg": "#7a2424"
-  },
-  {
-   "cat": "懂球帝",
-   "title": "Carla Ward's Ireland close on World Cup before Poland decider at Lansdowne Road",
-   "iso": "2026-12-06T01:03:00.000Z",
-   "link": "https://m.dongqiudi.com/en/news/346927",
-   "lede": "Live StreamsLive ScoresTV GuideBest PicksOddsAcca TipsATS Table. Carla Ward will face the media at Lansdowne Road on Saturday night in very different circumstances from her unveiling almost two years ago, when a press conference intended to present the new Ireland manager was overtaken by questions about the dismissal of her predecessors. FAI officials David Courell and Marc Canham took the questions while Ward sat between them, and nine months into the job she said she still felt her work was being overshadowed. \"I would say that since I've come into the job 80% hasn't been football,\" she said at the time.",
-   "image": "https://www.irishexaminer.com/cms_media/module_img/10626/5313288_7_org_96425_3091855.jpg",
-   "emoji": "🌎",
-   "bg": "#1f4b7a"
-  },
-  {
-   "cat": "TRIBALFOOTBALL",
-   "title": "South Africa near World Cup after trashing of Uzbekistan",
-   "iso": "2026-12-06T00:17:23.000Z",
-   "link": "https://www.tribalfootball.com/article/south-africa-near-world-cup-after-trashing-of-uzbekistan-ed2fefb7-b644-4e2a-95bb-e9a65476b7e3",
-   "lede": "Banyana finished second behind Ghana in the qualification pool in Morocco, but that was enough to advance to the next stage. They won all three of their matches without conceding a goal. Coach Desiree Ellis’ side dominated possession but rode their luck at times before goals from Hildah Magaia, Sinoxolo Cesane and Linda Motlhalo in the final 12 minutes of regulation time won the day. It was only their fourth win against Asian opposition and the second time they have beaten the Uzbeks 3-0, following a triumph in 2023.",
-   "image": "https://livesport-ott-images.ssl.cdn.cra.cz/r1200xfq60/087bf77b-7d2f-4bd2-b3cf-af3ef8a4cdfd.jpeg",
-   "emoji": "🎯",
-   "bg": "#0c5c2e"
-  },
-  {
-   "cat": "懂球帝",
-   "title": "Elle Duncan leaves USA Sports to host Netflix's 2027 Women's World Cup coverage",
-   "iso": "2026-12-06T00:17:00.000Z",
-   "link": "https://m.dongqiudi.com/en/news/346721",
-   "lede": "Live StreamsLive ScoresTV GuideBest PicksOddsAcca TipsATS Table. Elle Duncan has announced she is leaving USA Sports to head Netflix's coverage of the 2027 FIFA Women's World Cup, which will be held in Brazil from June 24 to July 25, 2027, with matches shown on Netflix. Duncan revealed the move in a 16-item Instagram carousel, explaining that the tournament's month-long span of the WNBA schedule left her unable to cover both. The 2027 WNBA season begins on May 7 and runs until late October, depending on whether the WNBA Finals go the distance.",
-   "image": "https://hermes.media.transform.aol.com/78e40a2910cece9ba09a944abaf92ea873c6c42b/w_1200,c_scale,f_auto,q_auto/https://hermes.media.static.aol.com/media/2026/12/05/1df76bea-1eeb-36e3-b71a-a14cdb501eb0/3db2e6a1-82ac-48fe-9dca-ced1d311ff2c.jpg",
    "emoji": "📣",
    "bg": "#5b2d6b"
   },
   {
-   "cat": "THE GUARDIAN",
-   "title": "Lionesses face fresh cycle challenge of blending old and new in time for World Cup | Suzanne Wrack",
-   "iso": "2026-12-06T08:02:00.000Z",
-   "link": "https://www.theguardian.com/football/2026/dec/06/lionesses-womens-world-cup-england-ukraine",
-   "lede": "",
+   "cat": "TRIBALFOOTBALL",
+   "title": "Sweden reach Women's World Cup despite home defeat to Scotland",
+   "iso": "2026-12-06T03:43:32.000Z",
+   "link": "https://www.tribalfootball.com/article/soccer-world-cup-women-sweden-reach-women-s-world-cup-despite-home-defeat-to-scotland-de66055d-d6fa-4a44-833f-503f414b7054",
+   "lede": "A 2-0 first-leg victory in Paisley on 1st December gave Sweden an advantage that many expected them to build upon back at home, but instead, it was a backs-to-the-wall performance that ended in a 1-0 loss and sneak into the World Cup with a 2-1 aggregate victory. Scotland began brightly and enjoyed the bulk of possession in a first half that lacked cutting edge, with the visitors having the only shot on goal. If the visitors edged the opening 45 minutes, then the second was one-way traffic in their favour, as they broke the deadlock just after the hour mark when Lauren Davidson bundled the ball in following a melee inside the Swedish box.",
+   "image": "https://livesport-ott-images.ssl.cdn.cra.cz/r1200xfq60/6e5c5113-d13c-4f64-95ad-057a6458bd2d.jpeg",
    "emoji": "🧤",
    "bg": "#2f5d2a"
   }
