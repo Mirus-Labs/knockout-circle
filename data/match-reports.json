@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T08:20:22.246Z",
+ "updated": "2026-12-11T02:02:21.546Z",
  "source": "FIFA Training Centre",
  "sourceUrl": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
  "matches": {
@@ -188,10 +188,9 @@
      "cards": null
     }
    },
-   "reportUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/fu17wc/2026/PMSR-M03-KOR-V-UGA.pdf",
+   "reportUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/fifa-world-cup/2026/PMSR-M03-CAN-V-BIH-V2.pdf",
    "source": "FIFA Training Centre",
-   "updatedAt": "2026-07-11T19:24:29.121Z",
-   "parseError": "report identity did not validate"
+   "updatedAt": "2026-12-11T02:02:19.168Z"
   },
   "4": {
    "parserVersion": 4,
@@ -366,10 +365,9 @@
      "cards": null
     }
    },
-   "reportUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/fu17wc/2026/PMSR-M04-NCL-V-ECU.pdf",
+   "reportUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/fifa-world-cup/2026/PMSR-M04-USA-V-PAR.pdf",
    "source": "FIFA Training Centre",
-   "updatedAt": "2026-07-11T19:24:35.516Z",
-   "parseError": "report identity did not validate"
+   "updatedAt": "2026-12-11T02:02:19.742Z"
   },
   "5": {
    "parserVersion": 4,
@@ -538,10 +536,9 @@
      "cards": null
     }
    },
-   "reportUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/fu17wc/2026/PMSR-M05-ARG-V-AUS.pdf",
+   "reportUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/fifa-world-cup/2026/PMSR-M05-HAI-V-SCO.pdf",
    "source": "FIFA Training Centre",
-   "updatedAt": "2026-07-11T19:24:32.412Z",
-   "parseError": "report identity did not validate"
+   "updatedAt": "2026-12-11T02:02:19.409Z"
   },
   "6": {
    "parserVersion": 4,
@@ -716,10 +713,9 @@
      "cards": null
     }
    },
-   "reportUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/fu17wc/2026/PMSR-M06-MOZ-V-DEN.pdf",
+   "reportUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/fifa-world-cup/2026/PMSR-M06-AUS-V-TUR.pdf",
    "source": "FIFA Training Centre",
-   "updatedAt": "2026-07-11T19:24:36.282Z",
-   "parseError": "report identity did not validate"
+   "updatedAt": "2026-12-11T02:02:19.843Z"
   },
   "7": {
    "parserVersion": 4,
@@ -894,10 +890,9 @@
      "cards": null
     }
    },
-   "reportUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/fu17wc/2026/PMSR-M07-FRA-V-HAI.pdf",
+   "reportUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/fifa-world-cup/2026/PMSR-M07-BRA-V-MAR%20POST-V2.pdf",
    "source": "FIFA Training Centre",
-   "updatedAt": "2026-07-11T19:24:33.239Z",
-   "parseError": "report identity did not validate"
+   "updatedAt": "2026-12-11T02:02:19.514Z"
   },
   "8": {
    "parserVersion": 4,
@@ -1072,10 +1067,9 @@
      "cards": null
     }
    },
-   "reportUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/fu17wc/2026/PMSR-M08-KSA-V-URU.pdf",
+   "reportUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/fifa-world-cup/2026/PMSR-M08-QAT-V-SUI.pdf",
    "source": "FIFA Training Centre",
-   "updatedAt": "2026-07-11T19:24:29.457Z",
-   "parseError": "report identity did not validate"
+   "updatedAt": "2026-12-11T02:02:19.300Z"
   },
   "9": {
    "parserVersion": 4,
@@ -1250,10 +1244,9 @@
      "cards": null
     }
    },
-   "reportUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/fu17wc/2026/PMSR-M09-ITA-V-JAM.pdf",
+   "reportUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/fifa-world-cup/2026/PMSR-M09-CIV-V-ECU.pdf",
    "source": "FIFA Training Centre",
-   "updatedAt": "2026-07-11T19:24:38.670Z",
-   "parseError": "report identity did not validate"
+   "updatedAt": "2026-12-11T02:02:20.118Z"
   },
   "10": {
    "parserVersion": 4,
@@ -1605,10 +1598,9 @@
      "cards": null
     }
    },
-   "reportUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/fu17wc/2026/PMSR-M11-SEN-V-CRO.pdf",
+   "reportUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/fifa-world-cup/2026/PMSR-M11-NED-V-JPN.pdf",
    "source": "FIFA Training Centre",
-   "updatedAt": "2026-07-11T19:24:41.826Z",
-   "parseError": "report identity did not validate"
+   "updatedAt": "2026-12-11T02:02:20.198Z"
   },
   "12": {
    "parserVersion": 4,
@@ -1783,10 +1775,9 @@
      "cards": null
     }
    },
-   "reportUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/fu17wc/2026/PMSR-M12-CUB-V-TJK.pdf",
+   "reportUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/fifa-world-cup/2026/PMSR-M12-SWE-V-TUN.pdf",
    "source": "FIFA Training Centre",
-   "updatedAt": "2026-07-11T19:24:42.433Z",
-   "parseError": "report identity did not validate"
+   "updatedAt": "2026-12-11T02:02:20.285Z"
   },
   "13": {
    "parserVersion": 4,
@@ -1961,10 +1952,9 @@
      "cards": null
     }
    },
-   "reportUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/fu17wc/2026/PMSR-M13-MLI-V-NZL.pdf",
+   "reportUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/fifa-world-cup/2026/PMSR-M13-KSA-V-URU.pdf",
    "source": "FIFA Training Centre",
-   "updatedAt": "2026-07-11T19:24:46.908Z",
-   "parseError": "report identity did not validate"
+   "updatedAt": "2026-12-11T02:02:20.797Z"
   },
   "14": {
    "parserVersion": 4,
@@ -2133,10 +2123,9 @@
      "cards": null
     }
    },
-   "reportUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/fu17wc/2026/PMSR-M14-BEL-V-VIE.pdf",
+   "reportUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/fifa-world-cup/2026/PMSR-M14-ESP-V-CPV.pdf",
    "source": "FIFA Training Centre",
-   "updatedAt": "2026-07-11T19:24:47.232Z",
-   "parseError": "report identity did not validate"
+   "updatedAt": "2026-12-11T02:02:20.879Z"
   },
   "15": {
    "parserVersion": 4,
@@ -2311,10 +2300,9 @@
      "cards": null
     }
    },
-   "reportUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/fu17wc/2026/PMSR-M15-ESP-V-CHN.pdf",
+   "reportUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/fifa-world-cup/2026/PMSR-M15-IRN-V-NZL.pdf",
    "source": "FIFA Training Centre",
-   "updatedAt": "2026-07-11T19:24:44.536Z",
-   "parseError": "report identity did not validate"
+   "updatedAt": "2026-12-11T02:02:20.518Z"
   },
   "16": {
    "parserVersion": 4,
@@ -2489,10 +2477,9 @@
      "cards": null
     }
    },
-   "reportUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/fu17wc/2026/PMSR-M16-FIJ-V-MAR.pdf",
+   "reportUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/fifa-world-cup/2026/PMSR-M16-BEL-V-EGY.pdf",
    "source": "FIFA Training Centre",
-   "updatedAt": "2026-07-11T19:24:44.909Z",
-   "parseError": "report identity did not validate"
+   "updatedAt": "2026-12-11T02:02:20.606Z"
   },
   "17": {
    "parserVersion": 4,
@@ -2838,10 +2825,9 @@
      "cards": null
     }
    },
-   "reportUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/fu17wc/2026/PMSR-M18-TAN-V-CRC.pdf",
+   "reportUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/fifa-world-cup/2026/PMSR-M18-IRQ-V-NOR.pdf",
    "source": "FIFA Training Centre",
-   "updatedAt": "2026-07-11T19:24:49.234Z",
-   "parseError": "report identity did not validate"
+   "updatedAt": "2026-12-11T02:02:20.958Z"
   },
   "19": {
    "parserVersion": 4,
@@ -3535,10 +3521,9 @@
      "cards": null
     }
    },
-   "reportUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/fu17wc/2026/PMSR-M22-CMR-V-VEN.pdf",
+   "reportUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/fifa-world-cup/2026/PMSR-M22-ENG-V-CRO.pdf",
    "source": "FIFA Training Centre",
-   "updatedAt": "2026-07-11T19:24:56.828Z",
-   "parseError": "report identity did not validate"
+   "updatedAt": "2026-12-11T02:02:21.264Z"
   },
   "23": {
    "parserVersion": 4,
@@ -3707,10 +3692,9 @@
      "cards": null
     }
    },
-   "reportUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/fu17wc/2026/PMSR-M23-JPN-V-COL.pdf",
+   "reportUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/fifa-world-cup/2026/PMSR-M23-POR-V-COD.pdf",
    "source": "FIFA Training Centre",
-   "updatedAt": "2026-07-11T19:24:53.429Z",
-   "parseError": "report identity did not validate"
+   "updatedAt": "2026-12-11T02:02:21.063Z"
   },
   "24": {
    "parserVersion": 4,
@@ -3879,10 +3863,9 @@
      "cards": null
     }
    },
-   "reportUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/fu17wc/2026/PMSR-M24-SRB-V-HON.pdf",
+   "reportUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/fifa-world-cup/2026/PMSR-M24-UZB-V-COL-V2.pdf",
    "source": "FIFA Training Centre",
-   "updatedAt": "2026-07-11T19:24:53.796Z",
-   "parseError": "report identity did not validate"
+   "updatedAt": "2026-12-11T02:02:21.158Z"
   },
   "25": {
    "parserVersion": 4,
@@ -9548,10 +9531,9 @@
      "cards": null
     }
    },
-   "reportUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/fu17wc/2026/PMSR-M57-UZB-V--ITA.pdf",
+   "reportUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/fifa-world-cup/2026/PMSR-M57-JPN-V-SWE.pdf",
    "source": "FIFA Training Centre",
-   "updatedAt": "2026-07-11T19:24:43.627Z",
-   "parseError": "report identity did not validate"
+   "updatedAt": "2026-12-11T02:02:20.348Z"
   },
   "58": {
    "parserVersion": 4,
@@ -9726,10 +9708,9 @@
      "cards": null
     }
    },
-   "reportUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/fu17wc/2026/PMSR-M58-JAM-V--CIV.pdf",
+   "reportUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/fifa-world-cup/2026/PMSR-M58-TUN-V-NED.pdf",
    "source": "FIFA Training Centre",
-   "updatedAt": "2026-07-11T19:24:44.220Z",
-   "parseError": "report identity did not validate"
+   "updatedAt": "2026-12-11T02:02:20.419Z"
   },
   "59": {
    "parserVersion": 4,
@@ -9904,10 +9885,9 @@
      "cards": null
     }
    },
-   "reportUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/fu17wc/2026/PMSR-M59-TJK-V--SEN.pdf",
+   "reportUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/fifa-world-cup/2026/PMSR-M59-TUR-v-USA.pdf",
    "source": "FIFA Training Centre",
-   "updatedAt": "2026-07-11T19:24:37.938Z",
-   "parseError": "report identity did not validate"
+   "updatedAt": "2026-12-11T02:02:19.941Z"
   },
   "60": {
    "parserVersion": 4,
@@ -10082,10 +10062,9 @@
      "cards": null
     }
    },
-   "reportUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/fu17wc/2026/PMSR-M60-CRO-V--CUB.pdf",
+   "reportUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/fifa-world-cup/2026/PMSR-M60-PAR-V-AUS.pdf",
    "source": "FIFA Training Centre",
-   "updatedAt": "2026-07-11T19:24:38.299Z",
-   "parseError": "report identity did not validate"
+   "updatedAt": "2026-12-11T02:02:20.008Z"
   },
   "61": {
    "parserVersion": 4,
@@ -10791,10 +10770,9 @@
      "cards": null
     }
    },
-   "reportUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/fu17wc/2026/PMSR-M64-CHN-V--FIJ.pdf",
+   "reportUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/fifa-world-cup/2026/PMSR-M64-NZL-V-BEL.pdf",
    "source": "FIFA Training Centre",
-   "updatedAt": "2026-07-11T19:24:46.515Z",
-   "parseError": "report identity did not validate"
+   "updatedAt": "2026-12-11T02:02:20.709Z"
   },
   "65": {
    "parserVersion": 4,
