@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-17T01:26:18.846Z",
+ "updated": "2026-12-17T03:16:08.496Z",
  "news": [
+  {
+   "cat": "ALLFOOTBALL",
+   "title": "OFFICIAL: FIFA grants CONMEBOL 3 direct seats for 2030 World Cup",
+   "iso": "2026-12-16T22:39:03.000Z",
+   "link": "https://www.allfootballapp.com/articles/6210319-official-fifa-grants-conmebol-3-direct",
+   "lede": "According to CONMEBOL’s official website, the FIFA Council approved three additional direct qualification spots for South America on December 16, local time. Including two intercontinental playoff spots and the three host nations, as a result, CONMEBOL could have up to 8 teams competing at the 2030 World Cup. The 2030 World Cup will mark the tournament’s centenary, with the inaugural edition having been held in Uruguay in 1930. Argentina, Paraguay and Uruguay have already secured their places in the tournament as hosts.",
+   "image": "https://img.allfootballapp.com/www1/M00/19/69/1200x-/-/-/rBAAN2si8wqABwNhAABYCcUhf1k201.jpg",
+   "emoji": "⚽",
+   "bg": "#1d6f42"
+  },
   {
    "cat": "懂球帝",
    "title": "Lindsey Vonn: 84 World Cup Wins, Three Olympic Medals and 2026 Crash",
@@ -8,8 +18,8 @@
    "link": "https://m.dongqiudi.com/en/news/445390",
    "lede": "Live StreamsLive ScoresTV GuideLatest News. Lindsey Vonn is an American alpine ski racer whose career includes three Olympic medals, four overall World Cup titles and a return to competition after retiring in 2019. She came back in 2024 and reached 84 World Cup victories before a crash ended her 2026 Olympic downhill run. Vonn was born Lindsey Kildow on October 18, 1984, in Saint Paul, Minnesota.",
    "image": "https://cdn2.webtech360.com/img/news/1226/who-is-lindsey-vonn-a-quick-guide-to-the-skiing_9otowj22.webp",
-   "emoji": "⚽",
-   "bg": "#1d6f42"
+   "emoji": "🏆",
+   "bg": "#3a2d6b"
   },
   {
    "cat": "NINE.COM.AU",
@@ -18,8 +28,8 @@
    "link": "https://www.nine.com.au/sport/football/fifa-peace-prize-change-after-donald-trump-controversy-backlash-20261217-p61n5j.html",
    "lede": "FIFA has pledged to overhaul its ‘Peace Prize’, and the eligibility criteria in particular, after it was controversially awarded to Donald Trump last year. The FIFA Council during a meeting in Doha this week voted for the prize to undergo a “revamp and relaunch”, in line with recommendations made by its football social responsibility committee. Infantino, right, presented Trump with the inaugural FIFA Peace Price during the World Cup draw back in December. As a result, the honour will not be awarded this year.",
    "image": "https://static.ffx.io/images/$zoom_0.1497%2C$multiply_4%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_30/t_crop_custom/c_scale%2Cw_1200%2Cq_88%2Cf_auto/6971b858a82dfea689bf89d49250ab6670032093",
-   "emoji": "🏆",
-   "bg": "#3a2d6b"
+   "emoji": "🏟️",
+   "bg": "#7a5b16"
   },
   {
    "cat": "THE INDEPENDENT",
@@ -28,56 +38,43 @@
    "link": "https://www.independent.co.uk/sport/football/fifa-folarin-balogun-world-cup-2026-trump-infantino-b3104147.html",
    "lede": "Folarin Balogun was cleared to play in USA’s last-16 match at the World Cup despite being sent off in the previous round. Want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today. Fifa has agreed to conduct a review into the controversy involving Folarin Balogun at last summer’s World Cup, the Press Association understands.",
    "image": "https://static.independent.co.uk/2026/08/31/21/2284976935..?trim=0,17,0,16&width=1200&height=800&crop=1200:800",
-   "emoji": "🏟️",
-   "bg": "#7a5b16"
-  },
-  {
-   "cat": "FRIENDS OF FOOTBALL",
-   "title": "Turmoil at Tommy Smith’s former club as World Cup money remains unpaid",
-   "iso": "2026-12-16T20:08:25.000Z",
-   "link": "https://www.friendsoffootballnz.com/2026/12/17/turmoil-at-tommy-smiths-former-club-as-world-cup-money-remains-unpaid/",
-   "lede": "The former club of All Whites defender Tommy Smith say unpaid fees for him have contributed to the financial turmoil they face. National League South club Braintree Town have lost their manager, chairman and vice-chairman as they continue to grapple with financial problems, including unpaid wages to players. The sixth-tier club say FIFA still owes them £175,000 (about NZ$400,000) following Smith’s involvement in this year’s FIFA Men’s World Cup. Main photo: Tommy Smith (right) with former All Whites head coach Darren Bazeley.",
-   "image": "https://www.friendsoffootballnz.com/wp-content/uploads/2026/12/Tommy-Smith-Darren-Bazeley.jpg",
    "emoji": "🔥",
    "bg": "#7a2424"
   },
   {
-   "cat": "TALKSPORT",
-   "title": "Argentina among three nations handed automatic 2030 World Cup spot despite hosting just one game",
-   "iso": "2026-12-16T20:02:13.000Z",
-   "link": "https://talksport.com/football/4772770/argentina-automatic-spot-2030-world-cup-fifa/",
-   "lede": "The next tournament marks the competition's centenary edition, and is being joint-hosted by six nations, with the majority of matches taking place in Spain, Portugal and Morocco. In addition to this, three special anniversary games are set to be played in Uruguay, Argentina and Paraguay. This is due to the historical significance of the three South American nations - with Uruguay winning the inaugural 1930 World Cup, where they beat Argentina in the final. Paraguay, meanwhile, is home to the headquarters of South American governing body CONMEBOL, the oldest of the six continental football federations.",
-   "image": "https://talksport.com/wp-content/uploads/2026/07/enzo-fernandez-argentina-celebrates-scoring-1095577108.jpg?strip=all&quality=100&w=1920&h=1080&crop=1",
+   "cat": "FRIENDS OF FOOTBALL",
+   "title": "Turmoil at Tommy Smith’s former club as World Cup money remains unpaid",
+   "iso": "2026-12-16T20:18:08.000Z",
+   "link": "https://www.friendsoffootballnz.com/2026/12/17/turmoil-at-tommy-smiths-former-club-as-world-cup-money-remains-unpaid/",
+   "lede": "The former club of All Whites defender Tommy Smith say unpaid fees for him have contributed to the financial turmoil they face. National League South club Braintree Town have lost their manager, chairman and vice-chairman as they continue to grapple with financial problems, including unpaid wages to players. The sixth-tier club say FIFA still owes them £175,000 (about NZ$400,000) following Smith’s involvement in this year’s FIFA Men’s World Cup. Main photo: Tommy Smith (right) with former All Whites head coach Darren Bazeley.",
+   "image": "https://www.friendsoffootballnz.com/wp-content/uploads/2026/12/Tommy-Smith-Darren-Bazeley.jpg",
    "emoji": "🌎",
    "bg": "#1f4b7a"
   },
   {
-   "cat": "THE IRISH NEWS",
-   "title": "Argentina football: New books explore the stories behind Maradona, Messi and the Hand of God",
-   "iso": "2026-12-16T20:00:00.000Z",
-   "link": "https://www.irishnews.com/sport/soccer/argentina-football-new-books-explore-the-stories-behind-maradona-messi-and-the-hand-of-god-JXGAQ2AOQJGNVKDMGDS6EQ6K6E/",
-   "lede": "Even before this summer’s World Cup Argentina were probably the most divisive team in all of soccer. There’s no middle ground as far as La Albiceleste: you either love them or loathe them. On this island they probably sell more jerseys than any international teams apart from the Republic of Ireland and Northern Ireland. Obviously, Argentina acquired many admirers off the backs of two of the greatest footballers ever, Diego Maradona and Lionel Messi.",
-   "image": "https://www.irishnews.com/resizer/v2/HWMZ2L3JP5F2JN4HWAP433UZX4.tiff?smart=true&auth=e9b3254cc0f6bdd13fbf5f851f95487bde51ca6d11f65a936263483e196d4d3e&width=1200&height=630",
+   "cat": "MODERN GHANA",
+   "title": "Africa secures nine automatic places for 2030 FIFA World Cup",
+   "iso": "2026-12-17T02:10:00.000Z",
+   "link": "https://www.modernghana.com/sports/1554291/africa-secures-nine-automatic-places-for-2030-fifa.html",
+   "lede": "",
    "emoji": "🎯",
    "bg": "#0c5c2e"
   },
   {
-   "cat": "APA.AZ",
-   "title": "Date of FIFA U-20 World Cup 2027 final changed",
-   "iso": "2026-12-16T19:05:00.000Z",
-   "link": "https://en.apa.az/football/date-of-fifa-u-20-world-cup-2027-final-changed-542763",
-   "lede": "A meeting of the Bureau of the FIFA Council was held today in Doha, the capital of Qatar, Apasport.az reports. At the meeting, the date of the final match of the FIFA U-20 World Cup 2027, which will be jointly hosted by Azerbaijan and Uzbekistan, was changed. According to the decision, the tournament will be held from September 17 to October 10, 2027. In order to contribute to protecting the health and well-being of players, it was agreed that the final match would take place on October 10 instead of October 9.",
-   "image": "https://en.apa.az/storage/news/2026/december/16/big/6b22e0a86a5656b22e0a86a56617974478486b22e0a86a5636b22e0a86a564.webp",
+   "cat": "MODERN GHANA",
+   "title": "FIFA approves $250m Club World Cup solidarity fund for clubs worldwide",
+   "iso": "2026-12-17T02:06:00.000Z",
+   "link": "https://www.modernghana.com/sports/1554290/fifa-approves-250m-club-world-cup-solidarity-fund.html",
+   "lede": "",
    "emoji": "📣",
    "bg": "#5b2d6b"
   },
   {
-   "cat": "懂球帝",
-   "title": "Switzerland Women's Coach Rafel Navarro Stays After World Cup Exit, Lives in Spain",
-   "iso": "2026-12-16T19:03:00.000Z",
-   "link": "https://m.dongqiudi.com/en/news/444116",
-   "lede": "Live StreamsLive ScoresTV GuideBest PicksOddsAcca TipsATS Table. Rafel Navarro will remain as head coach of the Switzerland women's national team despite the side's failure to qualify for the World Cup, Swiss Football Association president Peter Knäbel has confirmed. Navarro's contract runs until 2029. Switzerland were eliminated in World Cup qualifying by Austria, scoring just one goal across the two legs, a result that also costs the association and the players their World Cup bonuses.",
-   "image": "https://m.dongqiudi.com/_zb/og/50003322-50001931.png",
+   "cat": "THE AUSTRALIAN",
+   "title": "World Cup drinks breaks – then came ad fury and 27min show",
+   "iso": "2026-12-17T01:53:46.000Z",
+   "link": "https://www.theaustralian.com.au/sport/football/fifa-forced-into-policy-review-over-controversial-world-cup-hydration-and-halftime-breaks/news-story/54236374bf372f29a3ae6968f4c42ced",
+   "lede": "",
    "emoji": "🧤",
    "bg": "#2f5d2a"
   }
