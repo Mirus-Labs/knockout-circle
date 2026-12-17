@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-17T07:48:14.441Z",
+ "updated": "2026-12-17T10:22:20.538Z",
  "news": [
+  {
+   "cat": "CHOSUNBIZ",
+   "title": "FIFA keeps 48-team format for 2030 World Cup, with Asia retaining 8 spots",
+   "iso": "2026-12-17T09:50:00.000Z",
+   "link": "https://biz.chosun.com/en/en-sports/2026/12/17/WGC5L5QFPRHMRMFVMGLPP56VEU/",
+   "lede": "China's quest to reach the World Cup will remain out of reach even by 2030. The International Federation of Association Football (FIFA) has effectively rejected a plan to expand the 2030 World Cup to 64 teams and decided to keep the 48-team format. The Associated Press (AP) reported on the 17th, \"The FIFA Council met in Doha, Qatar, and agreed on the allocation of continental qualifying spots for the 2030 World Cup.\" The most striking issue is the number of participating teams.",
+   "image": "https://biz.chosun.com/resizer/v2/MY2DGMDCMMZTIZTGMJQWINZWMM.jpg?auth=0f544a3f7a8686005c3581e5afa8c1c73fd3ad83e70f9b157acffeaf73d3abb6&width=594&height=311&smart=true",
+   "emoji": "⚽",
+   "bg": "#1d6f42"
+  },
+  {
+   "cat": "TÜRKIYE TODAY",
+   "title": "FIFA sets $250M fund for teams outside Club World Cup",
+   "iso": "2026-12-17T09:23:16.000Z",
+   "link": "https://www.turkiyetoday.com/sports/fifa-sets-250m-fund-for-teams-outside-club-world-cup-3234715",
+   "lede": "FIFA has approved a $250 million solidarity fund to channel revenue from the 2025 Club World Cup into developing club football worldwide, according to the governing body's announcement. The FIFA Council backed the program at its meeting Wednesday in Doha, Qatar's capital. The money is intended for clubs that did not play in the 2025 tournament. Half of the fund will go to clubs in Europe under an agreement with European Football Clubs (EFC), the body representing the continent's clubs.",
+   "image": "https://img.turkiyetoday.com/images/2026/12/17/fifa-shares-club-world-cup-money-with-teams-that-missed-out-3234715_20261217120255.jpeg",
+   "emoji": "🏆",
+   "bg": "#3a2d6b"
+  },
+  {
+   "cat": "PAN AFRICAN VISIONS",
+   "title": "Morocco: The Making of a Global Football Powerhouse",
+   "iso": "2026-12-17T08:29:32.000Z",
+   "link": "https://panafricanvisions.com/2026/12/morocco-the-making-of-a-global-football-powerhouse/",
+   "lede": "From historic World Cup performances and successive continental honours to billion-dollar infrastructure projects, Morocco is rewriting the story of African football and making a compelling case to host the 2030 FIFA World Cup final. By Ajong Mbapndah L and Boris Esono Nwenfor After five unsuccessful bids to host the FIFA World Cup, Morocco finds itself in a position few would have imagined two decades ago. The North African kingdom is not only preparing to co-host the centenary edition of football’s biggest tournament alongside Spain and Portugal in 2030, but is also mounting a serious challenge to stage its final. On the pitch, Moroccan footballers are commanding some of the biggest transfer fees in Europe, the national teams are collecting international honours, and the country has become a preferred destination for major African football competitions.",
+   "image": "https://panafricanvisions.com/wp-content/uploads/2026/12/fa-1.jpg",
+   "emoji": "🏟️",
+   "bg": "#7a5b16"
+  },
+  {
+   "cat": "VIJESTI.ME",
+   "title": "Clubs that didn't play in the World Cup also receive money from FIFA - they will share $250 million",
+   "iso": "2026-12-17T07:42:45.000Z",
+   "link": "https://en.vijesti.me/sports-e/football-c/841832/Even-clubs-that-didn%27t-play-in-the-World-Cup-receive-money-from-FIFA--they-will-share-%24250-million.",
+   "lede": "The International Football Federation (FIFA) announced that a total of $250 million will be distributed to clubs that did not qualify for last year's Club World Cup, half of which will go to European clubs. The total amount earmarked for Europe's more than 650 clubs is less than the money won by champions Chelsea. The London club earned more than $130 million from FIFA from a $1 billion fund that was divided among the 32 clubs that took part in last year's tournament in the United States. FIFA added that the so-called solidarity fund was \"designed to ensure that clubs from around the world who did not participate in the tournament also share in its success.\"",
+   "image": "https://www.vijesti.me/data/images/2025/06/14/15/5652857_2409580_share.jpg",
+   "emoji": "🔥",
+   "bg": "#7a2424"
+  },
+  {
+   "cat": "THE STRAITS TIMES",
+   "title": "Belgium consider legal action over Balogun World Cup case",
+   "iso": "2026-12-17T07:10:00.000Z",
+   "link": "https://www.straitstimes.com/sport/football/belgium-consider-legal-action-over-balogun-world-cup-case",
+   "lede": "US striker Folarin Balogun before the start of their World Cup match with Belgium on July 6. The Belgian Football Association (RBFA) said it is considering legal action after FIFA did not approve an expected rule change prompted by its handling of US striker Folarin Balogun’s red card at this summer’s World Cup. The RBFA said on October that FIFA had committed to revising Article 27 of its Disciplinary Code, which allows the implementation of a disciplinary sanction to be suspended in exceptional circumstances. The decision followed criticism of FIFA’s move to suspend Balogun’s automatic one-match ban for a red card, allowing the striker to play against Belgium in their last-16 clash.",
+   "image": "https://cassette.sphdigital.com.sg/image/straitstimes/c08a584deee266e774170af1ac3d54a726bf44259be9422a0b088d180c82f5d1?t=og",
+   "emoji": "🌎",
+   "bg": "#1f4b7a"
+  },
   {
    "cat": "3NEWS",
    "title": "FIFA confirms nine direct 2030 World Cup places for Africa and US$250m club fund",
@@ -8,76 +58,25 @@
    "link": "https://3news.com/sports/football/fifa-2030-world-cup-africa-slots",
    "lede": "Africa also gets two intercontinental play-off slots, US$30 million for non-participating clubs and up to US$25 million per association through 2030. FIFA has allocated Africa nine direct places and two intercontinental play-off slots for the 2030 World Cup while approving a US$250 million club solidarity fund. The FIFA Council announced the decisions in a statement from Doha on Wednesday, December 16, ahead of the Intercontinental Cup final won by Paris Saint-Germain against Mamelodi Sundowns. FIFA said co-host Morocco takes one of CAF's nine automatic berths, leaving eight direct spots and two play-off places for Ghana and the rest of Africa.",
    "image": "https://media.3news.com/095cfa40-82cc-4279-8e0f-fc1fa7394a14-1200x630.jpg",
-   "emoji": "⚽",
-   "bg": "#1d6f42"
-  },
-  {
-   "cat": "SPORTSTAR",
-   "title": "FIFA finally agrees to USD 250M payouts from 2025 Club World Cup — Which club gets the most money?",
-   "iso": "2026-12-17T06:28:07.000Z",
-   "link": "https://sportstar.thehindu.com/football/fifa-club-world-cup-2025-prize-money-distribution-250-million-dollars/article71825800.ece",
-   "lede": "Eighteen months after the 2025 Club World Cup concluded, FIFA has finally begun formalising how ​it will distribute the USD 250 million solidarity pot from the ‌event, with teams set to receive a ​maximum payment of USD 892,000. The 32-team event was ⁠held from June 14 to July 13 in the United States, with Chelsea beating Paris Saint-Germain 3-0 in ‌the final in East Rutherford, New Jersey. There was a USD 1 billion prize fund for ‌the event, with Chelsea taking home at least USD 115 ‌million ⁠for winning the Cup. But there ⁠has been much debate between FIFA and the confederations about how to distribute the solidarity fund.",
-   "image": "https://ss-i.thgim.com/public/incoming/q9wobg/article71825928.ece/alternates/LANDSCAPE_1200/FIFA_Club_World_Cup_Payments_74543.jpg",
-   "emoji": "🏆",
-   "bg": "#3a2d6b"
-  },
-  {
-   "cat": "BRILA.NET",
-   "title": "2030 World Cup Locked In: Six Hosts, 48 Teams, Historic S...",
-   "iso": "2026-12-17T06:18:36.000Z",
-   "link": "https://brila.net/article/2030-world-cup-locked-in-six-hosts-48-teams-historic-slots-confirmed",
-   "lede": "FIFA has finalised the hosting arrangements and confederation slot allocation for the 2030 FIFA World Cup, confirming a unique six-nation celebration of the tournament’s centenary. Spain, Portugal and Morocco will stage the majority of matches, while Argentina, Paraguay and Uruguay will each host a single commemorative fixture to mark 100 years since the inaugural World Cup in Uruguay in 1930. All six countries receive automatic qualification. The decision, approved by the FIFA Council in Doha on December 16, 2026, locks in a 48-team format identical to the expanded 2026 tournament.",
-   "image": "https://brila.net/uploads/posts/the-jump-to-48-teams-for-2026-marked-the-biggest-single-increase-in-history-and-og.jpg",
-   "emoji": "🏟️",
-   "bg": "#7a5b16"
-  },
-  {
-   "cat": "SPORTSTAR",
-   "title": "Belgian FA considers legal action over Balogun World Cup case",
-   "iso": "2026-12-17T05:39:32.000Z",
-   "link": "https://sportstar.thehindu.com/football/belgium-rbfa-legal-action-fifa-balogun-red-card-rule-change/article71825763.ece",
-   "lede": "Chennai Belgium’s football association (RBFA) says it is weighing legal action after FIFA failed to approve an anticipated rule change that arose from how the governing body dealt with US striker Folarin Balogun’s red card at this year’s World Cup. The RBFA said in October that FIFA had pledged to revise Article 27 of its Disciplinary Code, which permits a disciplinary sanction to be suspended in exceptional circumstances. The pledge followed criticism of FIFA’s decision to suspend Balogun’s automatic one-match ban for a red card, which allowed him to play against Belgium in their last-16 match.",
-   "image": "https://ss-i.thgim.com/public/incoming/ak5jqf/article71825787.ece/alternates/LANDSCAPE_1200/2026-12-10T213326Z_1697713497_UP1EMCA1NVPPN_RTRMADP_3_SOCCER-CONFERENCE-BHA-ASM.JPG",
-   "emoji": "🔥",
-   "bg": "#7a2424"
-  },
-  {
-   "cat": "SPORTSTAR",
-   "title": "Brazil backs Infantino’s FIFA re-election bid, citing stronger ties",
-   "iso": "2026-12-17T05:12:10.000Z",
-   "link": "https://sportstar.thehindu.com/football/brazil-backs-infantino-fifa-re-election-womens-world-cup-2027/article71825683.ece",
-   "lede": "SAO PAULO The Brazilian Football Confederation (CBF) on Wednesday formally backed Gianni Infantino’s campaign for a fourth term as FIFA president. It pointed to closer institutional links, a bigger say in global football decisions and Brazil’s role as host of the 2027 Women’s World Cup. In a statement, the CBF praised Infantino’s leadership and his work to improve ties between FIFA and Brazil, winners of a record five men’s World Cup titles. The move comes after South American body CONMEBOL announced in November that all 10 of its member associations remained unanimously behind Infantino, saying his leadership had brought positive changes to the sport.",
-   "image": "https://ss-i.thgim.com/public/incoming/whork7/article71825736.ece/alternates/LANDSCAPE_1200/TH11-FOOT-INFANGMQGCGJ3B.3.jpg.jpg",
-   "emoji": "🌎",
-   "bg": "#1f4b7a"
-  },
-  {
-   "cat": "THE BUSINESS STANDARD",
-   "title": "FIFA's Peace Prize to be revamped after Trump award",
-   "iso": "2026-12-17T05:05:32.000Z",
-   "link": "https://www.tbsnews.net/world/fifas-peace-prize-be-revamped-after-trump-award-1635556",
-   "lede": "FIFA is reworking its Peace Prize, a year after its inaugural award to US President Donald Trump drew widespread criticism and raised questions about the global football governing body's closeness to Trump. The FIFA Council was told on Wednesday that its Football Social Responsibility Committee had recommended relaunching the honour under a new framework. FIFA President Gianni Infantino presented the prize to Trump at the men's World Cup draw in Washington in December 2025, following months of public campaigning by the US president for the Nobel Peace Prize. \"The FIFA administration (will) develop a proposal featuring clear eligibility criteria that reward impact on football, and potentially encompassing more than one prize,\" FIFA said in a statement.",
-   "image": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2025/12/06/usa_trump_fifa_peace_prize.jpg",
    "emoji": "🎯",
    "bg": "#0c5c2e"
   },
   {
-   "cat": "JAPAN WIRE BY KYODO NEWS",
-   "title": "Football: FIFA sticks to 48-team World Cup, retains 8.5 slots for Asia",
-   "iso": "2026-12-17T04:58:41.000Z",
-   "link": "https://english.kyodonews.net/articles/-/94849",
-   "lede": "LONDON - FIFA decided Wednesday to retain the 48-team format for the 2030 World Cup, with the 8.5-slot allocation for Asian nations also maintained. The centenary World Cup, to be co-hosted by Spain, Portugal and Morocco, will also have matches staged in Uruguay, Argentina and Paraguay, with all six nations qualifying automatically. South America's football confederation, CONMEBOL, was unsuccessful in having its 64-team proposal adopted at the FIFA Council meeting in Doha. Eight nations, including one from Asia, will vie for the two qualifying spots via the intercontinental playoffs, up from the six that did so for the 2026 edition.",
-   "image": "https://english-kyodo.ismcdn.jp/mwimgs/3/1/1200x/img_31fa07e22309e36f66e380ad2c2662232751570.jpg",
+   "cat": "THE NEW YORK TIMES",
+   "title": "College Football Playoff coach confidential: Is Georgia unbeatable? Biggest sleeper?",
+   "iso": "2026-12-17T10:05:26.000Z",
+   "link": "https://www.nytimes.com/athletic/7867959/2026/12/17/college-football-playoff-coach-predictions-national-title/",
+   "lede": "",
    "emoji": "📣",
    "bg": "#5b2d6b"
   },
   {
-   "cat": "THE STAR",
-   "title": "Football: Soccer-Belgian FA consider legal action over Balogun World Cup case",
-   "iso": "2026-12-17T04:31:00.000Z",
-   "link": "https://www.thestar.com.my/sport/football/2026/12/17/soccer-belgian-fa-consider-legal-action-over-balogun-world-cup-case",
-   "lede": "Dec 17 (Reuters) - The Belgian Football ⁠Association (RBFA) said it is considering legal action after FIFA did not ⁠approve an expected rule change prompted by its handling of USstriker ‌Folarin Balogun's red card at this year's World Cup. The RBFA said on October that FIFA had committed to revising Article 27 of its Disciplinary Code, which allows the implementation of ​a disciplinary sanction to be suspended in exceptional ⁠circumstances. The decision followed criticism of FIFA’s ⁠move to suspend Balogun’s automatic one-match ban for a red card, allowing the ⁠striker ‌to play against Belgium in their last-16 clash. USPresident Donald Trump said he had personally asked FIFA President Gianni Infantino to review the ⁠sanction, prompting questions about the independence of the disciplinary ​process.",
-   "image": "https://apicms.thestar.com.my/uploads/images/2026/12/17/4266228.jpg",
+   "cat": "AL JAZEERA",
+   "title": "Algeria rules out hosting AFCON 2028 or women’s tournament in blow to CAF",
+   "iso": "2026-12-17T09:59:51.000Z",
+   "link": "https://www.aljazeera.com/sports/2026/12/17/algeria-rules-out-hosting-afcon-2028-or-womens-tournament-in-blow-to-caf",
+   "lede": "CAF faces an urgent race to secure a credible host and restore confidence in its tournament planning.",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/getty_6addee4871-1792929352.jpg?resize=1920%2C1440",
    "emoji": "🧤",
    "bg": "#2f5d2a"
   }
