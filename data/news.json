@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-19T20:08:11.187Z",
+ "updated": "2026-12-19T23:03:54.675Z",
  "news": [
+  {
+   "cat": "THE NEW YORK TIMES",
+   "title": "AFC Asian Cup News - Results, Fixtures, Scores, Stats, and Rumors - The Athletic Football",
+   "iso": "2026-12-19T19:52:34.000Z",
+   "link": "https://www.nytimes.com/athletic/football/asian-cup/",
+   "lede": "Breaking AFC Asian Cup news and in-depth analysis from the best newsroom in sports. Follow your favorite clubs. Get the latest injury updates, player news and more from around the league.",
+   "image": "https://theathletic.com/app/themes/athletic/assets/img/open-graph-asset.png",
+   "emoji": "⚽",
+   "bg": "#1d6f42"
+  },
   {
    "cat": "BUSINESS NEWS NIGERIA",
    "title": "Sudan seeks automatic qualification for 2030 World Cup",
@@ -8,8 +18,8 @@
    "link": "https://businessday.ng/sports/article/sudan-seeks-automatic-qualification-for-2030-world-cup/",
    "lede": "The Sudan Football Association (SFA) has formally asked FIFA to grant the national team automatic qualification for the FIFA 2030 World Cup on humanitarian grounds amid the country’s ongoing civil war, SFA President Mutasim Jaafar Sir Al-Khatim has said. The proposal seeks to use football as a platform to draw international attention to Sudan’s circumstances and offer hope to millions of people affected by the conflict. The federation said its appeal also reflects Sudan’s historical contribution to African football, particularly its role as a founding member of the Confederation of African Football (CAF). Read Also: 2030 World Cup: Boost for Super Eagles as Africa gets 11 qualification chances.",
    "image": "https://cdn.businessday.ng/wp-content/uploads/2026/12/Sudan-football-team.jpg",
-   "emoji": "⚽",
-   "bg": "#1d6f42"
+   "emoji": "🏆",
+   "bg": "#3a2d6b"
   },
   {
    "cat": "GOAL.COM",
@@ -18,60 +28,51 @@
    "link": "https://www.goal.com/en/news/world-no-122-ask-fifa-for-automatic-2030-world-cup-qualification/bltd3922c8e528208c6",
    "lede": "Sudan, ranked 122nd in the FIFA world rankings, have asked world football's governing body for automatic qualification for the 2030 World Cup, according to The Independent. The request is unusual, but the Sudan Football Association (SFA) believes it has good reasons for making it. The association set out its case in an official letter to FIFA. Sudan's current situation is the first reason.",
    "image": "https://assets.goal.com/images/v3/imago-sport-1070876886/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORUHE======/imago-image.jpeg",
-   "emoji": "🏆",
-   "bg": "#3a2d6b"
-  },
-  {
-   "cat": "THE EASTLEIGH VOICE",
-   "title": "Sudan asks FIFA to hand national team automatic 2030 World Cup place, citing civil war",
-   "iso": "2026-12-19T15:00:06.000Z",
-   "link": "https://eastleighvoice.co.ke/football/436785/sudan-asks-fifa-to-hand-national-team-automatic-2030-world-cup-place-citing-civil-war",
-   "lede": "The Sudan Football Association (SFA) wants FIFA to grant the country's national team automatic qualification for the 2030 World Cup without going through the usual qualifying process, citing the humanitarian crisis caused by the country’s ongoing civil war. The association says it has submitted a formal request to FIFA seeking exceptional direct qualification, presenting the proposal as more than a sporting ambition at a time when war has disrupted lives across the country. According to SFA president Mutasim Gaafar Sir El Khatim, a place at the tournament would give millions of Sudanese affected by fighting, displacement and forced migration something to rally behind while helping promote national unity. Sudan has never featured at the men's World Cup finals, making the proposal an attempt to secure a historic first appearance.",
-   "image": "https://publish.eastleighvoice.co.ke/mugera_lock/uploads/2026/12/eastleighvoice-co-ke-2026-december-19-154653.webp",
    "emoji": "🏟️",
    "bg": "#7a5b16"
   },
   {
-   "cat": "THE NEW YORK TIMES",
-   "title": "BYU humbles Curt Cignetti’s Indiana in CFP first round to knock out last season’s champs - The Athletic",
-   "iso": "2026-12-19T18:13:00.000Z",
-   "link": "https://www.nytimes.com/athletic/7872097/2026/12/18/indiana-byu-final-result-score/",
-   "lede": "",
+   "cat": "LATIN TIMES",
+   "title": "More than 1 million tickets sold for the 2027 Women's World Cup as Brazil prepares for record demand",
+   "iso": "2026-12-19T15:16:12.000Z",
+   "link": "https://www.latintimes.com/2027-womens-world-cup-tickets-sold-603101",
+   "lede": "The Briefing: FIFA said Friday that more than 1 million tickets have been sold for the 2027 Women's World Cup across the first two sales phases and the hospitality program. Phase one alone sold 596,521 tickets, including 518,333 in the first 24 hours, a single-day record for the tournament. Tickets for the June 24 opener and the July 25 final, both set for Rio's Maracanã, became unavailable 70 minutes into the Visa presale. A third phase open to all fans begins Monday, Dec. 21, at 10 a.m. local time and runs through March 23, 2027.",
+   "image": "https://d.latintimes.com/en/full/596635/football-womens-gold-medal-match.jpg",
    "emoji": "🔥",
    "bg": "#7a2424"
   },
   {
    "cat": "THE NEW YORK TIMES",
-   "title": "Kalani Sitake stayed at BYU when Penn State came calling. Now comes the Playoff payoff",
-   "iso": "2026-12-19T18:12:00.000Z",
-   "link": "https://www.nytimes.com/athletic/7871191/2026/12/18/kalani-sitake-byu-football-coach-contract/",
+   "title": "Indiana Wesleyan claims first NAIA football championship on last-minute 72-yard heave",
+   "iso": "2026-12-19T22:46:08.000Z",
+   "link": "https://www.nytimes.com/athletic/7875520/2026/12/19/indiana-wesleyan-montana-tech-naia-football-championship-result/",
    "lede": "",
    "emoji": "🌎",
    "bg": "#1f4b7a"
   },
   {
-   "cat": "THE TIMES OF INDIA",
-   "title": "No beer, no World Cup: LaLiga chief Javier Tebas calls on Spain to lift stadium alcohol ban to meet 2030",
-   "iso": "2026-12-19T17:53:00.000Z",
-   "link": "https://timesofindia.indiatimes.com/sports/football/top-stories/no-beer-no-world-cup-laliga-chief-javier-tebas-calls-on-spain-to-lift-stadium-alcohol-ban-to-meet-2030-hosting-requirements/articleshow/136881506.cms",
+   "cat": "THE NEW YORK TIMES",
+   "title": "Iowa, Big Ten’s last team standing, pulls off chaotic CFP stunner at Tennessee’s expense - The Athletic",
+   "iso": "2026-12-19T22:15:29.000Z",
+   "link": "https://www.nytimes.com/athletic/7872791/2026/12/19/tennessee-iowa-final-result-score/",
    "lede": "",
    "emoji": "🎯",
    "bg": "#0c5c2e"
   },
   {
    "cat": "THE NEW YORK TIMES",
-   "title": "Texas-Boise State score predictions: The pressure is on Arch Manning and the Longhorns",
-   "iso": "2026-12-19T15:35:00.000Z",
-   "link": "https://www.nytimes.com/athletic/7873005/2026/12/19/texas-boise-state-result-score/",
+   "title": "Texas Tech QB Thomas Castellanos cleared for CFP by judge; NCAA’s emergency appeal denied - The Athletic",
+   "iso": "2026-12-19T21:54:00.000Z",
+   "link": "https://www.nytimes.com/athletic/7870966/2026/12/17/thomas-castellanos-lawsuit-eligibility-ncaa-lawsuit-playoff/",
    "lede": "",
    "emoji": "📣",
    "bg": "#5b2d6b"
   },
   {
-   "cat": "WWW.FOOTBALLTRANSFERS.COM",
-   "title": "Sudan ask for automatic 2030 World Cup place due to ongoing civil war",
-   "iso": "2026-12-19T15:30:00.000Z",
-   "link": "https://www.footballtransfers.com/us/transfer-news/world-u20-world-cup/2026/12/sudan-ask-for-automatic-2030-world-cup-place-due-to-ongoing-civil-war",
+   "cat": "THE NEW YORK TIMES",
+   "title": "BYU humbles Curt Cignetti’s Indiana in CFP first round to knock out last season’s champs - The Athletic",
+   "iso": "2026-12-19T21:50:00.000Z",
+   "link": "https://www.nytimes.com/athletic/7872097/2026/12/18/indiana-byu-final-result-score/",
    "lede": "",
    "emoji": "🧤",
    "bg": "#2f5d2a"
