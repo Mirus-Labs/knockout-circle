@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T07:53:28.152Z",
+ "updated": "2026-12-20T08:18:17.751Z",
  "news": [
   {
    "cat": "THE NEW YORK TIMES",
@@ -22,21 +22,21 @@
    "bg": "#3a2d6b"
   },
   {
+   "cat": "CODE SPORTS",
+   "title": "Australia’s bold new push to host football’s biggest prize",
+   "iso": "2026-12-20T07:52:45.000Z",
+   "link": "https://www.codesports.com.au/football/the-missing-piece-football-australia-plots-fresh-tilt-at-fifa-mens-world-cup/news-story/9a14c6992b958ba3937fd72419337511",
+   "lede": "",
+   "image": "https://www.codesports.com.au/wp-content/themes/newscorpau-news-dna/dist/images/fallback/fallback-codesports-169.svg",
+   "emoji": "🏟️",
+   "bg": "#7a5b16"
+  },
+  {
    "cat": "THE NEW YORK TIMES",
    "title": "College football national title odds: Georgia, Notre Dame still top favorites ahead of quarterfinals",
    "iso": "2026-12-20T07:07:18.000Z",
    "link": "https://www.nytimes.com/athletic/7876160/2026/12/20/college-football-national-title-odds-georgia-notre-dame/",
    "lede": "",
-   "emoji": "🏟️",
-   "bg": "#7a5b16"
-  },
-  {
-   "cat": "CODE SPORTS",
-   "title": "Australia’s bold new push to host football’s biggest prize",
-   "iso": "2026-12-20T07:03:00.000Z",
-   "link": "https://www.codesports.com.au/football/the-missing-piece-football-australia-plots-fresh-tilt-at-fifa-mens-world-cup/news-story/9a14c6992b958ba3937fd72419337511",
-   "lede": "",
-   "image": "https://www.codesports.com.au/wp-content/themes/newscorpau-news-dna/dist/images/fallback/fallback-codesports-169.svg",
    "emoji": "🔥",
    "bg": "#7a2424"
   },
