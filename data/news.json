@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-20T21:56:46.361Z",
+ "updated": "2026-12-20T22:53:15.132Z",
  "news": [
+  {
+   "cat": "SPORTSGAMBLER",
+   "title": "Football Lineups",
+   "iso": "2026-12-20T18:43:01.000Z",
+   "link": "https://www.sportsgambler.com/lineups/football/",
+   "lede": "Explore the latest football lineups. View predicted starting XIs ahead of kick-off and confirmed team news as soon as lineups are announced. Choose a competition below to see the latest lineups and expected formations. Our aim is to provide daily predicted football lineups for as many football matches taking place across the world as possible.",
+   "image": "https://sportsgambler.sirv.com/sportsgambler/social/sm_img_lineupspage.jpg",
+   "emoji": "⚽",
+   "bg": "#1d6f42"
+  },
   {
    "cat": "CECAFA FOOTBALL",
    "title": "Tanzania’s youngster Kelvin John makes debut for Belgium’s KRC Gent",
@@ -8,34 +18,24 @@
    "link": "https://cecafaonline.com/tanzanias-youngster-kelvin-john-makes-debut-for-belgiums-krc-gent/",
    "lede": "Tanzania’s youngster Pius Kelvin John finally made his debut for KRC Gent yesterday in the 2021/2022 Belgian Pro League. The 19-year old striker came on as a second half substitute to help KRC Gent humble Eupen 5-0 in a match played at the Cegeka Arena. “I am happy to make my debut for the club,” said Kelvin John. His team KRC Gent are currently placed 8th on the log, while Union Saint Gilloise are top.",
    "image": "https://cecafaonline.com/wp-content/uploads/2022/04/John3-1-scaled.jpg",
-   "emoji": "⚽",
-   "bg": "#1d6f42"
-  },
-  {
-   "cat": "CECAFA FOOTBALL",
-   "title": "Sudan to camp in Dubai ahead of 2022 FIFA World Cup qualifier",
-   "iso": "2026-12-20T10:02:38.000Z",
-   "link": "https://cecafaonline.com/sudan-to-camp-in-dubai-ahead-of-2022-fifa-world-cup-qualifier/",
-   "lede": "The national team of Sudan will camp in Dubai, United Arab Emirates ahead of their opening 2022 FIFA World Cup qualifying Group I tie away to Morocco. Isam Shaban, the assistant General Secretary of the Sudan Football Association (SFA) told Cecafaonline.com on Wednesday that the national team will camp in Dubai between August 20-28th. “As an Association we have decided that the team camps in Dubai and flies straight to Morocco for the game on September 3rd. We are also trying to see that we have some friendly matches,” added Isam Shaban.",
-   "image": "https://cecafaonline.com/wp-content/uploads/2021/08/sudan1-2.jpg",
    "emoji": "🏆",
    "bg": "#3a2d6b"
   },
   {
-   "cat": "GIVEMESPORT",
-   "title": "Shock Nation Asks FIFA to Grant Them Automatic Place at 2030 World Cup",
-   "iso": "2026-12-20T09:39:01.000Z",
-   "link": "https://www.givemesport.com/shock-nation-asks-fifa-grant-automatic-place-2030-world-cup/",
-   "lede": "A shock nation has written to FIFA asking for an automatic place in the 2030 World Cup. In 2026, the World Cup was held across the United States of America, Canada and Mexico, with all three host nations qualifying automatically for the tournament. After more than a month of action, Spain were crowned kings of the world as they beat defending champions Argentina 1-0 in a tightly contested final; Ferran Torres netted the winner during extra time. Looking ahead, the next edition of the World Cup will take place in 2030, and it is set to be held across more than one confederation for the first time in the competition’s history.",
-   "image": "https://static0.givemesportimages.com/wordpress/wp-content/uploads/2026/12/mixcollage-20-dec-2026-07-35-am-8758.jpg?w=1600&h=900&fit=crop",
+   "cat": "FOOTBALL AUSTRALIA",
+   "title": "Global football development leader appointed Head of Women’s Football",
+   "iso": "2026-12-20T21:23:44.000Z",
+   "link": "https://footballaustralia.com.au/news/global-football-development-leader-appointed-head-womens-football",
+   "lede": "Internationally respected football development leader Mirelle van Rijbroek has been appointed Football Austr.",
+   "image": "https://footballaustralia.com.au/sites/default/files/2026-12/Cover_0.png",
    "emoji": "🏟️",
    "bg": "#7a5b16"
   },
   {
    "cat": "THE NEW YORK TIMES",
-   "title": "Fantasy football Week 15 inactives and injuries: Jeremiyah Love sits again - The Athletic",
-   "iso": "2026-12-20T20:14:19.000Z",
-   "link": "https://www.nytimes.com/athletic/7877260/2026/12/20/fantasy-football-week-15-inactives-and-injuries-trevor-lawrence-out-tuten-back-for-jags/",
+   "title": "The Athletic’s NFL Simulator 2026: Live forecast of playoff picture and outcomes for every team",
+   "iso": "2026-12-20T20:50:58.000Z",
+   "link": "https://www.nytimes.com/athletic/interactive/nfl-playoff-picture-simulator-2026/",
    "lede": "",
    "emoji": "🔥",
    "bg": "#7a2424"
