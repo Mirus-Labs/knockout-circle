@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T01:57:00.845Z",
+ "updated": "2026-12-20T01:58:21.009Z",
  "news": [
   {
    "cat": "THE NEW YORK TIMES",
@@ -52,21 +52,12 @@
   },
   {
    "cat": "THE NEW YORK TIMES",
-   "title": "Indiana Wesleyan claims first NAIA football championship on last-minute 72-yard heave",
-   "iso": "2026-12-19T23:19:49.000Z",
-   "link": "https://www.nytimes.com/athletic/7875520/2026/12/19/indiana-wesleyan-montana-tech-naia-football-championship-result/",
-   "lede": "",
-   "emoji": "🎯",
-   "bg": "#0c5c2e"
-  },
-  {
-   "cat": "THE NEW YORK TIMES",
    "title": "NFL Week 15 fantasy football rankings: Intel for your playoff start-sit decisions",
    "iso": "2026-12-19T22:24:00.000Z",
    "link": "https://www.nytimes.com/athletic/7866282/2026/12/17/nfl-week-15-fantasy-football-rankings-important-notes-for-your-playoff-starts-sits/",
    "lede": "",
-   "emoji": "📣",
-   "bg": "#5b2d6b"
+   "emoji": "🎯",
+   "bg": "#0c5c2e"
   },
   {
    "cat": "THE NEW YORK TIMES",
@@ -74,6 +65,15 @@
    "iso": "2026-12-19T22:11:33.000Z",
    "link": "https://www.nytimes.com/athletic/football/game/ado-den-haag-vs-sc-telstar/Emquxpk1AxmSffab/",
    "lede": "Get real-time Eredivisie coverage and scores as ADO Den Haag take on SC Telstar at 1:30pm GMT on January 10, 2027. The Athletic brings you the latest stats, scores, and analysis of your favorite teams.",
+   "emoji": "📣",
+   "bg": "#5b2d6b"
+  },
+  {
+   "cat": "THE NEW YORK TIMES",
+   "title": "BYU humbles Curt Cignetti’s Indiana in CFP first round to knock out last season’s champs - The Athletic",
+   "iso": "2026-12-19T21:50:00.000Z",
+   "link": "https://www.nytimes.com/athletic/7872097/2026/12/18/indiana-byu-final-result-score/",
+   "lede": "",
    "emoji": "🧤",
    "bg": "#2f5d2a"
   }
