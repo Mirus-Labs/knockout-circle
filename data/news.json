@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T14:11:30.010Z",
+ "updated": "2026-12-20T14:53:24.541Z",
  "news": [
   {
    "cat": "GIVEMESPORT",
@@ -22,14 +22,33 @@
    "bg": "#3a2d6b"
   },
   {
+   "cat": "FORMULA 1",
+   "title": "Every Formula 1 driver’s national team at the 2026 FIFA World Cup",
+   "iso": "2026-12-20T13:55:41.000Z",
+   "link": "https://www.formula1.com/pt-BR/latest/article/every-f1-drivers-national-team-at-the-2026-fifa-world-cup.2L9IOPZTky7vOVS5i5gzyG",
+   "lede": "We have drivers from all over the world on the F1 grid, but how many of their national teams are competing at the 2026 FIFA World Cup?",
+   "image": "https://media.formula1.com/image/upload/ar_16:9,c_fill,g_south/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2024/F1_Grand_Prix_of_Great_Britain___Qualifying/2160912617.webp",
+   "emoji": "🏟️",
+   "bg": "#7a5b16"
+  },
+  {
    "cat": "SPORTSBEAT.CO.KE",
    "title": "War-torn Sudan appeals to FIFA for automatic qualification to 2030 World Cup",
    "iso": "2026-12-20T12:36:24.000Z",
    "link": "https://sportsbeat.co.ke/football/article/2090/war-torn-sudan-appeals-to-fifa-for-automatic-qualification-to-2030-world-cup",
    "lede": "",
    "image": "https://sportsbeat.co.ke/article_images/1797770184287793.jpg",
-   "emoji": "🏟️",
-   "bg": "#7a5b16"
+   "emoji": "🔥",
+   "bg": "#7a2424"
+  },
+  {
+   "cat": "NESSMA TV",
+   "title": "Sudan asks FIFA for direct qualification to 2030 World Cup",
+   "iso": "2026-12-20T11:54:00.000Z",
+   "link": "https://www.nessma.tv/en/sport/actu/sudan-asks-fifa-for-direct-qualification-to-2030-world-cup/611514",
+   "lede": "",
+   "emoji": "🌎",
+   "bg": "#1f4b7a"
   },
   {
    "cat": "FOOTBALL.COM",
@@ -37,8 +56,8 @@
    "iso": "2026-12-20T11:05:21.000Z",
    "link": "https://www.football.com/ng/news/181550",
    "lede": "Álvaro Morata says he understood Spain's World Cup squad decision, accepts he had not done enough and hopes to earn a national-team return.",
-   "emoji": "🔥",
-   "bg": "#7a2424"
+   "emoji": "🎯",
+   "bg": "#0c5c2e"
   },
   {
    "cat": "MOZZART SPORT KENYA",
@@ -47,8 +66,8 @@
    "link": "https://www.mozzartsport.co.ke/football/news/sudan-seeks-automatic-2030-world-cup-qualification-on-humanitarian-grounds/71476",
    "lede": "The Sudan Football Association (SFA) has asked FIFA to grant the country's national team automatic qualification for the 2030 World Cup, arguing that ...",
    "image": "https://cdn3.mozzartsport.co.ke/upload/825x464/News/Image/2026_12/1797760480009_BLUMBVZEONPXBDNRJOQL3JVGM4.avif.webp",
-   "emoji": "🌎",
-   "bg": "#1f4b7a"
+   "emoji": "📣",
+   "bg": "#5b2d6b"
   },
   {
    "cat": "SOCCER LADUMA",
@@ -57,26 +76,6 @@
    "link": "https://www.soccerladuma.co.za/international/african-football/sudan-ask-fifa-for-2020-world-cup-spot",
    "lede": "One African nation has requested that FIFA grant them an automatic qualification for the 2030 FIF...",
    "image": "https://cdn.soccerladuma.co.za/News/532344/3/1aea4ba5-261f-487f-a627-5acb7cacee71.jpg",
-   "emoji": "🎯",
-   "bg": "#0c5c2e"
-  },
-  {
-   "cat": "FORMULA 1",
-   "title": "From Real Madrid to the World Champions – Formula 1's Spanish football connections",
-   "iso": "2026-12-20T08:51:02.000Z",
-   "link": "https://www.formula1.com/it-IT/latest/article/from-real-madrid-to-the-world-champions-f1s-spanish-football-connections.3QPKa3FXpae2ToobQP1SHt.3QPKa3FXpae2ToobQP1SHt",
-   "lede": "From Real Madrid and Atletico Madrid to Spain's World Champions, discover Formula 1's connections with Spanish football ahead of the Madrid Grand Prix.",
-   "image": "https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Lifestyle/ADHOC/GettyImages-474587688.webp",
-   "emoji": "📣",
-   "bg": "#5b2d6b"
-  },
-  {
-   "cat": "ABC NEWS - BREAKING NEWS, LATEST NEWS AND VIDEOS",
-   "title": "What to know about US soccer star Folarin Balogun's 1-game red card suspension, why team can't appeal",
-   "iso": "2026-12-20T08:46:03.000Z",
-   "link": "https://abcnews.com/GMA/Culture/us-soccer-star-folarin-baloguns-1-game-red/story?id=134403937",
-   "lede": "U.S. men's soccer striker Folarin Balogun got a red card against Bosnia and automatic suspension for the next match against Belgium in World Cup round of 16.",
-   "image": "https://i.abcnewsfe.com/a/95217278-7092-4ed9-b797-8d5867f88f7d/Folarin-Balogun-2-rt-gmh-260702_1782997447936_hpMain_16x9.JPG?w=1600",
    "emoji": "🧤",
    "bg": "#2f5d2a"
   }
