@@ -1,16 +1,6 @@
 {
- "updated": "2026-12-21T01:04:21.759Z",
+ "updated": "2026-12-21T02:16:09.545Z",
  "news": [
-  {
-   "cat": "THE SUN",
-   "title": "Spain vs Costa Rice: Date, kick-off time, TV channel for big World Cup clash",
-   "iso": "2026-12-20T17:45:55.000Z",
-   "link": "https://www.thesun.co.uk/sport/19863378/world-cup-spain-vs-costa-rica-live-result-score-ferran-torres-reaction/page/7/",
-   "lede": "SPAIN absolutely dominated Costa Rica to win 7-0 in their World Cup opener. The Spanish flew out the blocks with early strikes from Dani Olmo and Marco Asensio. Ferran Torres then scored a double before a stunning goal from Gavi saw Spain notch five. Gavi’s goal saw him create history as the youngest World Cup scorer since Pele in 1958, aged 18 years and 110 days.",
-   "image": "https://www.thesun.co.uk/wp-content/uploads/2022/11/2022-spains-alvaro-morata-celebrates-777757898.jpg?quality=90&strip=all&w=1920&h=1080&crop=1",
-   "emoji": "⚽",
-   "bg": "#1d6f42"
-  },
   {
    "cat": "THISDAYLIVE",
    "title": "Former FIFA Council Member, Amaju Pinnick, Gets Morocco 2030 World Cup Appointment",
@@ -18,8 +8,8 @@
    "link": "https://www.thisdaylive.com/2026/12/21/former-fifa-council-member-amaju-pinnick-gets-morocco-2030-world-cup-appointment/",
    "lede": "",
    "image": "https://global.ariseplay.com/amg/www.thisdaylive.com/uploads/Amaju-Melvin-Pinnick.jpg",
-   "emoji": "🏆",
-   "bg": "#3a2d6b"
+   "emoji": "⚽",
+   "bg": "#1d6f42"
   },
   {
    "cat": "FOOTBALL360.COM.AU",
@@ -28,35 +18,42 @@
    "link": "https://football360.com.au/james-johnson-hosting-the-world/",
    "lede": "Former Football Australia CEO JAMES JOHNSON spoke with David Weiner to mark the release of his book HOSTING THE WORLD.",
    "image": "https://football360.com.au/wp-content/uploads/2026/12/Untitled-Design-1-e1797812288635.webp",
-   "emoji": "🏟️",
-   "bg": "#7a5b16"
+   "emoji": "🏆",
+   "bg": "#3a2d6b"
   },
   {
    "cat": "THE NEW YORK TIMES",
    "title": "The Athletic’s NFL Simulator 2026: Live forecast of playoff picture and outcomes for every team",
    "iso": "2026-12-20T21:42:12.000Z",
-   "link": "https://www.nytimes.com/athletic/interactive/nfl-playoff-picture-simulator-2026/",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdDZ1bXc2WHpRS0tsb25VdjhNWFRJQ3IzUmtHNTQtLVh4cFdkWTlGeE9MZlZaMWlzaURNQnNESHA2d1dCelV4eU1UVm1ObVpFbUVNNEFiOXE0dVNwYUtzTXlRbE5ncnN4eDBVYlJLckpRb0JLYUx5OEZNM2xHZWo4VFgxSnp6dFE?oc=5",
    "lede": "",
-   "emoji": "🔥",
-   "bg": "#7a2424"
+   "emoji": "🏟️",
+   "bg": "#7a5b16"
   },
   {
    "cat": "FOOTBALL AUSTRALIA",
    "title": "Global football development leader appointed Head of Women’s Football",
    "iso": "2026-12-20T21:23:44.000Z",
-   "link": "https://footballaustralia.com.au/news/global-football-development-leader-appointed-head-womens-football",
-   "lede": "Internationally respected football development leader Mirelle van Rijbroek has been appointed Football Austr.",
-   "image": "https://footballaustralia.com.au/sites/default/files/2026-12/Cover_0.png",
-   "emoji": "🌎",
-   "bg": "#1f4b7a"
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQTFWYnN6VXRwQm16eVl5dlpKSWNuYkR4a2tBUlhHYmIxV3hPellQdzNweWsxUGFfMHpualVOTy1WUTlpRUVlXzByQzRBUmVUM0haODVvaHk4eVRjb2tVbVNjS3lERHdMOGZncDZiMWdJX09Zci1mTmN4T0toNVYyZ19VZ0xGRE5odV9OOXAwSTVOaUV3aHRpcXF3U2FoaUY4dGxiN2JR?oc=5",
+   "lede": "",
+   "emoji": "🔥",
+   "bg": "#7a2424"
   },
   {
    "cat": "FORMULA 1",
    "title": "Every Formula 1 driver’s national team at the 2026 FIFA World Cup",
    "iso": "2026-12-20T18:38:35.000Z",
-   "link": "https://www.formula1.com/it-IT/latest/article/every-f1-drivers-national-team-at-the-2026-fifa-world-cup.2L9IOPZTky7vOVS5i5gzyG",
-   "lede": "We have drivers from all over the world on the F1 grid, but how many of their national teams are competing at the 2026 FIFA World Cup?",
-   "image": "https://media.formula1.com/image/upload/ar_16:9,c_fill,g_south/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2024/F1_Grand_Prix_of_Great_Britain___Qualifying/2160912617.webp",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMng5QUFOTkxVSWhfcUwwRU12X2c5X2FIZWUzNWl1UkpsYnB2cWlwUTJpWlJaR210ajhuR0FqZW5FbzlyS3VWekFfT3p3d1NTcWdPaXFXbFBXMHU2WWVDLTg2TW1lRTE3NE1Ia083N2ZvNGU0T2dEWDVoZGgtdmdJZG1xUGpIeW1kRnNnV2hacnAyZXVaSDd2REdMOXM3clhoWld5aG9TeW5ZcnE1ZXljajJGV3NOSy1SQzQ4RjFFM1lnRUM1?oc=5",
+   "lede": "",
+   "emoji": "🌎",
+   "bg": "#1f4b7a"
+  },
+  {
+   "cat": "THE SUN",
+   "title": "Spain vs Costa Rice: Date, kick-off time, TV channel for big World Cup clash",
+   "iso": "2026-12-20T17:45:55.000Z",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTHVuMjg5R3lwX2dMNDh0eGRaTW5UTWpLeE9qaEpFenQ5Q0w3MXhDTkZweW5VVFlhYm42MWFUUGZIb2ZMekVWdGZBTVV3YWpVMVhNdGp1VnpKdW9jOHlYU1VnSzNNcHVCdFBub3QzLTRZbGNHbTY0aGtPbHFBY0M5aFVvLTVBYU02SWRkTTIyUDNrMUtlUUJSWEpMeFhiVDhwa0t6S0doeFVDekhEQVJqOHpMU293US1rMnc?oc=5",
+   "lede": "",
    "emoji": "🎯",
    "bg": "#0c5c2e"
   },
@@ -73,7 +70,7 @@
    "cat": "THE NEW YORK TIMES",
    "title": "What’s next after College Football Playoff’s wild Round 1. Plus: PCSA bill passed - The Athletic",
    "iso": "2026-12-20T15:39:43.000Z",
-   "link": "https://www.nytimes.com/athletic/7877470/2026/12/20/college-football-playoff-results-update-until-saturday/",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOFFvNHdNSUFqbDVIYzJRY3dCODNJQ01hOXAzNVJMal9vNG9FclR2QkV5bjctVm9FeUN0UFQ2QWRvTDdtSGJhSWNmaURST3BMSHc2SWI3allqVnVQandkUGQ3cUJMSEZKT2t6eElmbHFBb1dkc25FRkw5QkNKNjd1M1pDRk9UMU1sMkJjZk53UlMycHdzN2o2U1JYMnNGblBFVEpsdzdmNVpnQ1k?oc=5",
    "lede": "",
    "emoji": "🧤",
    "bg": "#2f5d2a"
