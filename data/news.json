@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-22T15:55:52.433Z",
+ "updated": "2026-12-22T19:08:47.465Z",
  "news": [
+  {
+   "cat": "SCOUTED",
+   "title": "Making the Leap: Redux",
+   "iso": "2026-12-22T17:20:33.000Z",
+   "link": "https://scoutedftbl.com/making-the-leap-redux-u17-world-cup-2026/",
+   "lede": "In 2024, we asked which data points could tell us whether a player at the Under-17 World Cup was ready for senior football. We called it ‘Making the Leap’. Two years on, SkillCorner’s data has made a leap of its own. Pressure, rebuilt in March, is now measured from the point of view of the player on the ball: how long he has, how much space, and who he can pass to.",
+   "image": "https://storage.ghost.io/c/aa/75/aa75270b-5e84-409e-9e0b-e3e00596e777/content/images/size/w1200/2026/12/scouted-skillcorner-u17worldcup-landscape-1.png",
+   "emoji": "⚽",
+   "bg": "#1d6f42"
+  },
+  {
+   "cat": "YAHOO NEWS UK",
+   "title": "Spain's Supreme Court upholds ex-football chief's sexual assault conviction",
+   "iso": "2026-12-22T17:09:28.000Z",
+   "link": "https://uk.news.yahoo.com/spains-supreme-court-upholds-ex-170928935.html",
+   "lede": "The Spanish Supreme Court has confirmed the conviction of former football federation head Luis Rubiales for sexual assault for kissing Jenni Hermoso on the mouth without her consent during the 2023 women's World Cup final medal ceremony. \"To kiss Hermoso on the mouth\" constitutes \"a gesture which objectively, belongs in the sphere of sexual intimacy,\" the supreme court judges ruled. \"A woman is not obliged to accept, even if the other person is in a good mood, those who have friendly relations with them to kiss them on the mouth without their consent.\" Rubiales stepped down from his position amid global outcry following the incident.",
+   "image": "https://s.yimg.com/lo/mysterio/api/d7565022a8fe57b24c1499f549e5917672605a151e3e759663c8966910d68d71/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Feuronews_uk_articles_973%2F0e6ffa7dc8daba8916106e69e58ad9a0.jpg",
+   "emoji": "🏆",
+   "bg": "#3a2d6b"
+  },
+  {
+   "cat": "BBC",
+   "title": "Luis Rubiales sexual assault conviction upheld by Spain's Supreme Court",
+   "iso": "2026-12-22T16:41:08.000Z",
+   "link": "https://www.bbc.com/news/articles/ck799nqplw8eo",
+   "lede": "Spain's Supreme Court has upheld the conviction of former football federation president Luis Rubiales who was found guilty of sexually assaulting national team captain Jenni Hermoso. Rubiales was fined €10,800 (£8,942) last year for kissing Hermoso without her consent after the Spanish women's team won the 2023 World Cup. Rubiales denies any wrongdoing and has described the kiss as an \"act of affection\" and \"completely spontaneous\". But in its ruling on Tuesday, the Supreme Court said a woman \"is not obligated\" to endure being kissed simply because the other party is in a good mood.",
+   "image": "https://ichef.bbci.co.uk/news/1024/branded_news/9862/live/d5d136f0-fe21-11f1-b462-6bbda1ac84cb.jpg",
+   "emoji": "🏟️",
+   "bg": "#7a5b16"
+  },
+  {
+   "cat": "IRISH EXAMINER",
+   "title": "Diego Maradona's medical team convicted over football legend's death in Argentina",
+   "iso": "2026-12-22T16:20:00.000Z",
+   "link": "https://www.irishexaminer.com/world/arid-41953819.html",
+   "lede": "Diego Maradona lifts the World Cup after the 1986 final in Azteca Stadium in Mexico City: INPHO/Billy Stickland. A court in Argentina on Tuesday convicted six members of Diego Maradona’s medical team of homicide over failures in the care of the football legend, which judges concluded led to his death in 2020. Three defendants were convicted of homicide with conditional intent by omission, including the lead neurosurgeon overseeing the former footballer’s treatment at the time, while three others were convicted of negligent homicide for failing to act to prevent his death. The prison sentences ranged from three to 10 years, and all six were barred from practising their professions for the same period.",
+   "image": "https://www.irishexaminer.com/cms_media/module_img/10662/5331229_3_org_inpho_00031100.jpg",
+   "emoji": "🔥",
+   "bg": "#7a2424"
+  },
   {
    "cat": "AFRIK-FOOT",
    "title": "Amaju Pinnick lands huge Morocco 2030 World Cup role",
@@ -8,76 +48,34 @@
    "link": "https://www.afrik-foot.com/en-ng/amaju-pinnick-nff-president-role-world-cup",
    "lede": "Published on 22 Dec 2026 at 16:42 by Adefolahan Guerreiro. Former Nigeria Football Federation president Amaju Pinnick has secured another significant position in international football administration after being appointed to Morocco’s 2030 World Cup Foundation Advisory Council. The appointment, confirmed by the NFF on Monday, December 21, places the Nigerian among the individuals expected to contribute to Morocco’s preparations for the next FIFA World Cup. The tournament will be jointly hosted by Morocco, Spain and Portugal, with Argentina, Uruguay and Paraguay also staging matches to commemorate the competition’s centenary celebrations.",
    "image": "https://www.afrik-foot.com/en-ng/thumbor/o6-aFC7VUhzWzenaMaLjXqLG9l0=/1200x630/smart/filters:format(webp)/https%3A%2F%2Fmedia.afrik-foot.com%2Fen-ng%2F2026%2F12%2Fimago0035276246h.jpg",
-   "emoji": "⚽",
-   "bg": "#1d6f42"
-  },
-  {
-   "cat": "BBC",
-   "title": "World Cup 2034: What will a World Cup in Saudi Arabia be like?",
-   "iso": "2026-12-22T15:33:06.000Z",
-   "link": "https://www.bbc.com/sport/football/articles/cq1md4r181pvo?xtor=AL-72-%5Bpartner%5D-%5Byahoo.north.america%5D-%5Bheadline%5D-%5Bsport%5D-%5Bbizdev%5D-%5Bisapi%5D",
-   "lede": "Argentina won the 2022 World Cup with a 4-2 penalty shootout victory over France, after a 3-3 draw. No-one associates the World Cup with dark nights and the cold of winter. Well, not until four years ago. Back in 2010, when Qatar won the right to host the 2022 edition, there was no mention the tournament might move from the summer.",
-   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/bd12/live/f09671a0-fd48-11f1-846a-eb263a05727a.jpg",
-   "emoji": "🏆",
-   "bg": "#3a2d6b"
-  },
-  {
-   "cat": "JAMAICA OBSERVER",
-   "title": "Former football chief convicted after on screen Women’s World Cup kiss",
-   "iso": "2026-12-22T14:38:24.000Z",
-   "link": "https://www.jamaicaobserver.com/2026/12/22/former-football-chief-convicted-screen-womens-world-cup-kiss/",
-   "lede": "MADRID, Spain (AFP) — The Spanish Supreme Court confirmed on Tuesday the conviction of former head of the football federation (RFEF) Luis Rubiales for sexual assault for kissing Jenni Hermoso on the mouth without her consent during the 2023 World Cup final medal ceremony. Rubiales stepped down from his position, following a global outcry, for kissing Hermoso after Spain beat England in the final and was fined 10,800 euros ($11,600) in the initial court case. He also lost the appeal before taking it to the Supreme Court. “To kiss Hermoso on the mouth” constitutes “a gesture which objectively, belongs in the sphere of sexual intimacy,” the Supreme Court judges ruled.",
-   "image": "https://www.jamaicaobserver.com/jamaicaobserver/news/wp-content/uploads/sites/4/2026/12/AFP__20250214__36XU7TE__v2__MidRes__SpainTrialAssaultWomenRubialesFbl-1024x683.jpg?center_h=0.0869&center_v=0.2075",
-   "emoji": "🏟️",
-   "bg": "#7a5b16"
-  },
-  {
-   "cat": "懂球帝",
-   "title": "Pontevedra vice-president proposes funding 2030 World Cup with Balaídos rent",
-   "iso": "2026-12-22T14:26:00.000Z",
-   "link": "https://m.dongqiudi.com/en/article/100101665",
-   "lede": "Live StreamsLive scoresFootball on TVTop picksOdds. According to Spanish outlet Marca, Luisa Sánchez, vice-president of the Pontevedra Provincial Council, has put forward a proposal aimed at minimizing the financial burden on taxpayers should Vigo become a host city for the 2030 World Cup. Luisa Sánchez said: \"We can host a viable World Cup in Vigo. The Pontevedra Provincial Council has proposed a fair, balanced and reasonable plan to allow our city to become a World Cup host.\"",
-   "image": "https://img1.qunliao.info/fastdfs7/M00/5C/DC/1200x-/-/-/rBUBsmslkqqAHyGbAAXATiEBZOg162.jpg",
-   "emoji": "🔥",
-   "bg": "#7a2424"
-  },
-  {
-   "cat": "THE IRISH SUN",
-   "title": "First look at World Cup 2034 'whirlpool' stadium as 'unique' 47,000-capacity Saudi Arabian ground is completed",
-   "iso": "2026-12-22T13:15:55.000Z",
-   "link": "https://www.thesun.ie/sport/18097446/saudi-arabia-2034-world-cup-aramco-stadium/",
-   "lede": "SAUDI ARABIA have unveiled a stunning new stadium set to host games at the 2034 World Cup. ‘The Greatest Show on Earth’ is just over seven years away from landing in The Kingdom. Saudi Arabia unopposedly won the race for the tournament after the bidding deadline was rapidly accelerated. Upon winning hosting rights, Saudi chiefs pressed aggressively forward with plans to build new stadiums and revamp existing ones.",
-   "image": "https://www.thesun.ie/wp-content/uploads/sites/3/2026/12/RF-WORLD-CUP-34-STADIUM_OP_0734ce.png?w=1920&h=1080&crop=1",
    "emoji": "🌎",
    "bg": "#1f4b7a"
   },
   {
-   "cat": "YAHOO SPORTS",
-   "title": "Dzeko taunts Locatelli over Italy’s World Cup heartbreak against Bosnia",
-   "iso": "2026-12-22T13:03:00.000Z",
-   "link": "https://sports.yahoo.com/soccer/articles/dzeko-taunts-locatelli-over-italy-130300735.html",
-   "lede": "Edin Dzeko hits back at Manuel Locatelli, who claimed Italy would have won ten out of ten games against Bosnia and Herzegovina if the teams had met again: ‘One was enough.’ Safe to say Locatelli’... Edin Dzeko hits back at Manuel Locatelli, who claimed Italy would have won ten out of ten games against Bosnia and Herzegovina if the teams had met again: ‘O...",
-   "image": "https://s.yimg.com/lo/mysterio/api/c3bfd35782440368c27546a2cb299da07cfa1279e61e33572aab756f4b1ea96a/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ffootball_italia_articles_132%2Fb339ed4d076855d8eaecb09ad4fb318c.jpg_up.jpg",
+   "cat": "BBC",
+   "title": "It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?",
+   "iso": "2026-12-22T15:33:06.000Z",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cq1md4r181pvo",
+   "lede": "Argentina won the 2022 World Cup with a 4-2 penalty shootout victory over France, after a 3-3 draw. No-one associates the World Cup with dark nights and the cold of winter. Well, not until four years ago. Back in 2010, when Qatar won the right to host the 2022 edition, there was no mention the tournament might move from the summer.",
+   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/bb88/live/df744170-fe21-11f1-8a12-ff4890b186c7.jpg",
    "emoji": "🎯",
    "bg": "#0c5c2e"
   },
   {
-   "cat": "THE TIMES OF INDIA",
-   "title": "OFFSIDE | 2026: The year football lost its gods and nearly sold its soul",
-   "iso": "2026-12-22T12:39:00.000Z",
-   "link": "https://timesofindia.indiatimes.com/sports/football/offside/offside-2026-the-year-football-lost-its-gods-and-nearly-sold-its-soul/amp_articleshow/136951719.cms",
-   "lede": "Hello and welcome to the final edition of Offside for 2026. We will be taking a break next week and returning in the New Year.In November 1992 – the year the Premier League was born – Queen Elizabeth II, marking the 40th anniversary of her accession to the throne, described the year as an annus horribilis, which one hopes wasn’t a comment on how money would corrupt football.Now, in December 2026, one can say that, depending upon your footballing allegiance, 2026 was either an annus mirabilis or an annus horribilis. For Arsenal fans, it was a chance to watch their team lift a Premier League title on a television that didn’t have a cathode-ray tube, though the style in which they did it was deemed blasphemous by football purists.",
-   "image": "https://static.toiimg.com/thumb/msid-136951880,width-1280,height-720,imgsize-346098,resizemode-4,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+   "cat": "SAHARA REPORTERS",
+   "title": "Spain’s Supreme Court Upholds Sexual Assault Conviction Of Ex-Football Chief Rubiales Over World Cup Kiss",
+   "iso": "2026-12-22T18:32:59.000Z",
+   "link": "https://saharareporters.com/2026/12/22/spains-supreme-court-upholds-sexual-assault-conviction-ex-football-chief-rubiales-over",
+   "lede": "",
    "emoji": "📣",
    "bg": "#5b2d6b"
   },
   {
-   "cat": "BLACK & WHITE & READ ALL OVER",
-   "title": "This day in Juventus history: Zinedine Zidane reaches the summit of world football",
-   "iso": "2026-12-22T12:30:00.000Z",
-   "link": "https://www.blackwhitereadallover.com/juventus-history/43763/this-day-in-juventus-history-zinedine-zidane-reaches-the-summit-of-world-football",
-   "lede": "There are certain moments in football that seem to belong to an entire generation. A photograph, a goal, a celebration - something that takes you back to a particular summer and reminds you exactly where you were when it happened. For France, the summer of 1998 was one of those moments. And at the center of it all, arms raised beneath the lights of the Stade de France, was a familiar face to anyone who had spent the previous two seasons watching Juventus: Zinedine Zidane.",
-   "image": "https://platform.blackwhitereadallover.com/wp-content/uploads/sites/33/2026/12/gettyimages-503574616.jpg?quality=90&strip=all&crop=0%2C0.28800940438871%2C100%2C43.766361256545&w=1200",
+   "cat": "THE NEW YORK TIMES",
+   "title": "Inside Roberto Martínez’s USMNT deal: How it got done, top candidates and the Qatar wild card",
+   "iso": "2026-12-22T18:20:00.000Z",
+   "link": "https://www.nytimes.com/athletic/7881749/2026/12/22/roberto-martinez-usmnt-coach-hiring-us-soccer-qatar-pep-guardiola/",
+   "lede": "",
    "emoji": "🧤",
    "bg": "#2f5d2a"
   }
