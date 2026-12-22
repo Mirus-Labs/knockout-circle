@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-22T01:32:46.486Z",
+ "updated": "2026-12-22T04:17:45.869Z",
  "news": [
+  {
+   "cat": "SPORTSTAR",
+   "title": "Lionel Messi and Co. to face Cartagines in CONCACAF Champions Cup 2027",
+   "iso": "2026-12-22T02:30:32.000Z",
+   "link": "https://sportstar.thehindu.com/football/lionel-messi-inter-miami-opponent-for-concacaf-champions-cup-2027-fifa-club-world-cup-qualifier/article71843685.ece",
+   "lede": "Miami Lionel Messi’s Inter Miami will open its 2027 CONCACAF Champions Cup campaign against Costa Rica’s Cartagines, according to the draw held in Miami on Monday. If it advances, the Major League Soccer club will face Mexico’s Cruz Azul in the round of 16. Cruz Azul is one of five teams which received byes into the second round of the premier club tournament for North and Central America and the Caribbean. The other four clubs automatically through to the round of 16 are LD Alajuelense, Mount Pleasant FA, Vancouver Whitecaps and defending champion Toluca.",
+   "image": "https://ss-i.thgim.com/public/incoming/mlbqfl/article71843687.ece/alternates/LANDSCAPE_1200/2307186440.jpg",
+   "emoji": "⚽",
+   "bg": "#1d6f42"
+  },
   {
    "cat": "THE STAR",
    "title": "Football: Soccer-Neymar extends Santos contract through 2027",
@@ -8,16 +18,6 @@
    "link": "https://www.thestar.com.my/sport/football/2026/12/22/soccer-neymar-extends-santos-contract-through-2027",
    "lede": "Dec 21 (Reuters) - Neymar ⁠has extended his contract with Santos ⁠through December 2027, the Brazilian club ‌said on Monday, keeping the forward at his boyhood team for their return to the Copa ​Libertadores. The 34-year-old rejoined Santos in ⁠January 2025 after ⁠spells with Barcelona, Paris St Germain and ⁠Saudi ‌Arabian side Al-Hilal. His previous deal was due to expire at ⁠the end of this year. Brazil's all-time ​leading scorer, ‌Neymar has found the net 162 ⁠times in ​291 appearances across his two spells with Santos, making him the ninth-highest scorer in ⁠the club's history, the club ​said.",
    "image": "https://apicms.thestar.com.my/uploads/images/2026/12/22/4273700.jpg",
-   "emoji": "⚽",
-   "bg": "#1d6f42"
-  },
-  {
-   "cat": "THE KOREA HERALD",
-   "title": "Natl. football team's World Cup woes voted top S. Korean sports story of 2026",
-   "iso": "2026-12-22T00:33:30.000Z",
-   "link": "https://www.koreaherald.com/article/10976775",
-   "lede": "The year 2026 was one fraught with poor performances and off-field controversy for South Korean football. The men's national team's early exit from the FIFA World Cup in June and the aftermath were voted the top South Korean sports story of 2026 in Yonhap News Agency's annual survey of 34 national newspapers, broadcasters and online outlets. Sports journalists nationwide were asked to vote on newsworthy stories, with a first-place vote worth 10 points. The national football team's travails earned 309 points, with 22 first-place votes.",
-   "image": "https://wimg.heraldcorp.com/news/cms/2026/12/22/news-p.v1.20261222.12ad4c617c0d4a32a8699082a3461b3a_P1.jpg",
    "emoji": "🏆",
    "bg": "#3a2d6b"
   },
@@ -32,14 +32,34 @@
    "bg": "#7a5b16"
   },
   {
+   "cat": "YONHAP NEWS AGENCY",
+   "title": "Nat'l football team's World Cup woes voted top S. Korean sports story of 2026",
+   "iso": "2026-12-21T23:00:03.000Z",
+   "link": "https://en.yna.co.kr/view/AEN20261221004400315",
+   "lede": "This will let Google show Yonhap news articles that match or are related to your search. 22 (Yonhap) -- The year 2026 was one fraught with poor performances and off-field controversy for South Korean football. The men's national team's early exit from the FIFA World Cup in June and the aftermath were voted the top South Korean sports story of 2026 in Yonhap News Agency's annual survey of 34 national newspapers, broadcasters and online outlets. Sports journalists nationwide were asked to vote on newsworthy stories, with a first-place vote worth 10 points.",
+   "image": "https://img1.yna.co.kr/photo/yna/YH/2026/06/25/PYH2026062516270001300_P4.jpg",
+   "emoji": "🔥",
+   "bg": "#7a2424"
+  },
+  {
    "cat": "TVC NEWS",
    "title": "Edo Queens Declare Defender Adeshina Tumininu AWOL After U-20 World Cup",
    "iso": "2026-12-21T20:49:00.000Z",
    "link": "https://www.tvcnews.tv/edo-queens-declare-defender-adeshina-tumininu-awol-after-u-20-world-cup/",
    "lede": "Edo Queens FC have declared defender Adeshina Tumininu absent without official leave (AWOL) after she failed to return to the club following the FIFA U-20 Women’s World Cup in Poland. The Nigeria Women Football League (NWFL) side announced the development in a statement published on its official X handle on…... The Nigeria Women Football League (NWFL) side announced the development in a statement published on its official X handle on Monday, December 21, 2026. The club said the defender had yet to report back after representing Nigeria at the international tournament, prompting its decision to declare her AWOL.",
    "image": "https://tvcnews.tv/wp-content/uploads/2026/12/Adeshina-Tumininu.jpg",
-   "emoji": "🔥",
-   "bg": "#7a2424"
+   "emoji": "🌎",
+   "bg": "#1f4b7a"
+  },
+  {
+   "cat": "KBC DIGITAL",
+   "title": "Amaju Pinnick appointed to Morocco’s 2030 FIFA World Cup council",
+   "iso": "2026-12-21T20:20:36.000Z",
+   "link": "https://www.kbc.co.ke/amaju-pinnick-appointed-to-moroccos-2030-fifa-world-cup-council/",
+   "lede": "The appointment of Amaju Pinnick, a former FIFA Council member, to the Advisory Council of the Morocco 2030 Foundation highlights the African dimension of the 2030 FIFA World Cup. While Morocco is co-hosting this World Cup, it represents the entire African continent. This ambition is backed by a comprehensive strategy for knowledge transfer, expertise sharing and technology transfer benefiting African football federations. This approach is already taking shape, as demonstrated by the recent pitch management training programme held in Morocco, with representatives from Kenya, Uganda and Tanzania.",
+   "image": "https://www.kbc.co.ke/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-21-at-18.38.32-2.jpeg",
+   "emoji": "🎯",
+   "bg": "#0c5c2e"
   },
   {
    "cat": "FRIENDS OF FOOTBALL",
@@ -48,34 +68,16 @@
    "link": "https://www.friendsoffootballnz.com/2026/12/22/eight-goal-dias-helps-new-zealand-to-fourth-place-at-medical-world-cup/",
    "lede": "New Zealand have finished fourth in the Women’s Cup at the World Medical Football Championship in Costa Rica, matching their achievement at last year’s tournament in Ireland. The New Zealanders, known as the Manaias, won their group and reached the semi-finals before losing their last two games to Germany and Colombia. They scored 21 goals in six games, with Cashmere Technical’s Margi Dias leading the team’s goalscoring with eight, and Bay Olympic’s Kat McMonagle contributing six. Main photo: The Manaias, New Zealand’s team at the World Medical Football Championships.",
    "image": "https://www.friendsoffootballnz.com/wp-content/uploads/2026/12/Manaias-NZ-womens-medical-team.jpg",
-   "emoji": "🌎",
-   "bg": "#1f4b7a"
-  },
-  {
-   "cat": "FOOTBALL360.COM.AU",
-   "title": "Football Australia keen to host another major FIFA or AFC tournament: what are the options?",
-   "iso": "2026-12-21T23:07:57.000Z",
-   "link": "https://football360.com.au/football-australia-world-cup-asian-cup-youth-tournament/",
-   "lede": "Australia could host an international tournament again as soon as 2029, with a renewed appetite to bid for major events at Football Australia.",
-   "image": "https://football360.com.au/wp-content/uploads/2026/12/GettyImages-462563098-scaled-e1797891382844.webp",
-   "emoji": "🎯",
-   "bg": "#0c5c2e"
-  },
-  {
-   "cat": "ACP | AGENCE CONGOLAISE DE PRESSE",
-   "title": "DRC: Tshisekedi briefed on progress of football city construction project",
-   "iso": "2026-12-21T22:10:54.000Z",
-   "link": "https://acp.cd/anglais/drc-tshisekedi-briefed-on-progress-of-football-city-construction-project/",
-   "lede": "",
    "emoji": "📣",
    "bg": "#5b2d6b"
   },
   {
-   "cat": "KBC DIGITAL",
-   "title": "Amaju Pinnick appointed to Morocco’s 2030 FIFA World Cup council",
-   "iso": "2026-12-21T20:20:36.000Z",
-   "link": "https://www.kbc.co.ke/amaju-pinnick-appointed-to-moroccos-2030-fifa-world-cup-council/",
+   "cat": "조선일보",
+   "title": "South Korea U-19 Coach Kim Jung-soo Aims for 2027 World Cup Qualification",
+   "iso": "2026-12-22T02:39:54.000Z",
+   "link": "https://www.chosun.com/english/sports-en/2026/12/22/FNTVBW6FTVCRPBI2E5GIXVHQZU/",
    "lede": "",
+   "image": "https://www.chosun.com/resizer/v2/GQ3DIMZZHBRWENRVGFRGMZJWMU.jpg?auth=15c824d65083204139005dfdbc2a7e530887223303c312ab295265f9d8982ac0&width=700&height=367&smart=true",
    "emoji": "🧤",
    "bg": "#2f5d2a"
   }
