@@ -1,15 +1,25 @@
 {
- "updated": "2026-12-23T01:47:46.965Z",
+ "updated": "2026-12-23T05:29:58.384Z",
  "news": [
+  {
+   "cat": "CONTENTGRIP",
+   "title": "Lamine Yamal joins LEGO’s Football Highlights collection",
+   "iso": "2026-12-23T03:34:08.000Z",
+   "link": "https://www.contentgrip.com/lego-lamine-yamal-football-campaign/",
+   "lede": "LEGO links its World Cup film to a 430-piece athlete collectible, using Lamine Yamal’s Rocafonda roots to add meaning for fans. Football memorabilia can capture more than the scoreline. A shirt number, a goal celebration or even a postcode can carry an entire story for someone who follows a player. For fans of Spain and FC Barcelona forward Lamine Yamal, one of those details is 304, a reference to the neighbourhood of Rocafonda.",
+   "image": "https://contentgrip-media.b-cdn.net/featured/zoelego-lamine-yamal-football-campaign.webp",
+   "emoji": "⚽",
+   "bg": "#1d6f42"
+  },
   {
    "cat": "LIVESCORE",
    "title": "Making amends for World Cup heartbreak? Gattuso answers in his own way after Italian Super Cup win",
    "iso": "2026-12-23T00:22:05.000Z",
    "link": "https://www.livescore.com/en/news/football/more/making-amends-for-world-cup-heartbreak-gattuso-answers-in-his-own-way-after-italian-super-cup-win-goal/",
    "lede": "Gennaro Gattuso has quickly rediscovered his coaching spark at Lazio, leading the side to Italian Super Cup glory at the expense of Inter. The result gave the Italian coach a big morale boost, especially after the painful failure to lead his country to the 2026 World Cup.Gattuso was delighted with what his team have achieved in recent months after Gustav Isaksen's brace sank Inter 2-1 in the final at San Siro. Djed Spence pulled one back in the closing minutes, but it wasn't enough.The Lazio boss told Sport Mediaset : \"I feel immense joy at what we have built over these months. Coming here, facing a team this big and playing with such strength and character means a lot to any coach.\"",
-   "image": "https://storage.lsmedia1.com/images/web/medium/news_article_default_image_5.jpg",
-   "emoji": "⚽",
-   "bg": "#1d6f42"
+   "image": "https://storage.lsmedia1.com/images/web/medium/news_article_default_image_4.jpg",
+   "emoji": "🏆",
+   "bg": "#3a2d6b"
   },
   {
    "cat": "懂球帝",
@@ -18,16 +28,6 @@
    "link": "https://m.dongqiudi.com/en/article/100102393",
    "lede": "Live StreamsLive scoresFootball on TVTop picksOdds. According to Spanish outlet Sport, Real Madrid are prepared to take a hardline stance in the battle to host the 2030 World Cup final, as Morocco's Hassan II Stadium in Benslimane gains an increasingly clear competitive advantage. If the Santiago Bernabéu is ultimately not selected as the venue for the final, Real Madrid are willing to withdraw it from the list of candidate host stadiums for the 2030 World Cup. The 2030 World Cup will be co-hosted by Morocco, Spain, and Portugal.",
    "image": "https://img1.qunliao.info/fastdfs7/M00/5E/E3/rBUBsmsrBkiANC3YAAHUm-9GqAA191.jpg?imageMogr2/thumbnail/1200x/quality/89",
-   "emoji": "🏆",
-   "bg": "#3a2d6b"
-  },
-  {
-   "cat": "TU FUTBOLERO",
-   "title": "Javier Tebas wants beer sold in Spanish football stadiums",
-   "iso": "2026-12-22T23:11:08.000Z",
-   "link": "https://www.tufutbolero.com/en/news/javier-tebas-wants-beer-sold-in-spanish-football-stadiums-06706d",
-   "lede": "By TuFutbolero Newsroom·December 22, 2026 at 03:11 PM·1 min read. Alcohol has been banned in Spanish stadiums since 1990, but FIFA requires beer sales for the 2030 World Cup that Spain will host with Portugal and Morocco. Javier Tebas, the La Liga president, wants beer sold at Spanish football stadiums, at least for a while. According to Voetbalprimeur, he believes Spain is behind other European competitions, where fans can enjoy a beer during matches.",
-   "image": "https://www.tufutbolero.com/cabeceras/v4/javier-tebas-pide-vender-cerveza-en-los-estadios-de-la-liga-06706d/en.jpg",
    "emoji": "🏟️",
    "bg": "#7a5b16"
   },
@@ -42,14 +42,31 @@
    "bg": "#7a2424"
   },
   {
-   "cat": "懂球帝",
-   "title": "Spain Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
-   "iso": "2026-12-22T19:57:00.000Z",
-   "link": "https://m.dongqiudi.com/en/news/50006081",
-   "lede": "Live StreamsLive ScoresTV GuideBest PicksOddsAcca TipsATS Table. Spain's Supreme Court has upheld the conviction of former football federation president Luis Rubiales, who was found guilty of sexually assaulting national team captain Jenni Hermoso. Rubiales was fined €10,800 (£8,942) last year for kissing Hermoso without her consent after the Spanish women's team won the 2023 World Cup. In its ruling on Tuesday, the Supreme Court said a woman \"is not obligated\" to endure being kissed simply because the other party is in a good mood.",
-   "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/04/6b132b783db13.jpeg",
+   "cat": "THE NEW YORK TIMES",
+   "title": "The over-50s raising hell and proving football has no age limit: ‘Today, I didn’t fall down once’",
+   "iso": "2026-12-23T05:20:42.000Z",
+   "link": "https://www.nytimes.com/athletic/7792022/2026/12/23/senior-over-50s-football-health-benefits/",
+   "lede": "",
    "emoji": "🌎",
    "bg": "#1f4b7a"
+  },
+  {
+   "cat": "조선일보",
+   "title": "Luis Rubiales Convicted of Sexual Assault After Forced Kiss at Women's World Cup",
+   "iso": "2026-12-23T05:16:34.000Z",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSUhkRDNjNlBIX1RzY09wb2c2ZUt1S2c5X0RBZk5GVDFhcU9RMGhLcVpJV1VtRlpZc3Y2c0E5VlVSVy1PUWpxSFVjcnFOZGhwMi0yM3d6YWZFZF92SFlVdUlUTjBpVVk3OWxNY0x6TU4yS19hLUdGS0Rtc3NkY0FtelIwSzI3QQ?oc=5",
+   "lede": "",
+   "emoji": "🎯",
+   "bg": "#0c5c2e"
+  },
+  {
+   "cat": "THE NEW YORK TIMES",
+   "title": "UNC working to hire Ole Miss football GM Austin Thomas in same role: Source",
+   "iso": "2026-12-23T02:50:03.000Z",
+   "link": "https://www.nytimes.com/athletic/7885020/2026/12/22/unc-austin-thomas-football-ole-miss-gm/",
+   "lede": "",
+   "emoji": "📣",
+   "bg": "#5b2d6b"
   },
   {
    "cat": "조선일보",
@@ -58,25 +75,6 @@
    "link": "https://www.chosun.com/english/sports-en/2026/12/23/O6OYIV5HZZD6FM5MIQD5BNVFIQ/",
    "lede": "",
    "image": "https://www.chosun.com/resizer/v2/MY3DSYZTMRSGIYJVMI4GMMRTHE.jpg?auth=3b3863cffa1b8ce65bca17ffb6259f16931f64f9fc77fa9ff569a6eb9d86ca0e&width=650&height=341&smart=true",
-   "emoji": "🎯",
-   "bg": "#0c5c2e"
-  },
-  {
-   "cat": "NEWSWAV",
-   "title": "MADANI diplomacy secures free World Cup 2026 broadcasts, FIFA ASEAN Cup",
-   "iso": "2026-12-23T00:15:00.000Z",
-   "link": "https://newswav.com/article/madani-diplomacy-secures-free-world-cup-2026-broadcasts-fifa-asean-cup-A2612_ngLyAk",
-   "lede": "MALAYSIA is leveraging its MADANI diplomacy beyond international negotiations to advance sports development, particularly football, with efforts to secure free.",
-   "image": "https://media.thevibes.com/images/uploads/covers/_large/Anwar_Madani_Sports.jpeg.png",
-   "emoji": "📣",
-   "bg": "#5b2d6b"
-  },
-  {
-   "cat": "THE NEW YORK TIMES",
-   "title": "Fantasy football waiver wire Week 16: Running back panic at the worst time",
-   "iso": "2026-12-22T23:50:49.000Z",
-   "link": "https://www.nytimes.com/athletic/7881703/2026/12/22/fantasy-football-waiver-wire-week-16-running-back-panic/",
-   "lede": "",
    "emoji": "🧤",
    "bg": "#2f5d2a"
   }
