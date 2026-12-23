@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T21:37:39.242Z",
+ "updated": "2026-12-23T23:49:05.268Z",
  "news": [
   {
    "cat": "AOL.CO.UK",
@@ -22,24 +22,14 @@
    "bg": "#3a2d6b"
   },
   {
-   "cat": "AOL.COM",
-   "title": "Buy Women's Football News - January 2027 edition",
-   "iso": "2026-12-23T16:58:52.000Z",
-   "link": "https://www.aol.com/articles/buy-womens-football-news-january-165800000.html",
-   "lede": "2027 could be a historic year for the Lionesses as they bid for World Cup glory, and in January's brilliant edition of Women's Football News, we look ahead to what is set to be a mouth-watering tournament in Brazil. Boss Sarina Wiegman talks about the challenges posed by the draw, while Luzy Bronze says she is desperate to add the World Cup to her stunning CV. Fara Williams tells us why she thinks England can lift the trophy and reveals who she thinks the major threats are, while we look at which other teams have qualified for the tournament. Manchester United's Julia Zigiotti Olme reveals what new boss Eva Olid has brought to her game - and the team - while we look at Brighton's big plans for their new stadium purpose-built for the women's team.",
-   "image": "https://hermes.media.transform.aol.com/e60a2c14bc05929596d8dec3424b2e7363e55620/w_1200,c_scale,f_auto,q_auto/https://hermes.media.static.aol.com/media/2026/12/23/30519ea3-c127-3d69-95da-d390d302cff5/674bf5e7-c40e-4ffa-ad3c-c970dc0ea9aa.jpg",
-   "emoji": "🏟️",
-   "bg": "#7a5b16"
-  },
-  {
    "cat": "DAILY EXPRESS",
    "title": "Buy Women’s Football News - January 2027 edition",
    "iso": "2026-12-23T16:58:00.000Z",
    "link": "https://www.express.co.uk/sport/football/2276660/buy-womens-football-news",
    "lede": "2027 could be a historic year for the Lionesses as they bid for World Cup glory, and in January's brilliant edition of Women's Football News, we look ahead to what is set to be a mouth-watering tournament in Brazil. Boss Sarina Wiegman talks about the challenges posed by the draw, while Luzy Bronze says she is desperate to add the World Cup to her stunning CV. Fara Williams tells us why she thinks England can lift the trophy and reveals who she thinks the major threats are, while we look at which other teams have qualified for the tournament. Manchester United's Julia Zigiotti Olme reveals what new boss Eva Olid has brought to her game - and the team - while we look at Brighton's big plans for their new stadium purpose-built for the women's team.",
    "image": "https://cdn.images.express.co.uk/img/dynamic/67/1200x630/7286366.jpg",
-   "emoji": "🔥",
-   "bg": "#7a2424"
+   "emoji": "🏟️",
+   "bg": "#7a5b16"
   },
   {
    "cat": "GOAL.COM",
@@ -48,18 +38,35 @@
    "link": "https://www.goal.com/en/news/video-morocco-and-egypt-back-sudan-s-2030-world-cup-dream/blt885690ae007b98c5",
    "lede": "Moatasim Gaafar, president of the Sudan Football Association, has revealed that his country have received wide backing for their request for an exceptional place at the 2030 World Cup. CAF president Patrice Motsepe leads the support, along with a number of national federations, chief among them Morocco and Egypt. Gaafar told \"Al Arabiya\" that the Sudanese federation had written to every national association in the world about the request. It has also lodged a formal application with FIFA, hoping Sudan will get an exceptional chance to play at the next World Cup, which Morocco, Spain and Portugal are due to stage.",
    "image": "https://assets.goal.com/images/v3/blt1000f7c60ef7f439/crop/MM5DKMBQGU5DEOBRGU5G433XMU5DAORSGYYA====/GettyImages-2250186867.jpg",
+   "emoji": "🔥",
+   "bg": "#7a2424"
+  },
+  {
+   "cat": "FRIENDS OF FOOTBALL",
+   "title": "Dunedin match official selected for FIFA Women’s Champions Cup in Miami",
+   "iso": "2026-12-23T23:03:45.000Z",
+   "link": "https://www.friendsoffootballnz.com/2026/12/24/dunedin-match-official-selected-for-fifa-womens-champions-cup-in-miami/",
+   "lede": "",
    "emoji": "🌎",
    "bg": "#1f4b7a"
   },
   {
-   "cat": "H-NEWS",
-   "title": "2027 Women’s World Cup: Rabat to host decisive play-offs",
-   "iso": "2026-12-23T15:00:08.000Z",
-   "link": "https://hnews.ma/en/119753/",
-   "lede": "The Mohammed VI Football Complex will welcome six national teams on 26 February to contest the last three places at the tournament in Brazil. FIFA has selected the Mohammed VI Football Complex in Rabat to host the three decisive matches of the intercontinental play-off tournament for the 2027 Women’s World Cup in Brazil. The matches will take place on Friday, 26 February 2027. Six national teams from four continental confederations will compete in the Moroccan capital for the three remaining places at the tournament: Austria, El Salvador, Ghana, Haiti, South Africa and Venezuela.",
-   "image": "https://hnews.ma/wp-content/uploads/2026/12/InShot_20261223_120927796.jpg",
+   "cat": "THE NEW YORK TIMES",
+   "title": "NFL Week 16 fantasy football rankings: Naughty and nice playoff insights, plus best Christmas shows - The Athletic",
+   "iso": "2026-12-23T21:29:00.000Z",
+   "link": "https://www.nytimes.com/athletic/7884128/2026/12/23/nfl-week-16-fantasy-football-rankings-playoff-and-christmas-rankings/",
+   "lede": "",
    "emoji": "🎯",
    "bg": "#0c5c2e"
+  },
+  {
+   "cat": "懂球帝",
+   "title": "Curaçao Defender Obispo: Failing to Win the World Cup in the Netherlands Is Almost Seen as a Disgrace",
+   "iso": "2026-12-23T21:08:00.000Z",
+   "link": "https://m.dongqiudi.com/en/article/100103580",
+   "lede": "",
+   "emoji": "📣",
+   "bg": "#5b2d6b"
   },
   {
    "cat": "AL JAZEERA",
@@ -68,15 +75,6 @@
    "link": "https://www.aljazeera.com/sports/2026/12/23/six-killed-in-south-africa-by-lightening-strike-during-football-match",
    "lede": "The tragedy occurred at a sports ground in Raphahlelo village, in Limpopo province, northeast of Johannesburg.",
    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-06-28T193931Z_979691987_UP1EM6S1ILUH9_RTRMADP_3_SOCCER-WORLDCUP-ZAF-CAN-1798052233.jpg?resize=1920%2C1440",
-   "emoji": "📣",
-   "bg": "#5b2d6b"
-  },
-  {
-   "cat": "THE NEW YORK TIMES",
-   "title": "NFL Week 16 fantasy football rankings: Naughty and nice playoff insights, plus best Christmas shows - The Athletic",
-   "iso": "2026-12-23T19:21:22.000Z",
-   "link": "https://www.nytimes.com/athletic/7884128/2026/12/23/nfl-week-16-fantasy-football-rankings-playoff-and-christmas-rankings/",
-   "lede": "",
    "emoji": "🧤",
    "bg": "#2f5d2a"
   }
