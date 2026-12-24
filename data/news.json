@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-24T12:49:05.417Z",
+ "updated": "2026-12-24T16:35:32.758Z",
  "news": [
+  {
+   "cat": "SKY SPORTS",
+   "title": "Sky Sports football Christmas quiz: Test your knowledge on Premier League, transfers, World Cup and more from 2026",
+   "iso": "2026-12-24T15:53:18.000Z",
+   "link": "https://www.skysports.com/football/news/13624988/sky-sports-football-christmas-quiz-test-your-knowledge-on-premier-league-transfers-world-cup-and-more-from-2026",
+   "lede": "The festive season is upon us - but how much can you remember from football over the last 12 months? There was plenty to get stuck in to in 2026 - from Arsenal's Premier League win and Alexia Putellas' star arrival in the WSL to a huge World Cup in the USA, Mexico and Canada. Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream PL games with no contract 📺 There have also been some bumper transfer windows, with incomings and outgoings of players, managers and teams, with Sky Sports bringing you all the action.",
+   "image": "https://e0.365dm.com/26/12/1600x900/skysports-eoy-eoy-2026-end-of-year_7435780.jpg?20261217161419&outputformat=webp",
+   "emoji": "⚽",
+   "bg": "#1d6f42"
+  },
   {
    "cat": "EWN",
    "title": "Super 10 retain El Kasico – the Kasi World Cup title after penalty shootout victory",
@@ -8,8 +18,8 @@
    "link": "https://www.ewn.co.za/2026/12/24/super-10-retain-el-kasico-the-kasi-world-cup-title-after-penalty-shootout-victory",
    "lede": "Super 10 have successfully defended their El Kasico – The Kasi World Cup title after beating Katlehong Juventus Academy in a penalty shootout in Wednesday’s final at Vosloorus Stadium. The two sides could not be separated after an entertaining 90 minutes of football, with Super 10 eventually prevailing from the penalty spot to retain the championship and secure back-to-back titles. The 11th edition of the tournament, which kicked off on December 12 and concluded on December 23, attracted more than 15,000 spectators to Vosloorus Stadium, underlining the growing popularity of the competition and its significance in grassroots football. Super 10 walked away with the R100,000 first prize, courtesy of sponsors Hollywoodbets, while runners-up Katlehong Juventus Academy received R30,000 for their efforts.",
    "image": "https://media-cache.primedia-service.com/media/i4lpc54x/super-10.jpg?width=1200&height=630",
-   "emoji": "⚽",
-   "bg": "#1d6f42"
+   "emoji": "🏆",
+   "bg": "#3a2d6b"
   },
   {
    "cat": "AFRIK-FOOT",
@@ -18,8 +28,28 @@
    "link": "https://www.afrik-foot.com/en-za/banyana-familiar-world-cup-play-off-venue",
    "lede": "Published on 24 Dec 2026 at 13:02 by Joel Oliver. Banyana Banyana will play at a familiar ground during their intercontinental World Cup playoff against Venezuela. World governing body FIFA has confirmed when the playoff will be played with the winners set to complete the groups for the 2027 World Cup that will be played in Brazil. South Africa sealed a place in the play-off final against Venezuela, who they will play at the Mohammed VI Football Complex in Rabat, Morocco on February 26, 2027.",
    "image": "https://www.afrik-foot.com/en-za/thumbor/Bj-v39ej079fLFyoza9zTPOXw0A=/1200x630/smart/filters:format(webp)/https%3A%2F%2Fmedia.afrik-foot.com%2Fen-za%2F2026%2F12%2FFikile-Magama-of-Bafana-Bafana-in-action.jpg",
-   "emoji": "🏆",
-   "bg": "#3a2d6b"
+   "emoji": "🏟️",
+   "bg": "#7a5b16"
+  },
+  {
+   "cat": "ESPN",
+   "title": "Not only football - Nigerian sport in general had a terrible 2026, with few highlights",
+   "iso": "2026-12-24T10:14:00.000Z",
+   "link": "https://www.espn.com/espn/story/_/id/50872165/not-only-football-nigerian-sport-general-had-terrible-2026-highlights",
+   "lede": "Football is undisputedly Nigeria's number one sport, and any year in which the national football team suffers adversity is usually considered a bad year for sport in the country. When Nigeria's football descends into the doldrums, it tends to take the rest of the country's sport along for the unwanted ride. In the past, when the men's football team suffered adversity, the women's team could almost always be trusted to pick up the slack, especially in African competition. But 2026 turned out to be a year when even the Super Falcons suffered as bad a year, if not worse than the Super Eagles, turning what could have stayed in merely gloomy territory, into complete disaster for the country.",
+   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0910%2Fr1714227_1296x729_16%2D9.jpg",
+   "emoji": "🔥",
+   "bg": "#7a2424"
+  },
+  {
+   "cat": "THE 42",
+   "title": "Thanks to Pico Lopes and Cape Verde, the biggest-ever World Cup felt intimate and real",
+   "iso": "2026-12-24T10:10:07.000Z",
+   "link": "https://www.the42.ie/2026-world-cup-pico-lopes-7267618-Dec2026/",
+   "lede": "SO, WHAT IS it like to cover the World Cup? The image that immediately comes to my mind is not of a match or a goal or an egregious football administrator revelling in sycophancy with an equally appalling world leader. Maybe in time, the prevailing legacy will be of 39-year-old Lionel Messi helping to keep the magic of youth and possibility alive for all of us. Or the other-worldly effects of the majestic Azteca Stadium.",
+   "image": "https://c0.thejournal.ie/media/2026/12/roberto-lopes-with-lionel-messi-b46cb4e6-09c1-4e18-9c3a-bd00a770549c-390x285.jpg",
+   "emoji": "🌎",
+   "bg": "#1f4b7a"
   },
   {
    "cat": "LEGIT.NG",
@@ -28,55 +58,26 @@
    "link": "https://www.legit.ng/sports/football/1748453-tinubu-rewards-flamingos-nigerias-fifa-u-17-world-cup-victory/",
    "lede": "PAY ATTENTION: Mark Legit.ng as a preferred source, and our content will appear higher in your Google feed! President Bola Tinubu has approved national honours for every member of Nigeria's U-17 women's football team, the Flamingos, and directed that the rewards promised to the players for winning the FIFA U-17 Women's World Cup in Morocco be paid immediately. Shehu Dikko, the chairman of the National Sports Commission, made this known while speaking with journalists in Abuja. He said the president had instructed the authorities concerned to make sure the players received their rewards without any further delay.",
    "image": "https://cdn.legit.ng/images/1200x675/c8a41201cb92a16a.jpeg?v=1",
-   "emoji": "🏟️",
-   "bg": "#7a5b16"
-  },
-  {
-   "cat": "懂球帝",
-   "title": "Pessotto praises Juventus display at Roma and hails three U17 World Cup winners",
-   "iso": "2026-12-24T09:34:00.000Z",
-   "link": "https://m.dongqiudi.com/en/article/100104065",
-   "lede": "Live StreamsLive scoresFootball on TVTop picksOdds. Juventus' performance away at Roma at the Stadio Olimpico has filled Gianluca Pessotto, the club's coordinator of coaching staff and youth sector, with confidence over the team's return to the battle for Champions League qualification. Speaking recently in an exclusive interview with Italian outlet La Stampa, he discussed the team's display, head coach Luciano Spalletti's focus on youth development, and the young players who won the U17 World Cup. On the away match at Roma and Spalletti.",
-   "image": "https://img1.qunliao.info/fastdfs7/M00/5F/72/1200x-/-/-/rBUBsmss5ymAPIwpAAD8mrVRs5s701.jpg",
-   "emoji": "🔥",
-   "bg": "#7a2424"
-  },
-  {
-   "cat": "SHARJAH24",
-   "title": "2026 football review: A year of record-breaking",
-   "iso": "2026-12-24T08:00:13.000Z",
-   "link": "https://sharjah24.ae/en/Articles/2026/12/24/mm06",
-   "lede": "Sharjah 24: Football statistics can condense years of waiting into a single achievement or tell the story of an entire career. In 2026, the numbers produced stories that will remain in the sports memory for years to come. The significance of 2026 in football history extended beyond hosting the biggest edition of the FIFA World Cup.",
-   "image": "https://sharjah24.ae/-/media/Sharjah24/Articles/2026/December-2026/24/2026-football-review-A-year-of-record-breaking.jpg?20261224164904",
-   "emoji": "🌎",
-   "bg": "#1f4b7a"
-  },
-  {
-   "cat": "HARDWAREZONE SINGAPORE",
-   "title": "Netflix secures exclusive US rights to the next two FIFA World Cups",
-   "iso": "2026-12-24T07:18:53.000Z",
-   "link": "https://www.hardwarezone.com.sg/entertainment/tv-movies/netflix-football-soccer-world-cup-2030-2034",
-   "lede": "Subscribers will get to watch all 104 matches at no additional cost. When I first read that Netflix had secured the rights to stream the next two FIFA World Cups, two questions immediately came to mind. Is Singapore included in the deal, and will existing Netflix subscribers have to pay extra to watch the matches? Unfortunately for those of us in Singapore, the answer to the first question is no.",
-   "image": "https://cassette.sphdigital.com.sg/image/hardwarezone/efc4ec138213fec4c0e93b5a11114817f5948fe36b3b2da97325dd46ba453a47",
    "emoji": "🎯",
    "bg": "#0c5c2e"
   },
   {
-   "cat": "THE TAB",
-   "title": "London uni student ‘surprised’ to face criminal trial for honking car horn during World Cup",
-   "iso": "2026-12-24T11:54:45.000Z",
-   "link": "https://thetab.com/2026/12/24/london-uni-student-surprised-to-face-criminal-trial-for-honking-car-horn-during-world-cup",
-   "lede": "If convicted, he may be fined up to £1,000. A 20-year-old London university student is facing a criminal trial for sounding his car horn during World Cup football celebrations.",
-   "image": "https://cdn.thetab.com/uploads/2026/12/claudias-canva-chaos-viii-2026-12-24T104653.090.png",
+   "cat": "SPORTS247 NIGERIA",
+   "title": "No World Cup, No Continental Club: Duke Udi Delivers Verdict On Nigerian Football In 2026",
+   "iso": "2026-12-24T09:31:03.000Z",
+   "link": "https://www.sports247.ng/no-world-cup-no-continental-club-duke-udi-delivers-verdict-on-nigerian-football-in-2026/",
+   "lede": "Former Super Eagles midfielder Duke Udi has identified Nigeria’s failure to qualify for the 2026 FIFA World Cup and the continued struggles of Nigerian clubs in CAF competitions as two major setbacks that defined the country’s football fortunes in 2026, Sports247 reports. Assessing the outgoing year, Udi expressed disappointment over the inability of Nigerian clubs to consistently reach the advanced stages of continental competitions, insisting that urgent reforms are needed to restore the country’s competitiveness. Read Also: Ovarian Cysts and Sports: What Every Female Athlete Should Know | Sports247 Nigeria. “The downside is Nigerian teams in the Champions League and the CAF Confederation Cup not making it to the quarter-finals for almost four years.",
+   "image": "https://www.sports247.ng/wp-content/uploads/2026/09/ChatGPT-Image-Sep-30-2026-02_0.png",
    "emoji": "📣",
    "bg": "#5b2d6b"
   },
   {
-   "cat": "FRONT ROW SOCCER",
-   "title": "THE FIELD IS SET: For Women’s World Cup playoffs in Morocco in February",
-   "iso": "2026-12-24T11:45:00.000Z",
-   "link": "https://www.frontrowsoccer.com/2026/12/24/the-field-is-set-for-womens-world-cup-playoffs-in-morocco-in-february/",
-   "lede": "",
+   "cat": "AL JAZEERA",
+   "title": "Man City, Arsenal footballers top list of most matches and minutes in 2026",
+   "iso": "2026-12-24T14:48:45.000Z",
+   "link": "https://www.aljazeera.com/sports/2026/12/24/man-city-arsenal-footballers-top-list-of-most-matches-and-minutes-in-2026",
+   "lede": "Manchester City and Arsenal topped the rankings for players with the most matches played and international appearances. 2026 football wrapped: Players with the most minutes, matches sees Rayan Cherki and Gabri top the rankings.",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b2d142a31-1798116394.jpg?resize=1920%2C1440",
    "emoji": "🧤",
    "bg": "#2f5d2a"
   }
