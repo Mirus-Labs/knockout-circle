@@ -16,7 +16,8 @@
   /* ============================================================
      THREE.JS — orbiting gold dust behind everything
      ============================================================ */
-  const THEME_COLORS = { dark: 0xE7B53C, light: 0x8a5e10 };
+  // the dust takes each edition's accent (see --dust in css/style.css)
+  const dustColor = () => getComputedStyle(document.documentElement).getPropertyValue('--dust').trim() || '#E7B53C';
   let three = null;
 
   function initThree() {
@@ -49,7 +50,7 @@
       const geo = new THREE.BufferGeometry();
       geo.setAttribute('position', new THREE.BufferAttribute(pos, 3));
       const mat = new THREE.PointsMaterial({
-        color: THEME_COLORS.dark, size, transparent: true, opacity,
+        color: dustColor(), size, transparent: true, opacity,
         blending: THREE.AdditiveBlending, depthWrite: false, sizeAttenuation: true,
       });
       mat.userData.baseOpacity = opacity;
@@ -82,7 +83,7 @@
     const applyMode = (mode) => {
       const light = mode === 'light';
       mats.forEach(m => {
-        m.color.setHex(THEME_COLORS[light ? 'light' : 'dark']);
+        m.color.set(dustColor());
         m.blending = light ? THREE.NormalBlending : THREE.AdditiveBlending;
         m.opacity = m.userData.baseOpacity * (light ? .8 : 1);
         m.needsUpdate = true;
@@ -93,6 +94,8 @@
 
     let t = 0;
     const loop = () => {
+      if (!reduced) requestAnimationFrame(loop);
+      if (window.KC_ORBIT_BUSY && !reduced) return; // the circle has its own dust
       t += .0016;
       r1.rotation.z = t * 1.4;
       r2.rotation.z = -t;
@@ -103,7 +106,6 @@
       group.rotation.y = mouse.x * .35;
       group.rotation.x = .62 + mouse.y * .22;
       renderer.render(scene, camera);
-      if (!reduced) requestAnimationFrame(loop);
     };
     loop(); // reduced-motion renders a single static frame
     three = { renderer };
@@ -178,7 +180,11 @@
     document.querySelectorAll('[data-count]').forEach(e => { e.textContent = e.dataset.count; });
   } else {
     const ring = loader.querySelector('.loader-ring circle');
+    // the full intro plays once per visit; switching tournaments gets a short one
+    let seen = false;
+    try { seen = !!sessionStorage.getItem('kc-seen'); sessionStorage.setItem('kc-seen', '1'); } catch (e) { /* private browsing */ }
     const tl = gsap.timeline();
+    if (seen) tl.timeScale(2.4);
     tl.to(ring, { strokeDashoffset: 0, duration: 1.15, ease: 'power2.inOut' }, 0)
       .to(counter, {
         v: 100, duration: 1.15, ease: 'power2.inOut',
@@ -228,53 +234,6 @@
       });
     }
 
-    // the circle: wires draw in, badges & chips bloom
-    // (skipped when the circle is hidden — mobile shows the round-by-round list instead)
-    const circleVisible = () => {
-      const stage = document.querySelector('.bracket-stage');
-      return stage && getComputedStyle(stage).display !== 'none';
-    };
-    if (circleVisible()) {
-    // .next wires keep their CSS dash pattern, so they fade in instead of dash-drawing
-    const wires = document.querySelectorAll('#wires .wire:not(.next)');
-    const nextWires = document.querySelectorAll('#wires .wire.next');
-    wires.forEach(w => {
-      const len = w.getTotalLength();
-      w.style.strokeDasharray = len;
-      w.style.strokeDashoffset = len;
-    });
-    const circleTl = gsap.timeline({
-      scrollTrigger: { trigger: '#bracket', start: 'top 74%' },
-    });
-    circleTl
-      .to(wires, {
-        strokeDashoffset: 0, duration: 1.5, ease: 'power2.inOut', stagger: .012,
-      })
-      .fromTo(nextWires, { opacity: 0 }, { opacity: 1, duration: .9, stagger: .04 }, '-=1.0')
-      .fromTo('#wires .junction', { opacity: 0 }, { opacity: 1, duration: .5, stagger: .015 }, '-=1.1')
-      .fromTo('.badge',
-        { opacity: 0, scale: .2, xPercent: -50, yPercent: -50 },
-        {
-          opacity: 1, scale: 1, xPercent: -50, yPercent: -50,
-          duration: .55, ease: 'back.out(2.4)', stagger: { each: .022, from: 'start' },
-          clearProps: 'transform,opacity',
-        }, '-=1.4')
-      .fromTo('.chip',
-        { opacity: 0, scale: .4, xPercent: -50, yPercent: -50 },
-        {
-          opacity: 1, scale: 1, xPercent: -50, yPercent: -50,
-          duration: .45, ease: 'back.out(2)', stagger: .02,
-          clearProps: 'transform,opacity',
-        }, '-=.9')
-      .fromTo('.final-node',
-        { opacity: 0, scale: 0, xPercent: -50, yPercent: -50 },
-        {
-          opacity: 1, scale: 1, xPercent: -50, yPercent: -50,
-          duration: .9, ease: 'elastic.out(1, .45)',
-          clearProps: 'transform,opacity',
-        }, '-=.35');
-    }
-
     // pulse panels
     gsap.from('.panel-stats', {
       opacity: 0, y: 44, duration: .9, ease: 'power3.out',
@@ -289,7 +248,6 @@
       scrollTrigger: { trigger: 'footer', start: 'top 92%' },
     });
   } else {
-    // reduced motion: everything visible, wires fully drawn
-    gsap.set(['.badge', '.chip', '.final-node'], { opacity: 1 });
+    // reduced motion: everything is simply there
   }
 })();

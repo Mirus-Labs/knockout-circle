@@ -109,5 +109,6 @@ window.KC_FEED = (() => {
     }
   };
 
-  return { ready: load() };
+  // the women's edition reads its own overlay, so it never needs this feed
+  return { ready: window.KC_CUP && window.KC_CUP.id !== 'm26' ? Promise.resolve(null) : load() };
 })();

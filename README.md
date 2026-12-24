@@ -1,8 +1,25 @@
 # Knockout Circle — Road to the Final
 
-An interactive tracker for the **FIFA World Cup 2026**: 48 nations, 12 groups, one
-circle. Follow the group stage, the 32-team knockout bracket, live ties, match
-stats and tournament leaders — rendered from real WC2026 data.
+An interactive tracker for two tournaments in one circle: the **FIFA Women's World
+Cup 2027** (32 nations, Brazil) and the **FIFA World Cup 2026** (48 nations, won by
+Spain). Follow the groups, fall through the bracket round by round to the trophy,
+and read news from both games — rendered from real tournament data.
+
+## Two tournaments
+
+`js/cup.js` decides which one is on screen: `?cup=w27` or `?cup=m26` in the address,
+then the choice made during this visit, then `DEFAULT` (the women's 2027 edition, because it
+is the one coming up). Change that one constant to change the default.
+
+- **The circle** (`js/orbit.js`) is a tunnel: every ring sits at its own depth and
+  scrolling moves a camera down the axis. Wires are redrawn at device resolution and
+  ties are real buttons, so nothing is ever magnified. The trophy (`js/trophy.js`) is
+  an original design whose rings line up once there is a champion.
+- **Call the bracket**: until the 2027 matches are played, visitors can call every
+  group and tie. A call is stored on their device and shared as a link
+  (`?cup=w27&call=…`). It is always labelled as a call and real results replace it.
+- **List view** shows the same bracket round by round, without the fly-through. The
+  Circle / List switch stays on screen for the whole section and keeps your round.
 
 A zero-build static site: plain HTML, CSS and vanilla ES modules, plus a Node
 data updater that layers news, stats, media and official reports on top of the
@@ -19,7 +36,8 @@ and every browser reads the shared last-known-good snapshot from `/api/live`.
 ```
 index.html            # the app shell (bracket, groups, live ties, leaders)
 match.html            # per-match detail page (line-ups, player radar, report, media)
-css/style.css         # all styling
+css/style.css         # shared styling and both tournaments' themes
+css/orbit.css         # the circle, tournament switch, news filters
 js/
   app.js              # boot + view orchestration (home)
   data.js             # tournament data model
@@ -28,12 +46,20 @@ js/
   live.js             # live tie state
   match-facts.mjs     # normalized match facts + local-time (timezone) formatting
   match-page.js       # match.html rendering
-  zoom.js             # match overlay / detail zoom on the home page
+  cup.js              # which tournament is on screen, and its copy
+  womens-data.mjs     # shapes FIFA's 2027 season into the app model (browser + updater)
+  womens-live.js      # refreshes 2027 scores during match windows
+  picks.mjs           # "call the bracket": picks, progress, share codes
+  orbit.js            # the circle: camera, wires, ties, final, detail panel
+  trophy.js           # the 3D trophy
+  flags.js            # flag artwork
   fx.js               # background / motion effects
   nav.js              # shared nav pill
 data/                 # JSON overlays (see "Data sources" below)
 scripts/
   update-data.mjs     # main updater: news, stats, reports, videos, player & stadium media
+  womens-data.mjs     # writes data/womens-2027.json (also runnable on its own)
+  news-mix.mjs        # files headlines as women's or men's and alternates them
   news-images.mjs     # publisher URL resolution and article-image metadata
   match-report.mjs    # parses FIFA Training Centre post-match report PDFs
   live-lineups.mjs    # announced XIs from FIFA's live match API (pre-match & in-play)
@@ -52,7 +78,9 @@ Everything is real WC2026 data. Different surfaces pull from different providers
 | Live scores (in-match) | `/api/live` (worker) | [ESPN scoreboard API](https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboard) |
 | Tournament leaders / stat tabs | `data/stats.json` | ESPN core API (`sports.core.api.espn.com` leaders) |
 | Player & team display names | `data/espn-names.json` | ESPN (name cache for the leaders feed) |
-| News | `data/news.json` | Google News RSS, publisher images and 3–4 sentence excerpts |
+| Women's 2027 groups, fixtures, results & ranking | `data/womens-2027.json` | FIFA public API (`api.fifa.com/api/v3`, competition 103, season 289120) |
+| News | `data/news.json` | Google News RSS, one search per tournament, six women's and six men's stories when both have enough; publisher images and 3–4 sentence excerpts |
+| Flags | jsDelivr | [HatScripts/circle-flags](https://github.com/HatScripts/circle-flags) (MIT) |
 | Per-player stats & radar | `data/player-stats.json` | FIFA Enhanced Football Intelligence metrics via the public [fifaphy](https://fifaphy.vercel.app) dataset — radar axes are **derived** per-90 position-cohort percentiles, not an official FIFA rating |
 | Official post-match reports | `data/match-reports.json` | [FIFA Training Centre](https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php) match-report PDFs |
 | Line-ups before & during a match | `data/match-reports.json` | FIFA live match API (`api.fifa.com/api/v3/live/football/…`) — announced XIs land ~1h before kick-off (`--lineups-only` polls just these); the Training Centre PDF replaces the entry as the source of record once published |
@@ -73,6 +101,7 @@ npx serve .        # or: python3 -m http.server
 ```bash
 node scripts/update-data.mjs   # news, stats, reports, videos, player & stadium media
 node scripts/update-data.mjs --news-only # fast headline + publisher-image refresh
+node scripts/womens-data.mjs   # just the women's 2027 fixtures, results and ranking
 node scripts/player-stats.mjs  # rebuild data/player-stats.json (run separately, as needed)
 ```
 
