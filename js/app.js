@@ -93,190 +93,22 @@
     return n;
   };
 
-  const bracket = $('#bracket');
-  const cam = $('#bracketCam') || bracket; // zoom camera layer — transformed by js/zoom.js
-  const wires = $('#wires');
-  const tip = $('#tip');
   const overlay = $('#overlay');
   const modalCard = $('#modalCard');
 
-  const canHover = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+  /* a bracket slot as the page should show it: the real team, else the fan's call */
+  const BOOK = window.KC_BOOK || null;
+  const slotCode = (key, idx, s) => (BOOK ? BOOK.slot(key, idx, s).code : KC.resolveSlot(key, idx, s));
 
-  /* ================= BRACKET ================= */
-  const chipEls = {};   // key-idx -> element
-  const badgeEls = {};  // code -> element
-
-  function buildWires() {
-    const NS = 'http://www.w3.org/2000/svg';
-    const frag = document.createDocumentFragment();
-    const mk = (d, cls, key) => {
-      const p = document.createElementNS(NS, 'path');
-      p.setAttribute('d', d);
-      p.setAttribute('class', 'wire' + (cls ? ' ' + cls : ''));
-      p.dataset.wire = key;
-      frag.appendChild(p);
-    };
-    const elbow = (cR, cA, pR, pA, cls, key) => {
-      const A = KC.svgP(cR, cA), C = KC.svgP(pR, pA);
-      let d;
-      if (pR < 0.02) {
-        d = `M${A[0].toFixed(1)} ${A[1].toFixed(1)}L500 500`;
-      } else {
-        const B = KC.svgP(pR, cA);
-        const rad = (pR * 1000).toFixed(1);
-        const sweep = pA > cA ? 1 : 0;
-        d = `M${A[0].toFixed(1)} ${A[1].toFixed(1)}L${B[0].toFixed(1)} ${B[1].toFixed(1)}A${rad} ${rad} 0 0 ${sweep} ${C[0].toFixed(1)} ${C[1].toFixed(1)}`;
-      }
-      mk(d, cls, key);
-    };
-    // a wire is 'adv' when its team won through, 'next' when it feeds the next upcoming (VS) tie
-    const wireCls = (adv, parentKey, parentIdx, childUpcoming) => adv ? 'adv'
-      : (!childUpcoming && KC.statusOf(parentKey, parentIdx) === 'upcoming') ? 'next' : '';
-
-    for (let i = 0; i < 32; i++) {
-      const code = ORDER[i];
-      const mi = Math.floor(i / 2);
-      elbow(D.TEAM_R, i * D.UNIT, ROUNDS[0].R, KC.nodeAng(0, mi),
-        wireCls(KC.winnerOf('r32', mi) === code, 'r32', mi, false), 't' + i);
-    }
-    for (let ri = 0; ri < ROUNDS.length - 1; ri++) {
-      const r = ROUNDS[ri];
-      for (let k = 0; k < r.count; k++) {
-        const cw = KC.winnerOf(r.key, k);
-        const pk = ROUNDS[ri + 1].key, pi = Math.floor(k / 2);
-        const pw = KC.winnerOf(pk, pi);
-        elbow(r.R, KC.nodeAng(ri, k), ROUNDS[ri + 1].R, KC.nodeAng(ri + 1, pi),
-          wireCls(!!cw && cw === pw, pk, pi, KC.statusOf(r.key, k) === 'upcoming'), r.key + k);
-      }
-    }
-    for (let ri = 0; ri < ROUNDS.length - 1; ri++) {
-      for (let k = 0; k < ROUNDS[ri].count; k++) {
-        const P = KC.svgP(ROUNDS[ri].R, KC.nodeAng(ri, k));
-        const c = document.createElementNS(NS, 'circle');
-        c.setAttribute('cx', P[0]); c.setAttribute('cy', P[1]); c.setAttribute('r', 2.6);
-        c.setAttribute('class', 'junction');
-        frag.appendChild(c);
-      }
-    }
-    wires.appendChild(frag);
+  let sayTimer = 0;
+  function say(message) {
+    let n = $('#say');
+    if (!n) { n = el('div', 'say'); n.id = 'say'; n.setAttribute('role', 'status'); document.body.appendChild(n); }
+    n.textContent = message;
+    n.classList.add('show');
+    clearTimeout(sayTimer);
+    sayTimer = setTimeout(() => n.classList.remove('show'), 4200);
   }
-
-  function buildBadges() {
-    for (let i = 0; i < 32; i++) {
-      const code = ORDER[i];
-      const t = TEAMS[code];
-      const p = KC.teamPos(i);
-      const st = KC.teamState(code);
-      const b = el('button', `badge state-${st}`, `<span class="coin">${t.f}</span><span class="code">${code}</span>`);
-      b.style.left = p.l + '%';
-      b.style.top = p.t + '%';
-      b.dataset.code = code;
-      b.dataset.cursor = '';
-      b.setAttribute('aria-label', `${t.n} — team profile`);
-      b.title = t.n;
-      b.addEventListener('click', () => openTeam(code));
-      cam.appendChild(b);
-      badgeEls[code] = b;
-    }
-  }
-
-  function chipContent(key, idx) {
-    const st = KC.statusOf(key, idx);
-    const sc = KC.scoreOf(key, idx);
-    if (st === 'finished') return `${sc.a}–${sc.b}${sc.pens ? '<span style="opacity:.7;font-size:9px"> p</span>' : ''}`;
-    if (st === 'live') return `<span class="dot-live"></span>${sc.a}–${sc.b}<span class="chip-min">${sc.min}′</span>`;
-    const a = KC.resolveSlot(key, idx, 0), b = KC.resolveSlot(key, idx, 1);
-    if (a && b) return `<span class="chip-flag">${TEAMS[a].f}</span><span class="chip-vs-sep">VS</span><span class="chip-flag">${TEAMS[b].f}</span>`;
-    return 'VS';
-  }
-
-  function buildChips() {
-    for (let ri = 0; ri < ROUNDS.length; ri++) {
-      const r = ROUNDS[ri];
-      for (let k = 0; k < r.count; k++) {
-        if (r.key === 'final') {
-          const f = el('button', 'final-node', `<span class="cup">🏆</span><span class="cup-label">FINAL</span>`);
-          f.dataset.cursor = '';
-          f.setAttribute('aria-label', 'The Final');
-          f.addEventListener('click', () => openTie('final', 0));
-          if (canHover) {
-            f.addEventListener('mouseenter', () => showTip('final', 0));
-            f.addEventListener('mouseleave', hideTip);
-          }
-          cam.appendChild(f);
-          chipEls['final-0'] = f;
-          continue;
-        }
-        const st = KC.statusOf(r.key, k);
-        const p = KC.nodePos(ri, k);
-        const c = el('button', 'chip' + (st === 'live' ? ' is-live' : st === 'upcoming' ? ' is-vs' : ''), chipContent(r.key, k));
-        c.style.left = p.l + '%';
-        c.style.top = p.t + '%';
-        c.dataset.cursor = '';
-        c.setAttribute('aria-label', `${r.name} tie ${k + 1}`);
-        c.addEventListener('click', () => openTie(r.key, k));
-        if (canHover) {
-          c.addEventListener('mouseenter', () => showTip(r.key, k));
-          c.addEventListener('mouseleave', hideTip);
-        }
-        cam.appendChild(c);
-        chipEls[r.key + '-' + k] = c;
-      }
-    }
-  }
-
-  /* ================= TOOLTIP ================= */
-  function tipBar(label, va, vb, pct) {
-    const tot = pct ? 100 : (parseFloat(va) + parseFloat(vb)) || 1;
-    const fa = pct ? va : (parseFloat(va) / tot * 100);
-    return `<div class="tip-bar">
-      <div class="tip-bar-nums"><span>${pct ? va + '%' : va}</span><span class="lbl">${label}</span><span>${pct ? vb + '%' : vb}</span></div>
-      <div class="tip-track"><div class="tip-fill" style="width:${fa}%"></div><div class="tip-rest"></div></div>
-    </div>`;
-  }
-
-  function showTip(key, idx) {
-    if (window.KC_ZOOM && KC_ZOOM.level > 0) return; // tooltips are for the overview only
-    const ri = KC.roundIdx(key);
-    const p = KC.nodePos(ri, idx);
-    const a = KC.resolveSlot(key, idx, 0), b = KC.resolveSlot(key, idx, 1);
-    const sc = KC.scoreOf(key, idx);
-    const st = KC.statusOf(key, idx);
-    const nm = (c) => c ? `${TEAMS[c].f} ${c}` : '—';
-    const stLabel = st === 'live' ? `LIVE · ${sc.min}′` : st === 'finished' ? (sc.pens ? 'FULL TIME · PENS' : 'FULL TIME') : `KICK-OFF · ${whenLabel(key, idx)}`;
-    let mid;
-    if (REAL) {
-      const R = RESULT(key, idx), M = KICKOFF(key, idx);
-      if (R) {
-        const rows = [goalLine(R.goalsA), goalLine(R.goalsB)].filter(Boolean);
-        mid = `<div style="font-size:11px;line-height:1.55;opacity:.85;margin:6px 0 2px">
-            ${rows.length ? rows.map(r => `⚽ ${r}`).join('<br>') : (R.pens ? 'Goalless — decided on penalties' : 'No goals')}
-          </div>
-          <div style="font-size:10px;opacity:.55">${localDateLabel(M)}${M.ground ? ' · ' + M.ground : ''}</div>`;
-      } else {
-        const t = localTimeLabel(M);
-        mid = `<div style="font-size:11px;opacity:.85;margin:8px 0 2px">Kick-off ${localDateLabel(M)}${t ? ' · ' + t : ''}</div>
-          <div style="font-size:10px;opacity:.55">${M.ground || ''}</div>`;
-      }
-    } else {
-      const S = KC.matchStats(key, idx);
-      mid = tipBar('POSS', S.possA, S.possB, true)
-        + tipBar('SHOTS', S.shotsA, S.shotsB, false)
-        + tipBar('xG', S.xgA, S.xgB, false);
-    }
-    tip.innerHTML = `
-      <div class="tip-status${st === 'live' ? ' live' : ''}">${stLabel}</div>
-      <div class="tip-teams"><span>${nm(a)}</span><span class="tip-score">${sc.a == null ? '–' : sc.a + '–' + sc.b}</span><span>${nm(b)}</span></div>
-      ${mid}
-      <div class="tip-cta">Click for full match & outcomes</div>`;
-    const below = p.t < 24;
-    tip.style.left = p.l + '%';
-    tip.style.top = p.t + '%';
-    tip.style.transform = `translate(-50%, ${below ? '18px' : 'calc(-100% - 16px)'})`;
-    tip.hidden = false;
-    tip.dataset.key = key; tip.dataset.idx = idx;
-  }
-  function hideTip() { tip.hidden = true; delete tip.dataset.key; }
 
   /* ================= MODALS ================= */
   let lastFocus = null;
@@ -304,7 +136,7 @@
   }
 
   overlay.addEventListener('click', (ev) => { if (ev.target === overlay) closeModal(); });
-  window.addEventListener('keydown', (ev) => { if (ev.key === 'Escape') { closeModal(); hideTip(); } });
+  window.addEventListener('keydown', (ev) => { if (ev.key === 'Escape') closeModal(); });
 
   /* ----- match modal ----- */
   function sbar(label, va, vb, pct) {
@@ -351,14 +183,14 @@
       <div style="font-size:11px;opacity:.55;margin-top:8px">${when}</div>`;
   }
 
-  /* shared builders — used by the match modal AND the zoomed match stage (js/zoom.js) */
+  /* shared builders — used by the match modal and the circle's detail sheet (js/orbit.js) */
   function matchFaceHTML(key, idx) {
     const ri = KC.roundIdx(key);
     const a = KC.resolveSlot(key, idx, 0), b = KC.resolveSlot(key, idx, 1);
     const st = KC.statusOf(key, idx);
     const sc = KC.scoreOf(key, idx);
     const ta = a ? TEAMS[a] : null, tb = b ? TEAMS[b] : null;
-    const stLabel = st === 'live' ? `LIVE · ${sc.min}′` : st === 'finished' ? (sc.pens ? 'FULL TIME (PENS)' : 'FULL TIME') : 'UPCOMING';
+    const stLabel = st === 'live' ? `LIVE · ${sc.min}′` : st === 'finished' ? (sc.pens ? 'FULL TIME (PENS)' : wentLong(key, idx) ? 'AFTER EXTRA TIME' : 'FULL TIME') : 'UPCOMING';
     const stCls = st === 'live' ? 'live' : st === 'finished' ? 'done' : '';
 
     const teamCol = (t, code) => `
@@ -379,6 +211,7 @@
       </div>`;
   }
 
+  const wentLong = (key, idx) => { const r = (D.RESULTS || {})[`${key}-${idx}`]; return !!r && !!(r.et || r.pens); };
   function outcomesHTML(key, idx) {
     const ri = KC.roundIdx(key);
     const a = KC.resolveSlot(key, idx, 0), b = KC.resolveSlot(key, idx, 1);
@@ -402,7 +235,7 @@
     return `<div class="mm-sec mt">WHAT EACH RESULT UNLOCKS</div>
       <div class="outcomes">
         ${outcome((ta ? ta.n : 'Team A') + ' win', advText(isFinalRound), st === 'finished' && w === a)}
-        ${outcome('Draw after 90′', st === 'finished' ? 'Decided in normal time.' : 'Level after 90 → extra time, then penalties decide who goes through.', false, true)}
+        ${outcome('Draw after 90′', st === 'finished' ? (wentLong(key, idx) ? 'That is how it went: level after 90, settled later.' : 'Decided in normal time.') : 'Level after 90 → extra time, then penalties decide who goes through.', false, true)}
         ${outcome((tb ? tb.n : 'Team B') + ' win', advText(isFinalRound), st === 'finished' && w === b)}
       </div>
       ${st === 'finished' ? `<div class="mm-advanced">✓ ${TEAMS[w].f} ${TEAMS[w].n} advanced${sc.pens ? ' on penalties' : ''}.</div>` : ''}`;
@@ -450,23 +283,16 @@
     return `<div class="tf-grid">${col(a)}${col(b)}</div>`;
   }
 
-  /* desktop zoom flies into the game; everywhere else keeps the modal */
-  function openTie(key, idx) {
-    if (window.KC_ZOOM && KC_ZOOM.active()) { KC_ZOOM.flyToGame(key, idx); return; }
-    openMatch(key, idx);
-  }
-
   function openMatch(key, idx) {
-    hideTip();
     const st = KC.statusOf(key, idx);
 
     openModal(`<div class="mm-wrap">
       ${matchFaceHTML(key, idx)}
       ${REAL ? realDetail(key, idx) : fakeStats(key, idx, st)}
       ${outcomesHTML(key, idx)}
-      <a class="mm-story-link" href="match.html?round=${encodeURIComponent(key)}&match=${idx}">
+      ${BOOK ? '' : `<a class="mm-story-link" href="match.html?round=${encodeURIComponent(key)}&match=${idx}">
         <span>View match detail</span><span aria-hidden="true">→</span>
-      </a>
+      </a>`}
     </div>`);
 
     modalCard.querySelectorAll('.mm-team[data-team]').forEach(btn => {
@@ -484,17 +310,30 @@
 
   /* ----- team modal ----- */
   function openTeam(code) {
-    hideTip();
     const t = TEAMS[code];
     const st = KC.teamState(code);
     const path = KC.teamPath(code);
     const stMap = {
-      live: ['IN A LIVE TIE', '#ff6a6a'],
+      live: ['IN A LIVE TIE', 'var(--live-soft)'],
       alive: ['STILL IN THE HUNT', 'var(--accent)'],
-      out: ['ELIMINATED', '#8d8472'],
+      out: ['ELIMINATED', 'var(--t-faint)'],
+      champion: ['WORLD CHAMPIONS', 'var(--accent)'],
+      group: ['IN THE DRAW', 'var(--accent)'],
     };
     const sm = stMap[st] || stMap.alive;
     const fc = { W: '#3fb968', D: '#caa83a', L: '#d65a4f' };
+    const titles = (t.ti || 0) + (st === 'champion' ? 1 : 0); // the roster counts titles won before this one
+    const group = D.FIXTURES && D.GROUPS.find(g => g.rows.some(r => r.code === code));
+    const groupGames = (D.FIXTURES || []).filter(f => f.stage === 'group' && (f.a === code || f.b === code)).map(f => {
+      const opp = TEAMS[f.a === code ? f.b : f.a];
+      const score = f.score && (f.a === code ? f.score : [f.score[1], f.score[0]]);
+      return `<div class="path-row">
+        <span class="pr-round">${localDateLabel(f.meta)}</span>
+        <span class="pr-flag">${opp.f}</span>
+        <span class="pr-opp">v ${opp.n}</span>
+        <span class="pr-score">${score ? score.join('–') : localTimeLabel(f.meta)}</span>
+      </div>`;
+    }).join('');
     const meta = (k, v) => `<div><div class="k">${k}</div><div class="v">${v}</div></div>`;
     const rows = path.map(p => {
       const tag = p.st === 'live' ? ['LIVE', 'live'] : p.st === 'upcoming' ? ['NEXT', ''] : p.won ? ['WON', 'won'] : ['OUT', ''];
@@ -514,24 +353,25 @@
         <div>
           <span class="tm-status" style="color:${sm[1]}">${sm[0]}</span>
           <h2 class="tm-name">${t.n}</h2>
-          <div class="tm-nick">${t.nk} · ${t.cf}</div>
+          <div class="tm-nick">${[t.nk, t.cf].filter(Boolean).join(' · ')}</div>
         </div>
       </div>
       <div class="tm-meta">
-        ${meta('FIFA Rank', '#' + t.rk)}
-        ${meta('World Cups won', t.ti || '—')}
-        ${meta('Head coach', t.co)}
-        ${meta('Star player', t.st)}
-        ${meta('Squad value', t.vl)}
+        ${t.rk ? meta('FIFA Rank', '#' + t.rk) : ''}
+        ${t.tbd ? '' : meta('World Cups won', titles || 'None yet')}
+        ${group ? meta('Group', group.letter || group.name) : ''}
+        ${t.co ? meta('Head coach', t.co) + meta('Star player', t.st) + meta('Squad value', t.vl) : ''}
       </div>
-      <div class="tm-sec">
+      ${t.tbd ? '<div class="tm-sec"><p class="tm-nick">This place goes to whoever wins their play-off early in 2027.</p></div>' : ''}
+      ${t.fm.length ? `<div class="tm-sec">
         <div class="tm-label">Recent form</div>
         <div class="form-row">${t.fm.map(r => `<span class="form-pill" style="background:${fc[r]}">${r}</span>`).join('')}</div>
-      </div>
-      <div class="tm-sec">
+      </div>` : ''}
+      ${groupGames ? `<div class="tm-sec"><div class="tm-label">Group fixtures</div>${groupGames}</div>` : ''}
+      ${rows ? `<div class="tm-sec">
         <div class="tm-label">Road through the bracket</div>
         ${rows}
-      </div>`);
+      </div>` : ''}`);
   }
 
   /* ----- news modal ----- */
@@ -575,9 +415,47 @@
     return card;
   }
 
+  /* any scheduled match, group games included (women's edition) */
+  function fixtureCard(f) {
+    const team = (code, label) => (code ? TEAMS[code] : { f: '<span class="fl fl-tbd"></span>', n: label });
+    const a = team(f.a, f.slotA), b = team(f.b, f.slotB), live = f.status === 'live';
+    const round = f.stage === 'group' ? `GROUP ${f.group}` : (ROUNDS.find(r => r.key === f.stage) || { name: 'Third place' }).name.toUpperCase();
+    const card = el('button', 'live-card' + (live ? '' : ' is-next'), `
+      <div class="lc-top">${live ? '<span class="dot-live"></span>LIVE' : f.num === 1 ? 'OPENING MATCH' : 'UP NEXT'} · ${round}<span class="lc-min">${live ? f.min + '′' : localDateLabel(f.meta)}</span></div>
+      <div class="lc-row"><span class="flags">${a.f}</span><span class="lc-score">${f.score ? f.score.join(' : ') : 'V'}</span><span class="flags">${b.f}</span></div>
+      <div class="lc-row lc-names"><span>${a.n}</span><span>${b.n}</span></div>`);
+    card.dataset.cursor = '';
+    card.addEventListener('click', () => {
+      if (!window.KC_ORBIT) return;
+      KC_ORBIT.goStep(f.tie ? KC.roundIdx(f.tie.key) + 1 : 0);
+      if (f.tie) KC_ORBIT.openTie(f.tie.key, f.tie.idx, card);
+      else if (f.group) KC_ORBIT.openGroup(f.group, card);
+    });
+    return card;
+  }
+
+  /* once it is over, the hero leads with who won it */
+  function championCard(code) {
+    const a = KC.resolveSlot('final', 0, 0), b = KC.resolveSlot('final', 0, 1), sc = KC.scoreOf('final', 0);
+    const card = el('button', 'live-card is-next', `
+      <div class="lc-top">WORLD CHAMPIONS<span class="lc-min">${localDateLabel(KICKOFF('final', 0))}</span></div>
+      <div class="lc-champ">${TEAMS[code].f}<strong>${TEAMS[code].n}</strong></div>
+      <div class="lc-row lc-names"><span>${TEAMS[a].n}</span><span>${sc.a}–${sc.b}${sc.pens ? ' (p)' : ''}</span><span>${TEAMS[b].n}</span></div>`);
+    card.dataset.cursor = '';
+    card.addEventListener('click', () => window.KC_ORBIT && KC_ORBIT.goStep(ROUNDS.length + 1));
+    return card;
+  }
+
   /* live tie first, otherwise the next scheduled tie */
   function liveOrNextCards(wrap) {
     wrap.innerHTML = '';
+    if (KC.winnerOf('final', 0)) { wrap.appendChild(championCard(KC.winnerOf('final', 0))); return; }
+    if (D.FIXTURES) {
+      const open = D.FIXTURES.filter(f => f.status !== 'finished');
+      open.sort((x, y) => (y.status === 'live') - (x.status === 'live'));
+      open.slice(0, 2).forEach(f => wrap.appendChild(fixtureCard(f)));
+      return;
+    }
     if (REAL) {
       (D.UPNEXT || []).slice(0, 2).forEach(({ key, idx }) => {
         wrap.appendChild(KC.LIVE[key + '-' + idx] ? liveCard(key + '-' + idx) : upNextCard(key, idx));
@@ -613,17 +491,19 @@
     return card;
   }
 
-  /* up to two current/upcoming ties pinned beside the circle (desktop only — hidden by CSS below 1280px) */
-  function buildCircleLive() {
-    const wrap = $('#circleLive');
-    if (!wrap) return;
-    liveOrNextCards(wrap);
-  }
-
   /* ================= TICKER ================= */
   function buildTicker() {
     const track = $('#tickerTrack');
-    const items = KC.tickerItems();
+    let items = KC.tickerItems();
+    if (D.FIXTURES && items.length < 6) { // before the knockouts: results so far, then what is coming
+      const done = D.FIXTURES.filter(f => f.status === 'finished').slice(-8).reverse();
+      const next = D.FIXTURES.filter(f => f.status !== 'finished' && f.a && f.b).slice(0, 12 - done.length);
+      const name = (c) => TEAMS[c].tbd ? 'TBD' : c;
+      items = items.concat(done.concat(next).map(f => ({
+        live: f.status === 'live',
+        text: `${f.score ? 'FT' : localDateLabel(f.meta)} · ${TEAMS[f.a].f} ${name(f.a)} ${f.score ? f.score.join('–') : 'v'} ${name(f.b)} ${TEAMS[f.b].f} · ${f.meta.ground}`,
+      })));
+    }
     const half = items.map(it =>
       `<span class="tick-item${it.live ? ' is-live' : ''}">${it.live ? '<span class="dot-live"></span>' : ''}${it.text}<span class="tick-sep">✦</span></span>`
     ).join('');
@@ -631,9 +511,10 @@
   }
 
   /* ================= STATS ================= */
-  let statTab = 'goals';
+  let statTab = D.STAT_TABS[0][0];
   function buildStatTabs() {
     const wrap = $('#statTabs');
+    if (D.STAT_KICKER) $('#statsPanel .panel-kicker').textContent = D.STAT_KICKER;
     D.STAT_TABS.forEach(([k, label]) => {
       const b = el('button', 'stat-tab' + (k === statTab ? ' active' : ''), label);
       b.dataset.tab = k;
@@ -649,7 +530,7 @@
     const wrap = $('#statRows');
     wrap.innerHTML = rows.map(p => `
       <div class="stat-row">
-        <span class="rk">${p.rank}</span>
+        <span class="rk${p.rank > 999 ? ' is-year' : ''}">${p.rank}</span>
         <span class="fl">${p.flag}</span>
         <span class="who">
           <span class="nm"><span>${p.name}</span></span>
@@ -663,8 +544,31 @@
   }
 
   /* ================= NEWS ================= */
+  // the updater files every story; older overlays are sorted by headline
+  const editionOf = (n) => n.edition || (/\bwom[ae]n|\bNWSL\b|\bB?WSL\b|\bUSWNT\b|\blioness/i.test(n.title) ? 'women' : 'men');
+  let newsTab = 'all';
+  function buildNewsTabs() {
+    const wrap = $('#newsTabs');
+    if (!wrap) return;
+    const count = (k) => D.NEWS.filter(n => editionOf(n) === k).length;
+    if (!count('women') || !count('men')) { wrap.hidden = true; return; }
+    [['all', 'All'], ['women', "Women's"], ['men', "Men's"]].forEach(([k, label]) => {
+      const b = el('button', 'stat-tab' + (k === newsTab ? ' active' : ''), label);
+      b.type = 'button';
+      b.dataset.cursor = '';
+      b.setAttribute('aria-pressed', String(k === newsTab));
+      b.addEventListener('click', () => {
+        newsTab = k;
+        wrap.querySelectorAll('button').forEach(x => { x.classList.toggle('active', x === b); x.setAttribute('aria-pressed', String(x === b)); });
+        renderNews();
+        if (window.gsap) gsap.fromTo('#newsList .news-card', { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: .4, ease: 'power2.out', stagger: .03 });
+        if (window.ScrollTrigger) ScrollTrigger.refresh();
+      });
+      wrap.appendChild(b);
+    });
+  }
+
   function buildNews() {
-    const wrap = $('#newsList');
     const freshness = $('#newsPanel .updated');
     const renderFreshness = () => {
       if (!freshness) return;
@@ -675,12 +579,20 @@
     };
     renderFreshness();
     setInterval(renderFreshness, 60000);
+    buildNewsTabs();
+    renderNews();
+  }
+
+  function renderNews() {
+    const wrap = $('#newsList');
+    wrap.innerHTML = '';
     D.NEWS.forEach((n, i) => {
+      if (newsTab !== 'all' && editionOf(n) !== newsTab) return;
       const hue = (seed, j) => `hsl(${(seed * 53 + j * 90) % 360} 48% 48%)`;
       const hue2 = (seed, j) => `hsl(${(seed * 53 + j * 90 + 50) % 360} 48% 32%)`;
       const card = el('button', 'news-card', `
         <span class="news-body">
-          <span class="news-cat">${n.cat}</span>
+          <span class="news-cat"><i class="news-ed is-${editionOf(n)}">${editionOf(n) === 'women' ? "Women's" : "Men's"}</i>${n.cat}</span>
           <span class="news-title" style="display:block">${n.title}</span>
           <span class="news-meta">
             <span class="avatars">${[0, 1, 2].map(j => `<i style="background:linear-gradient(135deg,${hue(i + 2, j)},${hue2(i + 2, j)})"></i>`).join('')}</span>
@@ -713,27 +625,33 @@
       return;
     }
     const gd = (n) => (n > 0 ? '+' + n : '' + n);
+    if (D.FIXTURES) {
+      const legend = $('.groups-legend');
+      if (groups.some(g => g.started)) legend.innerHTML = '<span class="glg-item"><span class="glg-swatch adv"></span>Through to the last 16</span>';
+      else legend.innerHTML = `<span class="glg-item">Sides are listed by FIFA ranking until the first ball is kicked${D.WOMENS.rankingDate ? ` (${localDateLabel({ kickoffUtc: D.WOMENS.rankingDate, date: D.WOMENS.rankingDate, time: 'x' })} ranking)` : ''}.</span>`;
+    }
     grid.innerHTML = '';
     groups.forEach(g => {
+      const pre = g.started === false; // drawn, not yet played
       const rows = g.rows.map((r, i) => {
         const clickable = r.code && TEAMS[r.code];
-        return `<button class="grow${r.adv ? ' adv' : ''}"${clickable ? ` data-code="${r.code}" data-cursor` : ' disabled'} aria-label="${r.name}${r.adv ? ' — advanced' : ' — eliminated'}">
+        return `<button class="grow${r.adv ? ' adv' : ''}"${clickable ? ` data-code="${r.code}" data-cursor` : ' disabled'} aria-label="${r.name}${pre ? '' : r.adv ? ', advanced' : D.FIXTURES ? '' : ', eliminated'}">
           <span class="gr-pos">${i + 1}</span>
           <span class="gr-flag">${r.flag}</span>
           <span class="gr-name">${r.name}</span>
-          <span class="gr-num">${r.p}</span>
+          ${pre ? `<span class="gr-num gr-rank">${TEAMS[r.code].rk ? '#' + TEAMS[r.code].rk : 'Play-off'}</span>` : `<span class="gr-num">${r.p}</span>
           <span class="gr-num gr-gd">${gd(r.gd)}</span>
           <span class="gr-num gr-pts">${r.pts}</span>
-          <span class="gr-mark">${r.adv ? '✓' : ''}</span>
+          <span class="gr-mark">${r.adv ? '✓' : ''}</span>`}
         </button>`;
       }).join('');
-      const card = el('article', 'group-card', `
+      const card = el('article', 'group-card' + (pre ? ' is-pre' : ''), `
         <div class="gc-head">
           <span class="gc-name">${g.name}</span>
-          <span class="gc-col">P</span>
+          ${pre ? '<span class="gc-col gr-rank">FIFA rank</span>' : `<span class="gc-col">P</span>
           <span class="gc-col">GD</span>
           <span class="gc-col">Pts</span>
-          <span class="gc-col"></span>
+          <span class="gc-col"></span>`}
         </div>
         <div class="gc-rows">${rows}</div>`);
       grid.appendChild(card);
@@ -750,7 +668,7 @@
     const n = D.NEWS[0];
     toast.innerHTML = `
       <button class="toast-close" aria-label="Dismiss">×</button>
-      <div class="toast-top"><span class="dot-live"></span><span class="toast-tag">BREAKING</span><span class="toast-time">${newsTime(n)} ago</span></div>
+      <div class="toast-top"><span class="dot-live"></span><span class="toast-tag">LATEST</span><span class="toast-time">${newsTime(n)} ago</span></div>
       <div class="toast-main">
         <div class="toast-title">${n.title}</div>
         <div class="toast-thumb" style="background:linear-gradient(135deg,${n.bg},#0b0b0d)">${n.emoji}</div>
@@ -776,11 +694,16 @@
   });
 
   /* ================= MOBILE BRACKET (round-by-round list) ================= */
-  let mTab = 'qf';
+  // open on the round that matters now: the first unfinished one, or the final
+  let mTab = (ROUNDS.find(r => Array.from({ length: r.count }, (_, i) => i).some(i => KC.statusOf(r.key, i) !== 'finished')) || ROUNDS[ROUNDS.length - 1]).key;
   const mWrap = $('#mobileBracket');
 
   function slotLabel(key, idx, slot) {
     const ri = KC.roundIdx(key);
+    if (ri === 0) {
+      const seat = (D.SEATS || [])[idx * 2 + slot];
+      return seat ? `Group ${seat[1]} ${seat[0] === '1' ? 'winner' : 'runner-up'}` : 'To be decided';
+    }
     const prev = ROUNDS[ri - 1];
     return `Winner ${prev.short} ${idx * 2 + slot + 1}`;
   }
@@ -802,7 +725,7 @@
   function mTieCard(key, idx) {
     const st = KC.statusOf(key, idx);
     const sc = KC.scoreOf(key, idx);
-    const a = KC.resolveSlot(key, idx, 0), b = KC.resolveSlot(key, idx, 1);
+    const a = slotCode(key, idx, 0), b = slotCode(key, idx, 1);
     const w = KC.winnerOf(key, idx);
 
     const status = st === 'live'
@@ -824,7 +747,7 @@
 
     const note = st === 'finished'
       ? `<div class="mtie-note won">✓ ${TEAMS[w].n} through to ${advanceLabel(key, idx)}${sc.pens ? ' · on pens' : ''}</div>`
-      : `<div class="mtie-note">Winner advances to ${advanceLabel(key, idx)}</div>`;
+      : `<div class="mtie-note">${BOOK && BOOK.winner(key, idx).called ? `Your call: ${TEAMS[BOOK.winner(key, idx).code].n}` : `Winner: ${advanceLabel(key, idx)}`}</div>`;
 
     const inner = (() => {
       if (!REAL) {
@@ -846,7 +769,7 @@
     const body = (a && b) ? `
       <div class="mtie-body"><div><div class="inner">
         ${inner}
-        <a class="mtie-more" href="match.html?round=${encodeURIComponent(key)}&match=${idx}">Full match details</a>
+        ${BOOK ? '' : `<a class="mtie-more" href="match.html?round=${encodeURIComponent(key)}&match=${idx}">Full match details</a>`}
       </div></div></div>` : '';
 
     const card = el('article', 'mtie' + (st === 'live' ? ' is-live' : ''), `
@@ -863,6 +786,7 @@
 
     const head = card.querySelector('.mtie-head');
     head.addEventListener('click', () => {
+      if (BOOK && st === 'upcoming') { setView('circle', false); KC_ORBIT.goStep(KC.roundIdx(key) + 1); KC_ORBIT.openTie(key, idx, head); return; }
       if (!a || !b) { openMatch(key, idx); return; }
       const open = card.classList.toggle('open');
       head.setAttribute('aria-expanded', open);
@@ -927,13 +851,9 @@
     Object.keys(KC.LIVE).forEach(lk => {
       const dash = lk.lastIndexOf('-');
       const key = lk.slice(0, dash), idx = +lk.slice(dash + 1);
-      const chipEl = chipEls[lk];
-      if (chipEl) chipEl.innerHTML = chipContent(key, idx);
       const sc = KC.scoreOf(key, idx);
       document.querySelectorAll(`[data-live-key="${lk}"] [data-live-min]`).forEach(m => m.textContent = sc.min + '′');
     });
-    if (!tip.hidden && tip.dataset.key) showTip(tip.dataset.key, +tip.dataset.idx);
-    window.dispatchEvent(new CustomEvent('kc:tick')); // demo-mode heartbeat for the zoomed match stage
   }, 2600);
 
   /* ================= NAV SCROLL STATE ================= */
@@ -955,66 +875,70 @@
       ? `<span class="dot-live"></span><span class="lbl">${liveN} LIVE</span>`
       : todayN
         ? `<span class="lbl">${todayN} TODAY</span>`
-        : `<span class="lbl">${next ? 'NEXT ' + localDateLabel(KICKOFF(next.key, next.idx)).toUpperCase() : 'TOURNAMENT OVER'}</span>`;
+        : `<span class="lbl">${KC.winnerOf('final', 0) ? TEAMS[KC.winnerOf('final', 0)].n.toUpperCase() + ' WON IT' : D.FIXTURES && D.FIXTURES[0].status === 'upcoming' ? 'KICKS OFF ' + localDateLabel(D.FIXTURES[0].meta).toUpperCase() : next ? 'NEXT ' + localDateLabel(KICKOFF(next.key, next.idx)).toUpperCase() : 'TOURNAMENT OVER'}</span>`;
   }
 
   /* ================= LIVE REFRESH ================= */
   /* the poller (js/live.js) mutates D.LIVE / D.RESULTS / D.PICK and fires kc:live */
   window.addEventListener('kc:live', () => {
-    Object.keys(chipEls).forEach(id => {
-      const dash = id.lastIndexOf('-');
-      const key = id.slice(0, dash), idx = +id.slice(dash + 1);
-      if (key === 'final') return; // trophy node has fixed content
-      const st = KC.statusOf(key, idx);
-      const c = chipEls[id];
-      c.className = 'chip' + (st === 'live' ? ' is-live' : st === 'upcoming' ? ' is-vs' : '');
-      c.innerHTML = chipContent(key, idx);
-    });
-    Object.keys(badgeEls).forEach(code => {
-      badgeEls[code].className = 'badge state-' + KC.teamState(code);
-    });
-    document.querySelectorAll('#wires .wire').forEach(w => {
-      const k = w.dataset.wire;
-      let adv = false, next = false;
-      const t = /^t(\d+)$/.exec(k);
-      const r = /^(r32|r16|qf|sf)(\d+)$/.exec(k);
-      if (t) {
-        const mi = Math.floor(+t[1] / 2);
-        adv = KC.winnerOf('r32', mi) === ORDER[+t[1]];
-        next = !adv && KC.statusOf('r32', mi) === 'upcoming';
-      } else if (r) {
-        const ri = KC.roundIdx(r[1]), kk = +r[2];
-        const cw = KC.winnerOf(r[1], kk);
-        const pk = ROUNDS[ri + 1].key, pi = Math.floor(kk / 2);
-        adv = !!cw && cw === KC.winnerOf(pk, pi);
-        next = !adv && KC.statusOf(r[1], kk) !== 'upcoming' && KC.statusOf(pk, pi) === 'upcoming';
-      }
-      w.classList.toggle('adv', adv);
-      w.classList.toggle('next', next);
-      // wires that just became 'next' must shed the draw-in's inline dash so the CSS dashes show
-      if (next && w.style.strokeDasharray) { w.style.strokeDasharray = ''; w.style.strokeDashoffset = ''; }
-    });
     buildHeroLive();
-    buildCircleLive();
     buildTicker();
     buildMobile();
     updateNavPill();
+    if (D.FIXTURES) { sharpenRows(); buildGroups(); }
   });
+  window.addEventListener('kc:call', () => { if (BOOK) renderMTies(); });
+  // group rows rebuilt from a live refresh arrive without artwork
+  const sharpenRows = () => D.GROUPS.forEach(g => g.rows.forEach(r => { r.flag = TEAMS[r.code].f; }));
 
-  /* ================= SHARED UI SURFACE (consumed by js/zoom.js) ================= */
+  /* ================= CIRCLE / LIST ================= */
+  /* Switching keeps your place: the list opens on the round you were looking at,
+     and the circle picks up at the round the list is on. */
+  let leftAt = null; // { step, tab } when the list was opened
+  const listed = () => document.body.classList.contains('list-view');
+  function setView(view, travel = true) {
+    if ((view === 'list') === listed()) return;
+    const orbit = window.KC_ORBIT;
+    if (view === 'list' && orbit) {
+      const step = Math.max(0, orbit.step);
+      mTab = ROUNDS[Math.min(ROUNDS.length, Math.max(1, step)) - 1].key;
+      leftAt = { step, tab: mTab };
+      renderMTies();
+    }
+    document.body.classList.toggle('list-view', view === 'list');
+    const typing = document.activeElement && document.activeElement.matches('[data-view]');
+    document.querySelectorAll('[data-view]').forEach(b => {
+      b.setAttribute('aria-pressed', String(b.dataset.view === view));
+      // the circle and the list each have their own copy: keyboard focus moves to the one now showing
+      if (typing && b.dataset.view === view && b.checkVisibility()) b.focus({ preventScroll: true });
+    });
+    if (window.ScrollTrigger) ScrollTrigger.refresh();
+    if (!travel || !mWrap) return;
+    if (view === 'list') {
+      const top = mWrap.getBoundingClientRect().top; // the page just got much shorter: bring the list back into view
+      if (top < 150 || top > innerHeight * .6) window.scrollTo({ top: window.scrollY + top - 156, behavior: 'instant' });
+    } else if (orbit) {
+      orbit.goStep(leftAt && leftAt.tab === mTab ? leftAt.step : KC.roundIdx(mTab) + 1, 'instant');
+    }
+  }
+  document.querySelectorAll('[data-view]').forEach(b => b.addEventListener('click', () => setView(b.dataset.view)));
+
+  /* ================= SHARED UI SURFACE (consumed by js/orbit.js) ================= */
   window.KC_UI = {
-    openMatch, openTeam, hideTip, chipEls, badgeEls, fmtDate, localDateLabel, localTimeLabel,
-    matchFaceHTML, realDetail, fakeStats, outcomesHTML, goalTimelineHTML, teamFactsHTML,
-    isReal: REAL,
+    openMatch, openTeam, say, localDateLabel, localTimeLabel,
+    matchFaceHTML, outcomesHTML, goalTimelineHTML, teamFactsHTML,
   };
 
   /* ================= BOOT ================= */
-  buildWires();
-  buildBadges();
-  buildChips();
+  if (D.FIXTURES) {
+    // whole days until the first whistle; 0 from opening day on
+    const days = Math.max(0, Math.ceil((Date.parse(D.FIXTURES[0].meta.kickoffUtc) - Date.now()) / 864e5));
+    const stat = document.querySelectorAll('.hstat [data-count]')[2];
+    if (stat && days) stat.dataset.count = days;
+    else if (stat) { stat.dataset.count = 64; stat.closest('.hstat').querySelector('.hstat-label').textContent = 'Matches'; }
+  }
   buildMobile();
   buildHeroLive();
-  buildCircleLive();
   buildTicker();
   buildStatTabs();
   renderStatTab();

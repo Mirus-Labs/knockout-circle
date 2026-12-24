@@ -37,8 +37,8 @@ window.KC = (() => {
   }
 
   function resolveSlot(key, idx, slot) {
-    if (key === 'r32') return ORDER[idx * 2 + slot];
     const ri = roundIdx(key);
+    if (ri === 0) return ORDER[idx * 2 + slot] || null; // outermost round: the seats themselves
     const prev = ROUNDS[ri - 1].key;
     return winnerOf(prev, idx * 2 + slot);
   }
@@ -122,6 +122,9 @@ window.KC = (() => {
 
   /* ---------- team status & journey ---------- */
   function teamState(code) {
+    if (winnerOf('final', 0) === code) return 'champion';
+    // a full bracket without this team means their group sent someone else through
+    if (!ORDER.includes(code)) return ORDER.every(Boolean) ? 'out' : 'group';
     for (const lk of Object.keys(LIVE)) {
       const dash = lk.lastIndexOf('-');
       const k = lk.slice(0, dash), ii = +lk.slice(dash + 1);

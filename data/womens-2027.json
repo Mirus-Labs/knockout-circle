@@ -1,0 +1,1205 @@
+{
+ "updated": "2026-12-24T23:05:47.349Z",
+ "source": "FIFA",
+ "rankingDate": "2026-12-07T10:00:00Z",
+ "teams": {
+  "BRA": {
+   "n": "Brazil",
+   "rk": 7,
+   "cf": "CONMEBOL"
+  },
+  "NZL": {
+   "n": "New Zealand",
+   "rk": 33,
+   "cf": "OFC"
+  },
+  "COL": {
+   "n": "Colombia",
+   "rk": 22,
+   "cf": "CONMEBOL"
+  },
+  "DEN": {
+   "n": "Denmark",
+   "rk": 11,
+   "cf": "UEFA"
+  },
+  "ENG": {
+   "n": "England",
+   "rk": 2,
+   "cf": "UEFA"
+  },
+  "MAR": {
+   "n": "Morocco",
+   "rk": 65,
+   "cf": "CAF"
+  },
+  "PRK": {
+   "n": "North Korea",
+   "rk": 12,
+   "cf": "AFC"
+  },
+  "AUT": {
+   "n": "Austria",
+   "rk": 23,
+   "cf": "UEFA"
+  },
+  "SLV": {
+   "n": "El Salvador",
+   "rk": 77,
+   "cf": "CONCACAF"
+  },
+  "ITA": {
+   "n": "Italy",
+   "rk": 14,
+   "cf": "UEFA"
+  },
+  "VEN": {
+   "n": "Venezuela",
+   "rk": 42,
+   "cf": "CONMEBOL"
+  },
+  "RSA": {
+   "n": "South Africa",
+   "rk": 49,
+   "cf": "CAF"
+  },
+  "ESP": {
+   "n": "Spain",
+   "rk": 1,
+   "cf": "UEFA"
+  },
+  "AUS": {
+   "n": "Australia",
+   "rk": 15,
+   "cf": "AFC"
+  },
+  "MWI": {
+   "n": "Malawi",
+   "rk": 99,
+   "cf": "CAF"
+  },
+  "ARG": {
+   "n": "Argentina",
+   "rk": 29,
+   "cf": "CONMEBOL"
+  },
+  "CAN": {
+   "n": "Canada",
+   "rk": 8,
+   "cf": "CONCACAF"
+  },
+  "CHN": {
+   "n": "China",
+   "rk": 19,
+   "cf": "AFC"
+  },
+  "GER": {
+   "n": "Germany",
+   "rk": 3,
+   "cf": "UEFA"
+  },
+  "HAI": {
+   "n": "Haiti",
+   "rk": 45,
+   "cf": "CONCACAF"
+  },
+  "GHA": {
+   "n": "Ghana",
+   "rk": 55,
+   "cf": "CAF"
+  },
+  "FRA": {
+   "n": "France",
+   "rk": 6,
+   "cf": "UEFA"
+  },
+  "ISL": {
+   "n": "Iceland",
+   "rk": 16,
+   "cf": "UEFA"
+  },
+  "CMR": {
+   "n": "Cameroon",
+   "rk": 60,
+   "cf": "CAF"
+  },
+  "JAM": {
+   "n": "Jamaica",
+   "rk": 35,
+   "cf": "CONCACAF"
+  },
+  "KOR": {
+   "n": "South Korea",
+   "rk": 20,
+   "cf": "AFC"
+  },
+  "NOR": {
+   "n": "Norway",
+   "rk": 13,
+   "cf": "UEFA"
+  },
+  "NED": {
+   "n": "Netherlands",
+   "rk": 9,
+   "cf": "UEFA"
+  },
+  "ALG": {
+   "n": "Algeria",
+   "rk": 73,
+   "cf": "CAF"
+  },
+  "JPN": {
+   "n": "Japan",
+   "rk": 5,
+   "cf": "AFC"
+  },
+  "MEX": {
+   "n": "Mexico",
+   "rk": 28,
+   "cf": "CONCACAF"
+  },
+  "USA": {
+   "n": "USA",
+   "rk": 4,
+   "cf": "CONCACAF"
+  },
+  "PHI": {
+   "n": "Philippines",
+   "rk": 39,
+   "cf": "AFC"
+  },
+  "IRL": {
+   "n": "Republic of Ireland",
+   "rk": 17,
+   "cf": "UEFA"
+  },
+  "SWE": {
+   "n": "Sweden",
+   "rk": 10,
+   "cf": "UEFA"
+  }
+ },
+ "matches": [
+  {
+   "num": 1,
+   "stage": "group",
+   "kickoff": "2027-06-24T19:00:00Z",
+   "venue": "Estádio do Maracanã",
+   "city": "Rio de Janeiro",
+   "a": {
+    "code": "BRA"
+   },
+   "b": {
+    "code": "NZL"
+   },
+   "status": "upcoming",
+   "group": "A"
+  },
+  {
+   "num": 2,
+   "stage": "group",
+   "kickoff": "2027-06-25T23:00:00Z",
+   "venue": "Arena Fonte Nova",
+   "city": "Salvador",
+   "a": {
+    "code": "PRK"
+   },
+   "b": {
+    "code": null,
+    "slot": "PO1",
+    "pair": [
+     "AUT",
+     "SLV"
+    ]
+   },
+   "status": "upcoming",
+   "group": "A"
+  },
+  {
+   "num": 3,
+   "stage": "group",
+   "kickoff": "2027-06-25T16:00:00Z",
+   "venue": "Estádio Nacional",
+   "city": "Brasília",
+   "a": {
+    "code": "COL"
+   },
+   "b": {
+    "code": "DEN"
+   },
+   "status": "upcoming",
+   "group": "B"
+  },
+  {
+   "num": 4,
+   "stage": "group",
+   "kickoff": "2027-06-25T19:00:00Z",
+   "venue": "Arena Itaquera",
+   "city": "São Paulo",
+   "a": {
+    "code": "ENG"
+   },
+   "b": {
+    "code": "MAR"
+   },
+   "status": "upcoming",
+   "group": "B"
+  },
+  {
+   "num": 5,
+   "stage": "group",
+   "kickoff": "2027-06-26T18:00:00Z",
+   "venue": "Estádio Mineirão",
+   "city": "Belo Horizonte",
+   "a": {
+    "code": "ESP"
+   },
+   "b": {
+    "code": "AUS"
+   },
+   "status": "upcoming",
+   "group": "C"
+  },
+  {
+   "num": 6,
+   "stage": "group",
+   "kickoff": "2027-06-26T21:00:00Z",
+   "venue": "Estádio Beira-Rio",
+   "city": "Porto Alegre",
+   "a": {
+    "code": "MWI"
+   },
+   "b": {
+    "code": "ARG"
+   },
+   "status": "upcoming",
+   "group": "C"
+  },
+  {
+   "num": 7,
+   "stage": "group",
+   "kickoff": "2027-06-26T15:30:00Z",
+   "venue": "Arena Castelão",
+   "city": "Fortaleza",
+   "a": {
+    "code": "ITA"
+   },
+   "b": {
+    "code": null,
+    "slot": "PO2",
+    "pair": [
+     "VEN",
+     "RSA"
+    ]
+   },
+   "status": "upcoming",
+   "group": "D"
+  },
+  {
+   "num": 8,
+   "stage": "group",
+   "kickoff": "2027-06-27T00:00:00Z",
+   "venue": "Estádio do Maracanã",
+   "city": "Rio de Janeiro",
+   "a": {
+    "code": "CAN"
+   },
+   "b": {
+    "code": "CHN"
+   },
+   "status": "upcoming",
+   "group": "D"
+  },
+  {
+   "num": 9,
+   "stage": "group",
+   "kickoff": "2027-06-27T15:30:00Z",
+   "venue": "Arena de Pernambuco",
+   "city": "Recife",
+   "a": {
+    "code": "GER"
+   },
+   "b": {
+    "code": null,
+    "slot": "PO3",
+    "pair": [
+     "HAI",
+     "GHA"
+    ]
+   },
+   "status": "upcoming",
+   "group": "E"
+  },
+  {
+   "num": 10,
+   "stage": "group",
+   "kickoff": "2027-06-28T00:00:00Z",
+   "venue": "Estádio Nacional",
+   "city": "Brasília",
+   "a": {
+    "code": "KOR"
+   },
+   "b": {
+    "code": "NOR"
+   },
+   "status": "upcoming",
+   "group": "E"
+  },
+  {
+   "num": 11,
+   "stage": "group",
+   "kickoff": "2027-06-27T18:30:00Z",
+   "venue": "Arena Fonte Nova",
+   "city": "Salvador",
+   "a": {
+    "code": "FRA"
+   },
+   "b": {
+    "code": "ISL"
+   },
+   "status": "upcoming",
+   "group": "F"
+  },
+  {
+   "num": 12,
+   "stage": "group",
+   "kickoff": "2027-06-27T21:00:00Z",
+   "venue": "Arena Itaquera",
+   "city": "São Paulo",
+   "a": {
+    "code": "CMR"
+   },
+   "b": {
+    "code": "JAM"
+   },
+   "status": "upcoming",
+   "group": "F"
+  },
+  {
+   "num": 13,
+   "stage": "group",
+   "kickoff": "2027-06-28T18:00:00Z",
+   "venue": "Arena Castelão",
+   "city": "Fortaleza",
+   "a": {
+    "code": "NED"
+   },
+   "b": {
+    "code": "ALG"
+   },
+   "status": "upcoming",
+   "group": "G"
+  },
+  {
+   "num": 14,
+   "stage": "group",
+   "kickoff": "2027-06-28T21:00:00Z",
+   "venue": "Estádio Mineirão",
+   "city": "Belo Horizonte",
+   "a": {
+    "code": "JPN"
+   },
+   "b": {
+    "code": "MEX"
+   },
+   "status": "upcoming",
+   "group": "G"
+  },
+  {
+   "num": 15,
+   "stage": "group",
+   "kickoff": "2027-06-29T00:00:00Z",
+   "venue": "Estádio Beira-Rio",
+   "city": "Porto Alegre",
+   "a": {
+    "code": "USA"
+   },
+   "b": {
+    "code": "PHI"
+   },
+   "status": "upcoming",
+   "group": "H"
+  },
+  {
+   "num": 16,
+   "stage": "group",
+   "kickoff": "2027-06-29T19:00:00Z",
+   "venue": "Arena Fonte Nova",
+   "city": "Salvador",
+   "a": {
+    "code": "IRL"
+   },
+   "b": {
+    "code": "SWE"
+   },
+   "status": "upcoming",
+   "group": "H"
+  },
+  {
+   "num": 17,
+   "stage": "group",
+   "kickoff": "2027-06-29T16:00:00Z",
+   "venue": "Arena de Pernambuco",
+   "city": "Recife",
+   "a": {
+    "code": null,
+    "slot": "PO1",
+    "pair": [
+     "AUT",
+     "SLV"
+    ]
+   },
+   "b": {
+    "code": "NZL"
+   },
+   "status": "upcoming",
+   "group": "A"
+  },
+  {
+   "num": 18,
+   "stage": "group",
+   "kickoff": "2027-06-29T23:00:00Z",
+   "venue": "Arena Itaquera",
+   "city": "São Paulo",
+   "a": {
+    "code": "BRA"
+   },
+   "b": {
+    "code": "PRK"
+   },
+   "status": "upcoming",
+   "group": "A"
+  },
+  {
+   "num": 19,
+   "stage": "group",
+   "kickoff": "2027-06-30T21:00:00Z",
+   "venue": "Estádio Mineirão",
+   "city": "Belo Horizonte",
+   "a": {
+    "code": "ENG"
+   },
+   "b": {
+    "code": "COL"
+   },
+   "status": "upcoming",
+   "group": "B"
+  },
+  {
+   "num": 20,
+   "stage": "group",
+   "kickoff": "2027-06-30T18:00:00Z",
+   "venue": "Estádio Beira-Rio",
+   "city": "Porto Alegre",
+   "a": {
+    "code": "DEN"
+   },
+   "b": {
+    "code": "MAR"
+   },
+   "status": "upcoming",
+   "group": "B"
+  },
+  {
+   "num": 21,
+   "stage": "group",
+   "kickoff": "2027-07-01T00:00:00Z",
+   "venue": "Estádio do Maracanã",
+   "city": "Rio de Janeiro",
+   "a": {
+    "code": "ARG"
+   },
+   "b": {
+    "code": "AUS"
+   },
+   "status": "upcoming",
+   "group": "C"
+  },
+  {
+   "num": 22,
+   "stage": "group",
+   "kickoff": "2027-07-01T17:00:00Z",
+   "venue": "Estádio Nacional",
+   "city": "Brasília",
+   "a": {
+    "code": "ESP"
+   },
+   "b": {
+    "code": "MWI"
+   },
+   "status": "upcoming",
+   "group": "C"
+  },
+  {
+   "num": 23,
+   "stage": "group",
+   "kickoff": "2027-07-01T23:00:00Z",
+   "venue": "Arena de Pernambuco",
+   "city": "Recife",
+   "a": {
+    "code": null,
+    "slot": "PO2",
+    "pair": [
+     "VEN",
+     "RSA"
+    ]
+   },
+   "b": {
+    "code": "CHN"
+   },
+   "status": "upcoming",
+   "group": "D"
+  },
+  {
+   "num": 24,
+   "stage": "group",
+   "kickoff": "2027-07-01T20:00:00Z",
+   "venue": "Arena Itaquera",
+   "city": "São Paulo",
+   "a": {
+    "code": "CAN"
+   },
+   "b": {
+    "code": "ITA"
+   },
+   "status": "upcoming",
+   "group": "D"
+  },
+  {
+   "num": 25,
+   "stage": "group",
+   "kickoff": "2027-07-02T19:00:00Z",
+   "venue": "Arena Castelão",
+   "city": "Fortaleza",
+   "a": {
+    "code": "GER"
+   },
+   "b": {
+    "code": "KOR"
+   },
+   "status": "upcoming",
+   "group": "E"
+  },
+  {
+   "num": 26,
+   "stage": "group",
+   "kickoff": "2027-07-02T22:00:00Z",
+   "venue": "Arena Fonte Nova",
+   "city": "Salvador",
+   "a": {
+    "code": "NOR"
+   },
+   "b": {
+    "code": null,
+    "slot": "PO3",
+    "pair": [
+     "HAI",
+     "GHA"
+    ]
+   },
+   "status": "upcoming",
+   "group": "E"
+  },
+  {
+   "num": 27,
+   "stage": "group",
+   "kickoff": "2027-07-02T16:00:00Z",
+   "venue": "Estádio Mineirão",
+   "city": "Belo Horizonte",
+   "a": {
+    "code": "JAM"
+   },
+   "b": {
+    "code": "ISL"
+   },
+   "status": "upcoming",
+   "group": "F"
+  },
+  {
+   "num": 28,
+   "stage": "group",
+   "kickoff": "2027-07-03T19:00:00Z",
+   "venue": "Estádio Beira-Rio",
+   "city": "Porto Alegre",
+   "a": {
+    "code": "FRA"
+   },
+   "b": {
+    "code": "CMR"
+   },
+   "status": "upcoming",
+   "group": "F"
+  },
+  {
+   "num": 29,
+   "stage": "group",
+   "kickoff": "2027-07-03T16:00:00Z",
+   "venue": "Arena de Pernambuco",
+   "city": "Recife",
+   "a": {
+    "code": "ALG"
+   },
+   "b": {
+    "code": "MEX"
+   },
+   "status": "upcoming",
+   "group": "G"
+  },
+  {
+   "num": 30,
+   "stage": "group",
+   "kickoff": "2027-07-03T23:00:00Z",
+   "venue": "Estádio do Maracanã",
+   "city": "Rio de Janeiro",
+   "a": {
+    "code": "JPN"
+   },
+   "b": {
+    "code": "NED"
+   },
+   "status": "upcoming",
+   "group": "G"
+  },
+  {
+   "num": 31,
+   "stage": "group",
+   "kickoff": "2027-07-04T16:00:00Z",
+   "venue": "Arena Castelão",
+   "city": "Fortaleza",
+   "a": {
+    "code": "SWE"
+   },
+   "b": {
+    "code": "PHI"
+   },
+   "status": "upcoming",
+   "group": "H"
+  },
+  {
+   "num": 32,
+   "stage": "group",
+   "kickoff": "2027-07-04T19:00:00Z",
+   "venue": "Arena Itaquera",
+   "city": "São Paulo",
+   "a": {
+    "code": "USA"
+   },
+   "b": {
+    "code": "IRL"
+   },
+   "status": "upcoming",
+   "group": "H"
+  },
+  {
+   "num": 33,
+   "stage": "group",
+   "kickoff": "2027-07-04T22:00:00Z",
+   "venue": "Arena Fonte Nova",
+   "city": "Salvador",
+   "a": {
+    "code": "NZL"
+   },
+   "b": {
+    "code": "PRK"
+   },
+   "status": "upcoming",
+   "group": "A"
+  },
+  {
+   "num": 34,
+   "stage": "group",
+   "kickoff": "2027-07-04T22:00:00Z",
+   "venue": "Estádio Nacional",
+   "city": "Brasília",
+   "a": {
+    "code": null,
+    "slot": "PO1",
+    "pair": [
+     "AUT",
+     "SLV"
+    ]
+   },
+   "b": {
+    "code": "BRA"
+   },
+   "status": "upcoming",
+   "group": "A"
+  },
+  {
+   "num": 35,
+   "stage": "group",
+   "kickoff": "2027-07-05T19:00:00Z",
+   "venue": "Arena de Pernambuco",
+   "city": "Recife",
+   "a": {
+    "code": "MAR"
+   },
+   "b": {
+    "code": "COL"
+   },
+   "status": "upcoming",
+   "group": "B"
+  },
+  {
+   "num": 36,
+   "stage": "group",
+   "kickoff": "2027-07-05T19:00:00Z",
+   "venue": "Estádio do Maracanã",
+   "city": "Rio de Janeiro",
+   "a": {
+    "code": "DEN"
+   },
+   "b": {
+    "code": "ENG"
+   },
+   "status": "upcoming",
+   "group": "B"
+  },
+  {
+   "num": 37,
+   "stage": "group",
+   "kickoff": "2027-07-05T22:00:00Z",
+   "venue": "Estádio Mineirão",
+   "city": "Belo Horizonte",
+   "a": {
+    "code": "ARG"
+   },
+   "b": {
+    "code": "ESP"
+   },
+   "status": "upcoming",
+   "group": "C"
+  },
+  {
+   "num": 38,
+   "stage": "group",
+   "kickoff": "2027-07-05T22:00:00Z",
+   "venue": "Estádio Beira-Rio",
+   "city": "Porto Alegre",
+   "a": {
+    "code": "AUS"
+   },
+   "b": {
+    "code": "MWI"
+   },
+   "status": "upcoming",
+   "group": "C"
+  },
+  {
+   "num": 39,
+   "stage": "group",
+   "kickoff": "2027-07-06T23:00:00Z",
+   "venue": "Arena Castelão",
+   "city": "Fortaleza",
+   "a": {
+    "code": null,
+    "slot": "PO2",
+    "pair": [
+     "VEN",
+     "RSA"
+    ]
+   },
+   "b": {
+    "code": "CAN"
+   },
+   "status": "upcoming",
+   "group": "D"
+  },
+  {
+   "num": 40,
+   "stage": "group",
+   "kickoff": "2027-07-06T23:00:00Z",
+   "venue": "Estádio Nacional",
+   "city": "Brasília",
+   "a": {
+    "code": "CHN"
+   },
+   "b": {
+    "code": "ITA"
+   },
+   "status": "upcoming",
+   "group": "D"
+  },
+  {
+   "num": 41,
+   "stage": "group",
+   "kickoff": "2027-07-07T17:00:00Z",
+   "venue": "Arena de Pernambuco",
+   "city": "Recife",
+   "a": {
+    "code": null,
+    "slot": "PO3",
+    "pair": [
+     "HAI",
+     "GHA"
+    ]
+   },
+   "b": {
+    "code": "KOR"
+   },
+   "status": "upcoming",
+   "group": "E"
+  },
+  {
+   "num": 42,
+   "stage": "group",
+   "kickoff": "2027-07-07T17:00:00Z",
+   "venue": "Estádio Mineirão",
+   "city": "Belo Horizonte",
+   "a": {
+    "code": "NOR"
+   },
+   "b": {
+    "code": "GER"
+   },
+   "status": "upcoming",
+   "group": "E"
+  },
+  {
+   "num": 43,
+   "stage": "group",
+   "kickoff": "2027-07-07T20:00:00Z",
+   "venue": "Arena Fonte Nova",
+   "city": "Salvador",
+   "a": {
+    "code": "ISL"
+   },
+   "b": {
+    "code": "CMR"
+   },
+   "status": "upcoming",
+   "group": "F"
+  },
+  {
+   "num": 44,
+   "stage": "group",
+   "kickoff": "2027-07-07T20:00:00Z",
+   "venue": "Estádio do Maracanã",
+   "city": "Rio de Janeiro",
+   "a": {
+    "code": "JAM"
+   },
+   "b": {
+    "code": "FRA"
+   },
+   "status": "upcoming",
+   "group": "F"
+  },
+  {
+   "num": 45,
+   "stage": "group",
+   "kickoff": "2027-07-08T19:00:00Z",
+   "venue": "Arena Castelão",
+   "city": "Fortaleza",
+   "a": {
+    "code": "MEX"
+   },
+   "b": {
+    "code": "NED"
+   },
+   "status": "upcoming",
+   "group": "G"
+  },
+  {
+   "num": 46,
+   "stage": "group",
+   "kickoff": "2027-07-08T19:00:00Z",
+   "venue": "Arena Itaquera",
+   "city": "São Paulo",
+   "a": {
+    "code": "ALG"
+   },
+   "b": {
+    "code": "JPN"
+   },
+   "status": "upcoming",
+   "group": "G"
+  },
+  {
+   "num": 47,
+   "stage": "group",
+   "kickoff": "2027-07-09T00:00:00Z",
+   "venue": "Estádio Nacional",
+   "city": "Brasília",
+   "a": {
+    "code": "SWE"
+   },
+   "b": {
+    "code": "USA"
+   },
+   "status": "upcoming",
+   "group": "H"
+  },
+  {
+   "num": 48,
+   "stage": "group",
+   "kickoff": "2027-07-09T00:00:00Z",
+   "venue": "Estádio Beira-Rio",
+   "city": "Porto Alegre",
+   "a": {
+    "code": "PHI"
+   },
+   "b": {
+    "code": "IRL"
+   },
+   "status": "upcoming",
+   "group": "H"
+  },
+  {
+   "num": 49,
+   "stage": "r16",
+   "kickoff": "2027-07-10T23:00:00Z",
+   "venue": "Arena Castelão",
+   "city": "Fortaleza",
+   "a": {
+    "code": null,
+    "slot": "1A"
+   },
+   "b": {
+    "code": null,
+    "slot": "2B"
+   },
+   "status": "upcoming"
+  },
+  {
+   "num": 50,
+   "stage": "r16",
+   "kickoff": "2027-07-10T19:00:00Z",
+   "venue": "Arena de Pernambuco",
+   "city": "Recife",
+   "a": {
+    "code": null,
+    "slot": "1C"
+   },
+   "b": {
+    "code": null,
+    "slot": "2D"
+   },
+   "status": "upcoming"
+  },
+  {
+   "num": 51,
+   "stage": "r16",
+   "kickoff": "2027-07-11T16:00:00Z",
+   "venue": "Estádio Mineirão",
+   "city": "Belo Horizonte",
+   "a": {
+    "code": null,
+    "slot": "1B"
+   },
+   "b": {
+    "code": null,
+    "slot": "2A"
+   },
+   "status": "upcoming"
+  },
+  {
+   "num": 52,
+   "stage": "r16",
+   "kickoff": "2027-07-11T20:00:00Z",
+   "venue": "Arena Itaquera",
+   "city": "São Paulo",
+   "a": {
+    "code": null,
+    "slot": "1D"
+   },
+   "b": {
+    "code": null,
+    "slot": "2C"
+   },
+   "status": "upcoming"
+  },
+  {
+   "num": 53,
+   "stage": "r16",
+   "kickoff": "2027-07-12T19:00:00Z",
+   "venue": "Estádio Beira-Rio",
+   "city": "Porto Alegre",
+   "a": {
+    "code": null,
+    "slot": "1E"
+   },
+   "b": {
+    "code": null,
+    "slot": "2F"
+   },
+   "status": "upcoming"
+  },
+  {
+   "num": 54,
+   "stage": "r16",
+   "kickoff": "2027-07-12T23:00:00Z",
+   "venue": "Arena Fonte Nova",
+   "city": "Salvador",
+   "a": {
+    "code": null,
+    "slot": "1G"
+   },
+   "b": {
+    "code": null,
+    "slot": "2H"
+   },
+   "status": "upcoming"
+  },
+  {
+   "num": 55,
+   "stage": "r16",
+   "kickoff": "2027-07-13T17:00:00Z",
+   "venue": "Arena Castelão",
+   "city": "Fortaleza",
+   "a": {
+    "code": null,
+    "slot": "1F"
+   },
+   "b": {
+    "code": null,
+    "slot": "2E"
+   },
+   "status": "upcoming"
+  },
+  {
+   "num": 56,
+   "stage": "r16",
+   "kickoff": "2027-07-13T21:00:00Z",
+   "venue": "Estádio Nacional",
+   "city": "Brasília",
+   "a": {
+    "code": null,
+    "slot": "1H"
+   },
+   "b": {
+    "code": null,
+    "slot": "2G"
+   },
+   "status": "upcoming"
+  },
+  {
+   "num": 57,
+   "stage": "qf",
+   "kickoff": "2027-07-16T23:00:00Z",
+   "venue": "Estádio Mineirão",
+   "city": "Belo Horizonte",
+   "a": {
+    "code": null,
+    "slot": "W49"
+   },
+   "b": {
+    "code": null,
+    "slot": "W50"
+   },
+   "status": "upcoming"
+  },
+  {
+   "num": 58,
+   "stage": "qf",
+   "kickoff": "2027-07-16T19:00:00Z",
+   "venue": "Estádio do Maracanã",
+   "city": "Rio de Janeiro",
+   "a": {
+    "code": null,
+    "slot": "W53"
+   },
+   "b": {
+    "code": null,
+    "slot": "W54"
+   },
+   "status": "upcoming"
+  },
+  {
+   "num": 59,
+   "stage": "qf",
+   "kickoff": "2027-07-17T20:00:00Z",
+   "venue": "Arena Castelão",
+   "city": "Fortaleza",
+   "a": {
+    "code": null,
+    "slot": "W51"
+   },
+   "b": {
+    "code": null,
+    "slot": "W52"
+   },
+   "status": "upcoming"
+  },
+  {
+   "num": 60,
+   "stage": "qf",
+   "kickoff": "2027-07-17T16:00:00Z",
+   "venue": "Arena Itaquera",
+   "city": "São Paulo",
+   "a": {
+    "code": null,
+    "slot": "W55"
+   },
+   "b": {
+    "code": null,
+    "slot": "W56"
+   },
+   "status": "upcoming"
+  },
+  {
+   "num": 61,
+   "stage": "sf",
+   "kickoff": "2027-07-20T19:00:00Z",
+   "venue": "Arena Itaquera",
+   "city": "São Paulo",
+   "a": {
+    "code": null,
+    "slot": "W57"
+   },
+   "b": {
+    "code": null,
+    "slot": "W58"
+   },
+   "status": "upcoming"
+  },
+  {
+   "num": 62,
+   "stage": "sf",
+   "kickoff": "2027-07-21T19:00:00Z",
+   "venue": "Estádio do Maracanã",
+   "city": "Rio de Janeiro",
+   "a": {
+    "code": null,
+    "slot": "W59"
+   },
+   "b": {
+    "code": null,
+    "slot": "W60"
+   },
+   "status": "upcoming"
+  },
+  {
+   "num": 63,
+   "stage": "third",
+   "kickoff": "2027-07-24T19:00:00Z",
+   "venue": "Arena Itaquera",
+   "city": "São Paulo",
+   "a": {
+    "code": null,
+    "slot": "RU61"
+   },
+   "b": {
+    "code": null,
+    "slot": "RU62"
+   },
+   "status": "upcoming"
+  },
+  {
+   "num": 64,
+   "stage": "final",
+   "kickoff": "2027-07-25T19:00:00Z",
+   "venue": "Estádio do Maracanã",
+   "city": "Rio de Janeiro",
+   "a": {
+    "code": null,
+    "slot": "W61"
+   },
+   "b": {
+    "code": null,
+    "slot": "W62"
+   },
+   "status": "upcoming"
+  }
+ ]
+}

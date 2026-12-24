@@ -1,7 +1,8 @@
 #!/usr/bin/env node
 /* Knockout Circle — data updater.
    Writes static JSON overlays the site picks up on next page load:
-     data/news.json   — World Cup headlines via Google News RSS (no key needed)
+     data/news.json   — men's and women's World Cup headlines via Google News RSS (no key needed)
+     data/womens-2027.json — Women's World Cup 2027 draw, fixtures, results and ranking via FIFA
      data/stats.json  — assist / yellow-card / red-card leaders via ESPN's public
                         leaders API (no key needed)
      data/highlights.json — match-specific videos from FIFA's official YouTube playlist
@@ -23,6 +24,8 @@ import { discoverReportLinks, extractPdfText, parseReportText } from './match-re
 import { FIFA_LIVE_API, WORLD_CUP_2026, liveLineupWindow, parseLiveLineups } from './live-lineups.mjs';
 import { matchesPlayerVideo } from './player-media.mjs';
 import { enrichNewsArticles, summarySentenceCount } from './news-images.mjs';
+import { editionOf, interleave } from './news-mix.mjs';
+import { updateWomens } from './womens-data.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = join(ROOT, 'data');
@@ -60,13 +63,21 @@ async function fetchJsonWithRetry(url, attempts = 3) {
   return null;
 }
 
-async function updateNews() {
-  const url = 'https://news.google.com/rss/search?q=%22world%20cup%22%20football%20when:2d&hl=en-US&gl=US&ceid=US:en';
+// Two searches, so the women's game never has to compete with the men's for a slot.
+// The men's feed can still surface women's stories; editionOf() files them correctly.
+const NEWS_FEEDS = [
+  '"world cup" football when:2d',
+  '("women\'s world cup" OR USWNT OR Lionesses OR NWSL OR "women\'s football") when:4d',
+];
+const NEWS_TOTAL = 12;
+
+async function fetchNewsItems(query) {
+  const url = `https://news.google.com/rss/search?q=${encodeURIComponent(query)}&hl=en-US&gl=US&ceid=US:en`;
   const res = await fetch(url, { headers: UA });
   if (!res.ok) throw new Error('news RSS HTTP ' + res.status);
   const xml = await res.text();
 
-  const items = [...xml.matchAll(/<item>(.*?)<\/item>/gs)].map(([, it]) => {
+  return [...xml.matchAll(/<item>(.*?)<\/item>/gs)].map(([, it]) => {
     const tag = (name) => {
       const m = it.match(new RegExp(`<${name}[^>]*>(.*?)</${name}>`, 's'));
       return m ? m[1].trim() : '';
@@ -85,19 +96,25 @@ async function updateNews() {
       sourceUrl,
       iso: new Date(tag('pubDate')).toISOString(),
       lede: stripTags(tag('description')).slice(0, 220),
+      edition: editionOf(title, source),
     };
   });
+}
+
+async function updateNews() {
+  const feeds = await Promise.allSettled(NEWS_FEEDS.map(fetchNewsItems));
+  const items = feeds.flatMap((feed) => (feed.status === 'fulfilled' ? feed.value : []));
+  if (!items.length) throw feeds.find((feed) => feed.reason)?.reason || new Error('news RSS parsed to zero items');
 
   // pirate-stream spam that games Google News: "LIVE@STREAMs FREE", fullwidth-unicode titles, etc.
   const JUNK = /live\s*[-@ .]*stream|live.{0,16}\bfree\b|\bfree.{0,16}live|stream.{0,12}free|free.{0,12}stream|watch\s+online|\[\[|\]\]|[！-～]|@s\b/i;
 
-  // Newest first, drop spam and dupes by title. Enrich a wider pool so the
-  // final eight can favor articles that expose a useful 3–4 sentence excerpt.
+  // Newest first, drop spam and dupes by title. Enrich a wider pool per edition
+  // so the final list can favor articles with a useful 3–4 sentence excerpt.
   const seen = new Set();
-  const candidates = items
+  const pool = items
     .sort((a, b) => (a.iso < b.iso ? 1 : -1))
     .filter((n) => n.title && !JUNK.test(n.title) && !JUNK.test(n.source) && !seen.has(n.title) && seen.add(n.title))
-    .slice(0, 16)
     .map((n) => ({
       cat: n.source.toUpperCase(),
       title: n.title,
@@ -105,19 +122,28 @@ async function updateNews() {
       link: n.link,
       lede: n.lede && n.lede !== n.title ? n.lede : '',
       sourceUrl: n.sourceUrl,
+      edition: n.edition,
     }));
-
+  const candidates = ['women', 'men'].flatMap((edition) => pool.filter((n) => n.edition === edition).slice(0, NEWS_TOTAL));
   if (!candidates.length) throw new Error('news RSS parsed to zero items');
-  const enrichedCandidates = await enrichNewsArticles(candidates);
-  const detailed = enrichedCandidates.filter((item) => summarySentenceCount(item.lede) >= 3);
-  const short = enrichedCandidates.filter((item) => summarySentenceCount(item.lede) < 3);
-  const enriched = [...detailed, ...short].slice(0, 8).map((item, i) => ({
+
+  const enrichedCandidates = (await enrichNewsArticles(candidates))
+    .map((item) => ({ ...item, edition: editionOf(item.title, item.cat, item.lede) }));
+  const best = (edition) => {
+    const mine = enrichedCandidates.filter((item) => item.edition === edition);
+    return [
+      ...mine.filter((item) => summarySentenceCount(item.lede) >= 3),
+      ...mine.filter((item) => summarySentenceCount(item.lede) < 3),
+    ];
+  };
+  const enriched = interleave(best('women'), best('men'), NEWS_TOTAL).map((item, i) => ({
     ...item,
     emoji: NEWS_EMOJI[i % NEWS_EMOJI.length],
     bg: NEWS_BG[i % NEWS_BG.length],
   }));
   await writeFile(join(OUT, 'news.json'), JSON.stringify({ updated: new Date().toISOString(), news: enriched }, null, 1));
-  log(`news.json written (${enriched.length} headlines, ${enriched.filter((item) => item.image).length} images, ${enriched.filter((item) => summarySentenceCount(item.lede) >= 3).length} detailed excerpts, latest: "${enriched[0].title}")`);
+  const women = enriched.filter((item) => item.edition === 'women').length;
+  log(`news.json written (${enriched.length} headlines: ${women} women's, ${enriched.length - women} men's; ${enriched.filter((item) => item.image).length} images, latest: "${enriched[0].title}")`);
 }
 
 /* ---------------- stats: ESPN season leaders (true leaderboards) ---------------- */
@@ -633,6 +659,11 @@ if (!reportsOnly && !playersOnly && !highlightsOnly) {
 
   try { await updateStats(); }
   catch (err) { failures++; console.error('stats update failed:', err.message); }
+
+  try {
+    const { changed, data } = await updateWomens();
+    log(`womens-2027.json ${changed ? 'written' : 'unchanged'} (${data.matches.length} matches)`);
+  } catch (err) { failures++; console.error("women's World Cup update failed:", err.message); }
 }
 
 if (!reportsOnly && !playersOnly) try { await updateHighlights(); }

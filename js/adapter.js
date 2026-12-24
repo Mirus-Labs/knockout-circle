@@ -110,6 +110,7 @@
           RESULTS[id] = {
             a: line[0], b: line[1],
             pens: !!(m.score && m.score.p),
+            et: !!(m.score && m.score.et),
             penScore: (m.score && m.score.p) || null, // [a, b] shootout score when decided on pens
             w: codeOf[w] || null,
             goalsA: m.goals1 || [], goalsB: m.goals2 || [],
@@ -183,6 +184,44 @@
     D.REAL = { source: 'openfootball', fetchedAt: feed.fetchedAt };
   }
 
+  const getOverlay = async (path) => {
+    try {
+      const r = await fetch(`${path}?refresh=${Date.now()}`, { cache: 'no-store' });
+      return r.ok ? await r.json() : null;
+    } catch (e) { return null; }
+  };
+
+  /* Women's World Cup 2027: draw, fixtures, results and ranking from FIFA (scripts/womens-data.mjs) */
+  async function applyWomens() {
+    const D = window.KC_DATA;
+    const [overlay, news, lib, picks] = await Promise.all([
+      getOverlay('data/womens-2027.json'), getOverlay('data/news.json'),
+      import('./womens-data.mjs?v=1'), import('./picks.mjs?v=1'),
+    ]);
+    if (!overlay) throw new Error("the Women's World Cup overlay could not be loaded");
+    Object.assign(D, lib.toKcData(overlay), { WOMENS: overlay, REAL: { source: 'FIFA', fetchedAt: overlay.updated } });
+    if (news && Array.isArray(news.news) && news.news.length) D.NEWS = news.news;
+    D.OVERLAY_UPDATED = { news: news && news.updated };
+
+    // nobody has scored yet, so the leaders panel shows who is coming and who has won it
+    const flag = (code) => window.KC_FLAG.team(D.TEAMS[code], D.TEAMS);
+    const groupOf = {};
+    D.GROUPS.forEach((g) => g.rows.forEach((r) => { groupOf[r.code] = g.name; }));
+    D.STATS = {
+      ranking: Object.keys(D.TEAMS).filter((c) => groupOf[c] && D.TEAMS[c].rk).sort((a, b) => D.TEAMS[a].rk - D.TEAMS[b].rk).slice(0, 14)
+        .map((c) => ({ rank: D.TEAMS[c].rk, flag: flag(c), name: D.TEAMS[c].n, handle: D.TEAMS[c].cf, val: groupOf[c].replace('Group ', '') })),
+      winners: lib.PAST_WINNERS.map(([year, c, host]) => ({ rank: year, flag: flag(c), name: D.TEAMS[c].n, handle: `in ${host}`, val: '' })),
+    };
+    D.STAT_TABS = [['ranking', 'FIFA ranking'], ['winners', 'Past winners']];
+    D.STAT_KICKER = 'The field';
+
+    const shared = new URLSearchParams(location.search).get('call');
+    let saved = null;
+    try { saved = localStorage.getItem('kc-call-w27'); } catch (e) { /* private browsing */ }
+    window.KC_CALL_SHARED = !!shared && shared !== saved;
+    window.KC_BOOK = picks.createBook(D, shared || saved);
+  }
+
   /* optional overlays written by scripts/update-data.mjs (run it on a schedule) */
   async function applyOverlays() {
     const D = window.KC_DATA;
@@ -237,7 +276,35 @@
     document.body.appendChild(s);
   });
 
+  // flags become vector artwork on the home page (match.html keeps its own)
+  function sharpenFlags() {
+    const D = window.KC_DATA, F = window.KC_FLAG;
+    if (!F) return;
+    Object.values(D.TEAMS).forEach((t) => { t.emoji = t.f; });
+    Object.values(D.TEAMS).forEach((t) => { t.f = F.team(t, D.TEAMS); });
+    Object.values(D.STATS).forEach((rows) => rows.forEach((r) => { r.flag = F.fromEmoji(r.flag); }));
+    (D.GROUPS || []).forEach((g) => g.rows.forEach((r) => { r.flag = r.code && D.TEAMS[r.code] ? D.TEAMS[r.code].f : F.fromEmoji(r.flag); }));
+  }
+
+  async function bootWomens() {
+    await applyWomens();
+    sharpenFlags();
+    try { window.KC_MATCH_FACTS = await import('./match-facts.mjs?v=2'); }
+    catch (err) { console.warn('KC match facts unavailable.', err); }
+    for (const src of ['js/tournament.js?v=6', 'js/womens-live.js?v=1', ...HOME_SCRIPTS]) await loadScript(src);
+  }
+  const HOME_SCRIPTS = ['js/app.js?v=16', 'js/trophy.js?v=1', 'js/orbit.js?v=3', 'js/fx.js?v=9'];
+
   window.KC_BOOT = (async () => {
+    if (window.KC_CUP && window.KC_CUP.id === 'w27') {
+      try { return await bootWomens(); }
+      catch (err) { // never leave a blank page: fall back to the finished tournament
+        console.error('KC adapter: women\'s edition unavailable.', err);
+        try { sessionStorage.setItem('kc-cup', 'm26'); } catch (e) { return undefined; }
+        location.replace(`${location.pathname}?cup=m26`);
+        return undefined;
+      }
+    }
     let feed = null;
     try {
       feed = await Promise.race([
@@ -252,10 +319,11 @@
     try { await applyOverlays(); }
     catch (err) { console.warn('KC adapter: overlays skipped.', err); }
     const detailPage = document.body.dataset.page === 'match';
+    if (!detailPage) sharpenFlags();
     // kickoff-time conversion lives in match-facts; every page renders kick-offs, so load it everywhere
     try { window.KC_MATCH_FACTS = await import('./match-facts.mjs?v=2'); }
     catch (err) { console.warn('KC match facts unavailable.', err); }
-    await loadScript('js/tournament.js?v=5');
+    await loadScript('js/tournament.js?v=6');
     if (window.KC_DATA.REAL) {
       await loadScript('js/live.js?v=4');
       await Promise.race([
@@ -265,7 +333,7 @@
     }
     const scripts = detailPage
       ? ['js/match-page.js?v=17']
-      : ['js/app.js?v=12', 'js/fx.js?v=8', 'js/zoom.js?v=6'];
+      : HOME_SCRIPTS;
     for (const src of scripts) await loadScript(src);
   })();
 })();
