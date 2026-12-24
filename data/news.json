@@ -1,15 +1,55 @@
 {
- "updated": "2026-12-24T21:37:49.068Z",
+ "updated": "2026-12-24T23:42:44.773Z",
  "news": [
+  {
+   "cat": "BBC",
+   "title": "Who will be football's winners and losers in 2027? BBC Sport predictions",
+   "iso": "2026-12-24T23:02:45.000Z",
+   "link": "https://www.bbc.com/sport/football/articles/c6pqr0xz1zzeo?xtor=AL-72-%5Bpartner%5D-%5Byahoo.north.america%5D-%5Bheadline%5D-%5Bsport%5D-%5Bbizdev%5D-%5Bisapi%5D",
+   "lede": "Who will be this season's big winners? Everyone loves a prediction don't they? As we prepare to enter 2027, BBC Sport have asked their football reporters to predict who they think will be the big winners - and losers - come the end of the season. The Premier League winner appears a foregone conclusion if you listen to the experts below, but there are plenty of mixed opinions elsewhere.",
+   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/e52b/live/35ee9f40-fc75-11f1-83aa-1be806eb3ef7.png",
+   "emoji": "⚽",
+   "bg": "#1d6f42"
+  },
+  {
+   "cat": "LNT.MA",
+   "title": "Morocco will decide who gets the last three spots at the Women’s World Cup",
+   "iso": "2026-12-24T22:07:19.000Z",
+   "link": "https://lnt.ma/morocco-will-decide-who-gets-the-last-three-spots-at-the-womens-world-cup/",
+   "lede": "Morocco is preparing to host another important moment in international football, this time helping determine the final lineup for the 2027 FIFA Women&rsquo;s World Cup. FIFA has announced that the Mohammed VI Football Complex will host the final three qualification matches on February 26, 2027. Six national teams will compete for the remaining three places [&hellip;].",
+   "image": "https://lnt.ma/wp-content/uploads/2026/09/sport.png",
+   "emoji": "🏆",
+   "bg": "#3a2d6b"
+  },
+  {
+   "cat": "DEMÓCRATA",
+   "title": "Politics and sport: the King uses the World Cup in Spain as leverage against the division of the country",
+   "iso": "2026-12-24T20:38:09.000Z",
+   "link": "https://www.democrata.es/en/politics/politics-and-sport-the-king-uses-the-world-cup-in-spain-as-leverage-against-the-division-of-the-country/",
+   "lede": "The last image that Spaniards have seen this December 24, before the Christmas message of Felipe VI ended, has been that of the head of State raising the World Cup surrounded by the players of the Spanish national football team. Sixteen years earlier, on Christmas Eve 2010, another World Cup occupied a prominent place in the office from which Juan Carlos I addressed the Spanish people. The then monarch appeared in a photograph flanked by Vicente del Bosque and Iker Casillas, coach and captain of that team that had just won in South Africa the first World Cup in the history of Spanish men's football. Between these two images, more than a decade and a half has passed, along with an abdication, a pandemic, a territorial crisis, and several transformations of the Spanish political system.",
+   "image": "https://www.democrata.es/uploads/s1/37/54/31/0/fotonoticia-20261224211042-1920_23_1200x630.jpeg",
+   "emoji": "🏟️",
+   "bg": "#7a5b16"
+  },
+  {
+   "cat": "ESPN",
+   "title": "Morocco confirms exit of 2023 World Cup-winning coach Jorge Vilda",
+   "iso": "2026-12-24T19:57:00.000Z",
+   "link": "https://www.espn.com/soccer/story/_/id/50874713/morocco-confirms-jorge-vilda-exit-two-months-replacement",
+   "lede": "RABAT, Morocco -- The Moroccan Football Federation finally confirmed the departure of national women's coach Jorge Vilda on Thursday, two months after he was replaced. Vilda had not been in charge since October, when the federation announced that Frenchman Éric Blahic was the new women's coach. A brief statement on the federation website thanked Vilda for his three years in charge and wished him well. The Spaniard helped Morocco to qualify for next year's Women's World Cup in Brazil, its second consecutive appearance in the tournament.",
+   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1224%2Fr1763990_1296x729_16%2D9.jpg",
+   "emoji": "🔥",
+   "bg": "#7a2424"
+  },
   {
    "cat": "LIVESCORE",
    "title": "2030 World Cup final edging towards Morocco: Spain concedes 'the odds are not in our favour'",
    "iso": "2026-12-24T17:22:44.000Z",
    "link": "https://www.livescore.com/en/news/football/more/2030-world-cup-final-edging-towards-morocco-spain-concedes-the-odds-are-not-in-our-favour-goal/",
    "lede": "Spain's People's Party (PP) has expressed deep concern that Spain may not host the 2030 World Cup final, insisting that the balance currently tips in Morocco's favour because of what it called a lack of organisation on the part of the previous government.Sources within the People's Party told Spanish newspaper \" AS \" that the previous government's lack of organisation has left the final, as things stand, heading to Morocco. That's causing serious alarm at the party's headquarters in Génova.Next Tuesday marks one month since the PP won the general election. Vox emerged as the third-largest force in terms of parliamentary seats, and all the signs point to the two parties forming the next government.The sports ministry matters particularly to the PP.",
-   "image": "https://storage.lsmedia1.com/images/web/medium/news_article_default_image_1.jpg",
-   "emoji": "⚽",
-   "bg": "#1d6f42"
+   "image": "https://storage.lsmedia1.com/images/web/medium/news_article_default_image_5.jpg",
+   "emoji": "🌎",
+   "bg": "#1f4b7a"
   },
   {
    "cat": "SKY SPORTS",
@@ -18,62 +58,24 @@
    "link": "https://www.skysports.com/football/news/13624988/sky-sports-football-christmas-quiz-test-your-knowledge-on-premier-league-transfers-world-cup-and-more-from-2026",
    "lede": "The festive season is upon us - but how much can you remember from football over the last 12 months? There was plenty to get stuck in to in 2026 - from Arsenal's Premier League win and Alexia Putellas' star arrival in the WSL to a huge World Cup in the USA, Mexico and Canada. Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream PL games with no contract 📺 There have also been some bumper transfer windows, with incomings and outgoings of players, managers and teams, with Sky Sports bringing you all the action.",
    "image": "https://e0.365dm.com/26/12/1600x900/skysports-eoy-eoy-2026-end-of-year_7435780.jpg?20261217161419&outputformat=webp",
-   "emoji": "🏆",
-   "bg": "#3a2d6b"
-  },
-  {
-   "cat": "HESPRESS ENGLISH - MOROCCO NEWS",
-   "title": "Morocco's National Women Football team parts ways with Jorge Vilda",
-   "iso": "2026-12-24T13:26:42.000Z",
-   "link": "https://en.hespress.com/151720-moroccos-national-women-football-team-parts-ways-with-jorge-vilda.html",
-   "lede": "The Royal Moroccan Football Federation (FRMF) announced the end of Jorge Vilda Rodríguez’s tenure as head coach of the women’s “A” national team. In a press release released on Thursday, the Federation expressed its sincere thanks and deep appreciation to the Spanish coach for the efforts he made during his time as head of the national team. The FRMF also wished Vilda Rodríguez every success in his professional career.",
-   "image": "https://e2.hespress.com/wp-content/overlay/2024/04/Jorge-Vilda.webp?v2",
-   "emoji": "🏟️",
-   "bg": "#7a5b16"
-  },
-  {
-   "cat": "THE SUN",
-   "title": "World Cup 2022 LIVE: Southgate will STAY as England boss claims FA",
-   "iso": "2026-12-24T11:39:08.000Z",
-   "link": "https://www.thesun.co.uk/sport/20347389/world-cup-2022-live-southgate-england-messi-argentina/page/99/",
-   "lede": "LIONEL MESSI has captained the Argentina side all the way to dream land as they snatch the World Cup trophy from France in a epic final. French superstar Kylian Mbappe done all he could after becoming the first player to score a hattrick in a world final since Sir Geoff Hurst. But it was the Argentinians who kept their nerve in a dramatic penalty shoot-out – ending 36 years of pain. Meanwhile, England have some good news of their own as the FA have CONFIRMED Gareth Southgate will STAY on as Three Lions boss.",
-   "image": "https://www.thesun.co.uk/wp-content/uploads/2022/12/SunSport-off-platform-templates-15.jpg?quality=90&strip=all&w=1920&h=1080&crop=1",
-   "emoji": "🔥",
-   "bg": "#7a2424"
-  },
-  {
-   "cat": "EWN",
-   "title": "Super 10 retain El Kasico – the Kasi World Cup title after penalty shootout victory",
-   "iso": "2026-12-24T11:31:19.000Z",
-   "link": "https://www.ewn.co.za/2026/12/24/super-10-retain-el-kasico-the-kasi-world-cup-title-after-penalty-shootout-victory",
-   "lede": "Super 10 have successfully defended their El Kasico – The Kasi World Cup title after beating Katlehong Juventus Academy in a penalty shootout in Wednesday’s final at Vosloorus Stadium. The two sides could not be separated after an entertaining 90 minutes of football, with Super 10 eventually prevailing from the penalty spot to retain the championship and secure back-to-back titles. The 11th edition of the tournament, which kicked off on December 12 and concluded on December 23, attracted more than 15,000 spectators to Vosloorus Stadium, underlining the growing popularity of the competition and its significance in grassroots football. Super 10 walked away with the R100,000 first prize, courtesy of sponsors Hollywoodbets, while runners-up Katlehong Juventus Academy received R30,000 for their efforts.",
-   "image": "https://media-cache.primedia-service.com/media/i4lpc54x/super-10.jpg?width=1200&height=630",
-   "emoji": "🌎",
-   "bg": "#1f4b7a"
-  },
-  {
-   "cat": "DEMÓCRATA",
-   "title": "Politics and sport: the King uses the World Cup in Spain as leverage against the division of the country",
-   "iso": "2026-12-24T20:38:09.000Z",
-   "link": "https://www.democrata.es/en/politics/politics-and-sport-the-king-uses-the-world-cup-in-spain-as-leverage-against-the-division-of-the-country/",
-   "lede": "",
    "emoji": "🎯",
    "bg": "#0c5c2e"
   },
   {
-   "cat": "THE NEW YORK TIMES",
-   "title": "How football postpones Christmas celebrations for Christian Elliss, enormous family",
-   "iso": "2026-12-24T17:44:12.000Z",
-   "link": "https://www.nytimes.com/athletic/7886582/2026/12/24/christian-elliss-nfl-family-olympics-christmas/",
-   "lede": "",
+   "cat": "VIETNAM.VN",
+   "title": "Belgium posts Christmas video, taking the opportunity to subtly mock host nation USA over controversy surrounding the 2026 World Cup.",
+   "iso": "2026-12-24T23:39:34.000Z",
+   "link": "https://www.vietnam.vn/en/tuyen-bi-dang-video-mung-giang-sinh-tranh-thu-ca-khia-chu-nha-my-vi-tranh-cai-o-world-cup-2026",
+   "lede": "The Belgian national football team posted a video celebrating Christmas Eve, along with a jab at host nation the USA for the controversies surrounding the 2026 World Cup.",
+   "image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/25/1798152847245_capture-17981506825371542713441-0-0-329-628-crop-1798150688795706466578.jpeg",
    "emoji": "📣",
    "bg": "#5b2d6b"
   },
   {
-   "cat": "GHANASOCCERNET",
-   "title": "Sports Minister Kofi Adams hails World Cup participation as Ministry’s biggest moment in 2026",
-   "iso": "2026-12-24T17:37:56.000Z",
-   "link": "https://ghanasoccernet.com/sports-minister-kofi-adams-hails-world-cup-participation-as-ministrys-biggest-moment-in-2026",
+   "cat": "懂球帝",
+   "title": "Cecilie Fløe, Denmark's priciest player, has six goals and two assists in nine Wolfsburg games",
+   "iso": "2026-12-24T22:17:00.000Z",
+   "link": "https://m.dongqiudi.com/en/news/514193",
    "lede": "",
    "emoji": "🧤",
    "bg": "#2f5d2a"
