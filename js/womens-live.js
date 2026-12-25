@@ -1,9 +1,11 @@
 /* Knockout Circle — Women's World Cup 2027 scores while matches are being played.
    The committed overlay is enough the rest of the time, so FIFA is only asked
-   inside a kick-off window and only while the page is visible. */
+   while the page is visible and a match that has kicked off is not finished in
+   the data yet. The scheduled refresh can run hours late, so AFTER is long: a
+   final score must not disappear while waiting for it. */
 (() => {
   const D = window.KC_DATA;
-  const BEFORE = 10 * 60 * 1000, AFTER = 3.5 * 60 * 60 * 1000, POLL = 60 * 1000;
+  const BEFORE = 10 * 60 * 1000, AFTER = 36 * 60 * 60 * 1000, POLL = 60 * 1000;
   const playing = (now) => D.FIXTURES.some((f) => {
     const kickoff = Date.parse(f.meta.kickoffUtc);
     return f.status !== 'finished' && now > kickoff - BEFORE && now < kickoff + AFTER;
