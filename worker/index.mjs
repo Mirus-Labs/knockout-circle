@@ -4,7 +4,14 @@
 
 const ESPN_SCOREBOARD = 'https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboard';
 const OPENFOOTBALL_SCHEDULE = 'https://raw.githubusercontent.com/openfootball/worldcup.json/master/2026/worldcup.json';
-const NEWS_OVERLAY = 'https://raw.githubusercontent.com/Mirus-Labs/knockout-circle/main/data/news.json';
+// Overlays read from the latest main commit, so they stay current without a redeploy.
+// Each one is checked first; anything malformed falls back to the deployed copy.
+const OVERLAY_ROOT = 'https://raw.githubusercontent.com/Mirus-Labs/knockout-circle/main';
+const OVERLAYS = {
+  '/data/news.json': (data) => Array.isArray(data.news) && data.news.length > 0,
+  '/data/womens-2027.json': (data) => Array.isArray(data.matches) && data.matches.length > 0
+    && !!data.teams && Object.keys(data.teams).length > 0,
+};
 const USER_AGENT = 'KnockoutCircle/1.0 (+https://github.com/Mirus-Labs/knockout-circle)';
 const SNAPSHOT_KEY = 'snapshot';
 const SCHEDULE_KEY = 'schedule';
@@ -58,26 +65,25 @@ function singleton(env) {
   return env.LIVE_STATE.get(env.LIVE_STATE.idFromName('world-cup-2026'));
 }
 
-export async function latestNews(request, env, fetchImpl = fetch) {
+export async function latestOverlay(request, env, fetchImpl = fetch) {
+  const { pathname } = new URL(request.url);
   try {
-    const response = await fetchImpl(NEWS_OVERLAY, {
+    const response = await fetchImpl(OVERLAY_ROOT + pathname, {
       headers: { 'user-agent': USER_AGENT, accept: 'application/json' },
       signal: AbortSignal.timeout(6000),
       cf: { cacheTtl: 60, cacheEverything: true },
     });
-    if (!response.ok) throw new Error(`news overlay HTTP ${response.status}`);
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
     const data = await response.json();
-    if (!data?.updated || !Array.isArray(data.news) || !data.news.length) {
-      throw new Error('news overlay was malformed');
-    }
+    if (!data?.updated || !OVERLAYS[pathname](data)) throw new Error('malformed');
     return json(data, {
       headers: {
         'cache-control': 'public, max-age=60, stale-while-revalidate=300',
-        'x-news-source': 'github-main',
+        'x-overlay-source': 'github-main',
       },
     });
   } catch (error) {
-    console.warn('Latest news overlay unavailable:', error.message);
+    console.warn(`Latest ${pathname} unavailable:`, error.message);
     return env.ASSETS.fetch(request);
   }
 }
@@ -207,8 +213,8 @@ export class LiveState {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
-    if (url.pathname === '/data/news.json' && request.method === 'GET') {
-      return latestNews(request, env);
+    if (Object.hasOwn(OVERLAYS, url.pathname) && request.method === 'GET') {
+      return latestOverlay(request, env);
     }
     if (url.pathname === '/api/live' && request.method === 'GET') {
       const response = await singleton(env).fetch('https://live.internal/snapshot');

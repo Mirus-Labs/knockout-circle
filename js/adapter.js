@@ -291,7 +291,7 @@
     sharpenFlags();
     try { window.KC_MATCH_FACTS = await import('./match-facts.mjs?v=2'); }
     catch (err) { console.warn('KC match facts unavailable.', err); }
-    for (const src of ['js/tournament.js?v=6', 'js/womens-live.js?v=1', ...HOME_SCRIPTS]) await loadScript(src);
+    for (const src of ['js/tournament.js?v=6', 'js/womens-live.js?v=2', ...HOME_SCRIPTS]) await loadScript(src);
   }
   const HOME_SCRIPTS = ['js/app.js?v=16', 'js/trophy.js?v=1', 'js/orbit.js?v=3', 'js/fx.js?v=9'];
 

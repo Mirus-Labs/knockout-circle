@@ -21,7 +21,7 @@
   "assets": {
     "directory": ".",
     "binding": "ASSETS",
-    "run_worker_first": ["/api/*", "/data/news.json"]
+    "run_worker_first": ["/api/*", "/data/news.json", "/data/womens-2027.json"]
   },
   "triggers": {
     "crons": ["* * * * *"]

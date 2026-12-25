@@ -128,9 +128,10 @@ npx wrangler deploy
 The first deployment creates the `LiveState` Durable Object and installs the
 once-per-minute Cron Trigger declared in `wrangler.jsonc`. Static overlays still
 use the scheduled GitHub Actions workflow; live scores do not require commits or
-site redeployments. The Worker serves `data/news.json` from the latest `main`
-commit (with the deployed asset as a fallback), so headline updates do not wait
-for a complete static-assets deployment.
+site redeployments. The Worker serves `data/news.json` and `data/womens-2027.json`
+from the latest `main` commit (with the deployed asset as a fallback), so headlines
+and women's fixtures and results do not wait for a complete static-assets
+deployment. The other overlays only change on the live site when it is deployed.
 
 ---
 
