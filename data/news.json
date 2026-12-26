@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T19:43:56.387Z",
+ "updated": "2026-12-26T19:45:12.533Z",
  "news": [
   {
    "cat": "DIARIO AS",
@@ -79,13 +79,13 @@
    "bg": "#5b2d6b"
   },
   {
-   "cat": "THE SUN",
-   "title": "World Cup icon, 43, 'slowly improving' three years after quitting job & disappearing after burning out at 'chaotic' club",
-   "iso": "2026-12-26T15:55:00.000Z",
-   "link": "https://www.thesun.co.uk/sport/41508688/world-cup-icon-improving-after-burnout-klaas-jan-huntelaar/",
-   "lede": "ICONIC former striker Klaas Jan Huntelaar revealed he is “slowly improving” after a “chaotic” experience at his ex-club Ajax. The 43-year-old disappeared in 2023 as he felt burnt out after working for the Dutch giants. After retiring in 2021, Huntelaar joined Ajax‘s technical department in March 2022. Despite expecting a gentle introduction, it was quite the opposite.",
+   "cat": "FOOTBALL ITALIA",
+   "title": "From World Cup heartbreak to Serie A summit: How Gattuso rebuilt himself and Lazio",
+   "iso": "2026-12-26T14:04:40.000Z",
+   "link": "https://football-italia.net/world-cup-heartbreak-to-serie-a-gattuso-lazio/",
+   "lede": "Nine months ago, Gennaro Gattuso was the face of another Italian football disaster. On 31 March, Italy lost a World Cup play-off final to Bosnia-Herzegovina on penalties, missing out on a third consecutive tournament, and within days Gattuso had left the job by mutual consent, saying he was going “with pain in my heart.” It was a painful end to a short spell in charge, and few would have bet on Gattuso being back in the headlines for the right reasons so soon, let alone at a club in as much turmoil as Lazio. Yet as Serie A breaks for Christmas, the Biancocelesti are five points clear at the top of the table, the only unbeaten side in Europe’s top five leagues and fresh from a derby win over Roma and a 2-1 victory against Inter at San Siro that brought the Supercoppa Italiana back to Rome.",
    "edition": "men",
-   "image": "https://www.thesun.co.uk/wp-content/uploads/2026/12/2021-schalke-04s-klaas-jan-637414206.jpg?quality=90&strip=all&w=1920&h=1080&crop=1",
+   "image": "https://icdn.football-italia.net/wp-content/uploads/2026/12/Gattuso-Supercoppa.jpg",
    "emoji": "🧤",
    "bg": "#2f5d2a"
   },
@@ -101,13 +101,13 @@
    "bg": "#1d6f42"
   },
   {
-   "cat": "FOOTBALL ITALIA",
-   "title": "From World Cup heartbreak to Serie A summit: How Gattuso rebuilt himself and Lazio",
-   "iso": "2026-12-26T14:04:40.000Z",
-   "link": "https://football-italia.net/world-cup-heartbreak-to-serie-a-gattuso-lazio/",
-   "lede": "Nine months ago, Gennaro Gattuso was the face of another Italian football disaster. On 31 March, Italy lost a World Cup play-off final to Bosnia-Herzegovina on penalties, missing out on a third consecutive tournament, and within days Gattuso had left the job by mutual consent, saying he was going “with pain in my heart.” It was a painful end to a short spell in charge, and few would have bet on Gattuso being back in the headlines for the right reasons so soon, let alone at a club in as much turmoil as Lazio. Yet as Serie A breaks for Christmas, the Biancocelesti are five points clear at the top of the table, the only unbeaten side in Europe’s top five leagues and fresh from a derby win over Roma and a 2-1 victory against Inter at San Siro that brought the Supercoppa Italiana back to Rome.",
+   "cat": "KHEL NOW",
+   "title": "Top five highs of Indian Football in 2026",
+   "iso": "2026-12-26T13:40:00.000Z",
+   "link": "https://khelnow.com/football/indian-football-top-five-highs-in-2026",
+   "lede": "Indian football witnessed multiple highs and lows in 2026. The year 2026 turned out to be a really eventful year for Indian football. In the international scene, the Blue Tigers faced off against FIFA World Cup challengers like Brazil, Uruguay and New Zealand. The Indian women’s played at the AFC Women’s Asian Cup for the first time in over two decades.",
    "edition": "men",
-   "image": "https://icdn.football-italia.net/wp-content/uploads/2026/12/Gattuso-Supercoppa.jpg",
+   "image": "https://assets.khelnow.com/news/uploads/2026/12/Top-five-highs-Lead.jpg",
    "emoji": "🏆",
    "bg": "#3a2d6b"
   },
@@ -127,8 +127,9 @@
    "title": "English Premier League Table 2026-27",
    "iso": "2026-12-26T17:02:06.000Z",
    "link": "https://www.espn.com.au/soccer/table/_/gameId/401879670",
-   "lede": "",
+   "lede": "Get the 2026-27 season English Premier League standings on ESPN (AU). Find the full standings with win, loss and draw record for each team.",
    "edition": "men",
+   "image": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png",
    "emoji": "🔥",
    "bg": "#7a2424"
   }
