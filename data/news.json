@@ -1,6 +1,94 @@
 {
- "updated": "2026-12-26T15:36:59.014Z",
+ "updated": "2026-12-26T19:43:56.387Z",
  "news": [
+  {
+   "cat": "DIARIO AS",
+   "title": "Brazil 2027 fever builds as Women’s World Cup tops 1M tickets",
+   "iso": "2026-12-26T18:59:05.000Z",
+   "link": "https://en.as.com/soccer/brazil-2027-fever-builds-as-womens-world-cup-tops-1m-tickets-f202612-n/",
+   "lede": "The countdown to the 2027 Women’s World Cup is well underway with now less than six months to go before the action gets underway in Brazil. The response to the tournament has been phenomenal with more than one million tickets already been sold across the first two sales phases and hospitality packages. The third, first-come, first-served sales window is currently open on and runs until March 23, 2027. During the opening phase, ticket allocations for both the opening match and the Maracanã final disappeared in 70 minutes—driven primarily by buyers in Brazil, the U.S., the UK, Mexico, and France.",
+   "edition": "women",
+   "image": "https://img.asmedia.epimg.net/resizer/v2/5M3JAUR5YNMZ3ONCBRNI5OPRBE.jpg?auth=c6d3e8f8488b8f05a7b0fbfc9cd433596b0172b202148391f0f28bbb31028c90&width=1472&height=828&smart=true",
+   "emoji": "⚽",
+   "bg": "#1d6f42"
+  },
+  {
+   "cat": "BAVARIAN FOOTBALL WORKS",
+   "title": "Bild exposes how dysfunction, indecision, bad communication killed Germany’s World Cup hopes",
+   "iso": "2026-12-26T19:00:00.000Z",
+   "link": "https://www.bavarianfootballworks.com/germany-international-soccer/298790/bild-exposes-how-dysfunction-indecision-bad-communication-killed-germanys-world-cup-hopes",
+   "lede": "Germany’s 2026 World Cup campaign was supposed to mark a new beginning. Instead, it became another embarrassing chapter in the national team’s decline, ultimately costing Julian Nagelsmann his job and leaving the DFB with plenty of uncomfortable questions. Now, a report from Bild has shed more light on just how badly things unraveled behind the scenes. How the goalkeeper situation caused unrest Perhaps the most damaging revelation concerns the goalkeeper situation and how it was handled.",
+   "edition": "men",
+   "image": "https://platform.bavarianfootballworks.com/wp-content/uploads/sites/24/2026/07/gettyimages-2283677273.jpg?quality=90&strip=all&crop=0%2C10.729057198914%2C100%2C78.541885602173&w=1200",
+   "emoji": "🏆",
+   "bg": "#3a2d6b"
+  },
+  {
+   "cat": "FOOTY HEADLINES",
+   "title": "Exclusive: Italy 2027 Women's World Cup Pre-Match Shirt Leaked",
+   "iso": "2026-12-26T17:30:00.000Z",
+   "link": "https://www.footyheadlines.com/0363163392/exclusive-italy-2027-women-s-world-cup-pre-match-shirt-leaked.html",
+   "lede": "Footy Headlines can leak the Adidas Italy 2027 pre-match shirt, designed for the 2027 FIFA Women's World Cup in Brazil. Much like other items in Italy's upcoming 2027 collection, the jersey will not be exclusive to the women's squad and is also set to be worn by the men's national team. This is the new Adidas Italy 2027 pre-match football shirt. The Adidas Italy 2027 women's pre-match jersey features an ornate vertical stripe design that alternates between royal blue and off-white, with thin gold pinstripes framing each off-white stripe.",
+   "edition": "women",
+   "image": "https://www.footyheadlines.com/static/img/post/2026/12/26/mfAMwTxqatsXOeB/exclusive-italy-2027-women-s-world-cup-pre-match-shirt-leaked.jpg",
+   "emoji": "🏟️",
+   "bg": "#7a5b16"
+  },
+  {
+   "cat": "SPORTSGAMBLER",
+   "title": "Football Lineups",
+   "iso": "2026-12-26T17:31:22.000Z",
+   "link": "https://www.sportsgambler.com/lineups/football/",
+   "lede": "Explore the latest football lineups. View predicted starting XIs ahead of kick-off and confirmed team news as soon as lineups are announced. Choose a competition below to see the latest lineups and expected formations. Our aim is to provide daily predicted football lineups for as many football matches taking place across the world as possible.",
+   "edition": "men",
+   "image": "https://sportsgambler.sirv.com/sportsgambler/social/sm_img_lineupspage.jpg",
+   "emoji": "🔥",
+   "bg": "#7a2424"
+  },
+  {
+   "cat": "PAN AFRICA FOOTBALL",
+   "title": "Scorchers funding: Malawi's women's team gets more budget than men's",
+   "iso": "2026-12-26T14:53:29.000Z",
+   "link": "https://panafricafootball.com/article/scorchers-funding-malawi",
+   "lede": "In an unprecedented move, the 2027 FIFA Women’s World Cup-bound Malawi have received more funding for the forthcoming events than the Southern African country’s senior men's side. The Football Association of Malawi (FAM) issued a statement on 25 December announcing that the budget for the Scorchers is USD2.998, 898 million (MK5.2 billion) compared to USD1.326 million (MK2.13 billion) for the Flames. 1 USD=Malawi Kwacha 1.734. This post is from X, which can set cookies when it loads.",
+   "edition": "women",
+   "image": "https://panafricafootball.com/cdn-cgi/image/width=1200,fit=cover,quality=90,format=jpeg,onerror=redirect,height=630/cms-image?src=2026-12%2FScorchers%20in%20a%20training%20session.jpeg",
+   "emoji": "🌎",
+   "bg": "#1f4b7a"
+  },
+  {
+   "cat": "SPORTSGAMBLER",
+   "title": "Football Injuries & Suspensions | Injury News",
+   "iso": "2026-12-26T16:15:58.000Z",
+   "link": "https://www.sportsgambler.com/injuries/football/",
+   "lede": "Stay up to date with the latest injuries and suspensions. Track unavailable players, expected return dates and suspension updates, with team news refreshed several times per day. Choose a competition below to view the latest football injury reports. Injuries are part and parcel of the professional game and we can provide you with the latest football injury news so that you’re informed when visiting the best betting or DFS sites.",
+   "edition": "men",
+   "image": "https://sportsgambler.sirv.com/sportsgambler/social/sm_img_injuriespage.jpg",
+   "emoji": "🎯",
+   "bg": "#0c5c2e"
+  },
+  {
+   "cat": "NATION ONLINE",
+   "title": "Temwa Chawinga: A landmark year for women’s football",
+   "iso": "2026-12-26T13:33:10.000Z",
+   "link": "https://mwnation.com/temwa-chawinga-a-landmark-year-for-womens-football/",
+   "lede": "One of the defining sporting stories of 2026 was the Scorchers’ historic campaign at the Women’s Africa Cup of Nations (Wafcon), where Malawi reached the final and qualified for its maiden Fifa Women’s World Cup. At the centre of that achievement was forward Temwa Chawinga, whose performances helped propel the national team to continental recognition. Accumulated 263 points: Temwa. | Nation Born in Thanira Village, Chawinga developed her passion for football after moving to Rumphi Boma where she played with makeshift balls because manufactured footballs were beyond the reach of many families.",
+   "edition": "women",
+   "image": "https://mwnation.com/wp-content/uploads/2026/11/Temwa-1.jpg",
+   "emoji": "📣",
+   "bg": "#5b2d6b"
+  },
+  {
+   "cat": "THE SUN",
+   "title": "World Cup icon, 43, 'slowly improving' three years after quitting job & disappearing after burning out at 'chaotic' club",
+   "iso": "2026-12-26T15:55:00.000Z",
+   "link": "https://www.thesun.co.uk/sport/41508688/world-cup-icon-improving-after-burnout-klaas-jan-huntelaar/",
+   "lede": "ICONIC former striker Klaas Jan Huntelaar revealed he is “slowly improving” after a “chaotic” experience at his ex-club Ajax. The 43-year-old disappeared in 2023 as he felt burnt out after working for the Dutch giants. After retiring in 2021, Huntelaar joined Ajax‘s technical department in March 2022. Despite expecting a gentle introduction, it was quite the opposite.",
+   "edition": "men",
+   "image": "https://www.thesun.co.uk/wp-content/uploads/2026/12/2021-schalke-04s-klaas-jan-637414206.jpg?quality=90&strip=all&w=1920&h=1080&crop=1",
+   "emoji": "🧤",
+   "bg": "#2f5d2a"
+  },
   {
    "cat": "JADWALLIVE.COM",
    "title": "Argentina in 2027: Women's World Cup and key qualifiers ahead",
@@ -13,13 +101,13 @@
    "bg": "#1d6f42"
   },
   {
-   "cat": "懂球帝",
-   "title": "Bayer Leverkusen's Brazil project hands five young people apprenticeships at Grand Hyatt Rio de Janeiro",
-   "iso": "2026-12-26T14:52:00.000Z",
-   "link": "https://m.dongqiudi.com/en/news/524577",
-   "lede": "Live StreamsLive ScoresTV GuideBest PicksOddsAcca TipsATS Table. Five young people from the Instituto Bola Pra Frente have received apprenticeships at the Grand Hyatt Rio de Janeiro as part of Bayer 04 Leverkusen's 'Strikers of the future' project, the club has announced. The hotel is the same one where the Werkself stayed during their pre-season training camp in the summer of 2025. The programme completed two four-month courses in 2026.",
+   "cat": "FOOTBALL ITALIA",
+   "title": "From World Cup heartbreak to Serie A summit: How Gattuso rebuilt himself and Lazio",
+   "iso": "2026-12-26T14:04:40.000Z",
+   "link": "https://football-italia.net/world-cup-heartbreak-to-serie-a-gattuso-lazio/",
+   "lede": "Nine months ago, Gennaro Gattuso was the face of another Italian football disaster. On 31 March, Italy lost a World Cup play-off final to Bosnia-Herzegovina on penalties, missing out on a third consecutive tournament, and within days Gattuso had left the job by mutual consent, saying he was going “with pain in my heart.” It was a painful end to a short spell in charge, and few would have bet on Gattuso being back in the headlines for the right reasons so soon, let alone at a club in as much turmoil as Lazio. Yet as Serie A breaks for Christmas, the Biancocelesti are five points clear at the top of the table, the only unbeaten side in Europe’s top five leagues and fresh from a derby win over Roma and a 2-1 victory against Inter at San Siro that brought the Supercoppa Italiana back to Rome.",
    "edition": "men",
-   "image": "https://b04-ep-media-prod.azureedge.net/pickerimages/crop_20260706_JS_CEO_Delegation_Brazil_Tag5_2327_992461_XL.jpg",
+   "image": "https://icdn.football-italia.net/wp-content/uploads/2026/12/Gattuso-Supercoppa.jpg",
    "emoji": "🏆",
    "bg": "#3a2d6b"
   },
@@ -35,96 +123,10 @@
    "bg": "#7a5b16"
   },
   {
-   "cat": "FOOTBALL ITALIA",
-   "title": "From World Cup heartbreak to Serie A summit: How Gattuso rebuilt himself and Lazio",
-   "iso": "2026-12-26T14:03:08.000Z",
-   "link": "https://football-italia.net/world-cup-heartbreak-to-serie-a-gattuso-lazio/",
-   "lede": "Nine months ago, Gennaro Gattuso was the face of another Italian football disaster. On 31 March, Italy lost a World Cup play-off final to Bosnia-Herzegovina on penalties, missing out on a third consecutive tournament, and within days Gattuso had left the job by mutual consent, saying he was going “with pain in my heart.” It was a painful end to a short spell in charge, and few would have bet on Gattuso being back in the headlines for the right reasons so soon, let alone at a club in as much turmoil as Lazio. Yet as Serie A breaks for Christmas, the Biancocelesti are five points clear at the top of the table, the only unbeaten side in Europe’s top five leagues and fresh from a derby win over Roma and a 2-1 victory against Inter at San Siro that brought the Supercoppa Italiana back to Rome.",
-   "edition": "men",
-   "image": "https://icdn.football-italia.net/wp-content/uploads/2026/12/Gattuso-Supercoppa.jpg",
-   "emoji": "🔥",
-   "bg": "#7a2424"
-  },
-  {
-   "cat": "懂球帝",
-   "title": "Japanese media: Japan Women to face Netherlands at Maracanã in 2027 World Cup",
-   "iso": "2026-12-25T20:16:00.000Z",
-   "link": "https://m.dongqiudi.com/en/article/100105488",
-   "lede": "Live StreamsLive scoresFootball on TVTop picksOdds. According to Japanese outlet Football Critique Web, veteran Japanese football journalist Takeo Goto recently wrote in his column, combining memories of his first visit to the stadium in 1978 with an overview of Japan Women's schedule and venues for the 2027 Women's World Cup, while highlighting the history of the Maracanã Stadium. The venue, which drew around 210,000 spectators during the 1950 World Cup, is also where Zico and former Shimizu S-Pulse manager Emerson Leão once played. The Women's World Cup will be held in Brazil from June to July 2027.",
-   "edition": "women",
-   "image": "https://img1.qunliao.info/fastdfs7/M00/5F/F5/rBUBsmsuzliAKQPWAAIMfKFhsjE141.jpg?imageMogr2/thumbnail/1200x/quality/90",
-   "emoji": "🌎",
-   "bg": "#1f4b7a"
-  },
-  {
-   "cat": "JADWALLIVE.COM",
-   "title": "Spain's 2026 sport: World Cup, Marquez, Alcaraz and Enric Mas",
-   "iso": "2026-12-26T13:55:35.000Z",
-   "link": "https://jadwallive.com/en/news/21749",
-   "lede": "It was not only the World Cup. In 2026 Spain got back titles that had been a long time coming or had looked out of reach: a second star in football after 16 years, an eighth crown for Marc Marquez from 102 points behind, a first home winner of the Vuelta since 2014, and a European futsal title missing for a decade. Not every story ran in a straight line. Carlos Alcaraz spent months out with a wrist injury, and the tennis team left the Davis Cup final beaten.",
-   "edition": "men",
-   "image": "https://jadwallive.com/storage/uploads/webp-jadwal2026/12/yamal-nico-williams-world-cup-final-2026-f4dee9a818-og-v2.jpg",
-   "emoji": "🎯",
-   "bg": "#0c5c2e"
-  },
-  {
-   "cat": "SPORT NEWS AFRICA",
-   "title": "Women’s AfroBasket 2027: Senegal’s Lionesses return to Cameroon in bid to reclaim continental crown",
-   "iso": "2026-12-25T09:49:44.000Z",
-   "link": "https://sportnewsafrica.com/en/news/womens-afrobasket-2027-senegals-lionesses-return-to-cameroon-in-bid-to-reclaim/",
-   "lede": "The 28th edition of the Women’s AfroBasket will be held in Cameroon from 23 July to 1 August 2027. The choice brings back fond memories for Senegal: it was on Cameroonian soil that the Lionesses won their last continental title in 2015. Already qualified, Senegal will have another chance to return to the summit after finishing fourth in 2025. Rieltony LOUBOKO · Author profile · 25/12/2026 09:49 UTC.",
-   "edition": "women",
-   "image": "https://sportnewsafrica.com/cms/media/newsroom-e5b67da578b34114bf3be883af78ad27.webp",
-   "emoji": "📣",
-   "bg": "#5b2d6b"
-  },
-  {
-   "cat": "懂球帝",
-   "title": "Webber credits Hugo Broos for opening doors for South African players abroad",
-   "iso": "2026-12-26T13:42:00.000Z",
-   "link": "https://m.dongqiudi.com/en/news/50006281",
-   "lede": "Live StreamsLive ScoresTV GuideBest PicksOddsAcca TipsATS Table. New Tampa Bay Rowdies midfielder Jamie Webber has credited former Bafana Bafana coach Hugo Broos with accelerating the flow of South African players to clubs abroad. Webber made the comments during an online press conference with the South African Football Journalists Association (SAFJA). Broos spent five years in charge of the South African senior men's national team, helping them qualify for two consecutive Africa Cup of Nations tournaments and finish on the podium at one of them.",
-   "edition": "men",
-   "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/12/07120724/All-Black-Tyrel-Lomax-is-tackled-by-Springbok-Malcolm-Marx-and-an-inset-of-ex-Wallabies-head-coach-Ewen-Mckenzie-1.jpg",
-   "emoji": "🧤",
-   "bg": "#2f5d2a"
-  },
-  {
-   "cat": "NATION ONLINE",
-   "title": "Temwa Chawinga: A landmark year for women’s football",
-   "iso": "2026-12-26T13:33:10.000Z",
-   "link": "https://mwnation.com/temwa-chawinga-a-landmark-year-for-womens-football/",
-   "lede": "",
-   "edition": "women",
-   "emoji": "⚽",
-   "bg": "#1d6f42"
-  },
-  {
-   "cat": "懂球帝",
-   "title": "Verbruggen: World Cup loss to Morocco is my most bitter moment, I grew tired of football afterwards",
-   "iso": "2026-12-26T13:10:00.000Z",
-   "link": "https://m.dongqiudi.com/en/article/100106247",
-   "lede": "Live StreamsLive scoresFootball on TVTop picksOdds. In an interview with Viaplay, Netherlands goalkeeper Bart Verbruggen was shown a photo of the moment his side were knocked out of this summer's World Cup in the United States, Canada and Mexico, admitting he still struggles to move on from the defeat. Speaking in front of the Viaplay cameras, Verbruggen said: \"Yes, it is still the most bitter moment I have experienced since stepping onto a football pitch.\" At that point, he briefly fell silent.",
-   "edition": "men",
-   "image": "https://img1.qunliao.info/fastdfs7/M00/60/45/1200x-/-/-/rBUBsmsvvKWAak4uAAObtPlsv8M988.jpg",
-   "emoji": "🏆",
-   "bg": "#3a2d6b"
-  },
-  {
-   "cat": "HYPEBEAST",
-   "title": "Nike Reportedly Taps CPFM, CDG PLAY and POP MART for the 2027 Women’s World Cup",
-   "iso": "2026-12-26T00:33:17.000Z",
-   "link": "https://hypebeast.com/2026/12/nike-2027-womens-world-cup-cpfm-cdg-play-pop-mart-martine-rose-report",
-   "lede": "",
-   "edition": "women",
-   "emoji": "🏟️",
-   "bg": "#7a5b16"
-  },
-  {
-   "cat": "SPORTSCAPE MAGAZINE",
-   "title": "Vini Jr Dreams Of Brazil's 6th FIFA World Cup After 2026 Exit",
-   "iso": "2026-12-26T15:29:07.000Z",
-   "link": "https://www.sportscapemagazine.com/blog/vini-jr-brazil-world-cup-dream",
+   "cat": "ESPN",
+   "title": "English Premier League Table 2026-27",
+   "iso": "2026-12-26T17:02:06.000Z",
+   "link": "https://www.espn.com.au/soccer/table/_/gameId/401879670",
    "lede": "",
    "edition": "men",
    "emoji": "🔥",
