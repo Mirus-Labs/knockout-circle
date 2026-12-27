@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T02:36:48.020Z",
+ "updated": "2026-12-27T02:39:13.437Z",
  "news": [
   {
    "cat": "DIARIO AS",
@@ -13,13 +13,13 @@
    "bg": "#1d6f42"
   },
   {
-   "cat": "BAVARIAN FOOTBALL WORKS",
-   "title": "Bild exposes how dysfunction, indecision, bad communication killed Germany’s World Cup hopes",
-   "iso": "2026-12-27T00:45:00.000Z",
-   "link": "https://www.bavarianfootballworks.com/germany-international-soccer/298790/bild-exposes-how-dysfunction-indecision-bad-communication-killed-germanys-world-cup-hopes",
-   "lede": "Germany’s 2026 World Cup campaign was supposed to mark a new beginning. Instead, it became another embarrassing chapter in the national team’s decline, ultimately costing Julian Nagelsmann his job and leaving the DFB with plenty of uncomfortable questions. Now, a report from Bild has shed more light on just how badly things unraveled behind the scenes. How the goalkeeper situation caused unrest Perhaps the most damaging revelation concerns the goalkeeper situation and how it was handled.",
+   "cat": "SPORTSGAMBLER",
+   "title": "Football Lineups",
+   "iso": "2026-12-27T01:23:21.000Z",
+   "link": "https://www.sportsgambler.com/lineups/football/",
+   "lede": "Explore the latest football lineups. View predicted starting XIs ahead of kick-off and confirmed team news as soon as lineups are announced. Choose a competition below to see the latest lineups and expected formations. Our aim is to provide daily predicted football lineups for as many football matches taking place across the world as possible.",
    "edition": "men",
-   "image": "https://platform.bavarianfootballworks.com/wp-content/uploads/sites/24/2026/07/gettyimages-2283677273.jpg?quality=90&strip=all&crop=0%2C10.729057198914%2C100%2C78.541885602173&w=1200",
+   "image": "https://sportsgambler.sirv.com/sportsgambler/social/sm_img_lineupspage.jpg",
    "emoji": "🏆",
    "bg": "#3a2d6b"
   },
@@ -35,15 +35,37 @@
    "bg": "#7a5b16"
   },
   {
+   "cat": "BAVARIAN FOOTBALL WORKS",
+   "title": "Bild exposes how dysfunction, indecision, bad communication killed Germany’s World Cup hopes",
+   "iso": "2026-12-27T00:45:00.000Z",
+   "link": "https://www.bavarianfootballworks.com/germany-international-soccer/298790/bild-exposes-how-dysfunction-indecision-bad-communication-killed-germanys-world-cup-hopes",
+   "lede": "Germany’s 2026 World Cup campaign was supposed to mark a new beginning. Instead, it became another embarrassing chapter in the national team’s decline, ultimately costing Julian Nagelsmann his job and leaving the DFB with plenty of uncomfortable questions. Now, a report from Bild has shed more light on just how badly things unraveled behind the scenes. How the goalkeeper situation caused unrest Perhaps the most damaging revelation concerns the goalkeeper situation and how it was handled.",
+   "edition": "men",
+   "image": "https://platform.bavarianfootballworks.com/wp-content/uploads/sites/24/2026/07/gettyimages-2283677273.jpg?quality=90&strip=all&crop=0%2C10.729057198914%2C100%2C78.541885602173&w=1200",
+   "emoji": "🔥",
+   "bg": "#7a2424"
+  },
+  {
+   "cat": "THESCORE",
+   "title": "Denmark vs Morocco | June 30, 2027 | Women's World Cup Matchup",
+   "iso": "2026-12-26T16:26:28.000Z",
+   "link": "https://www.thescore.com/epl/event/102839",
+   "lede": "Live score, odds, stats, and updates for the Denmark vs Morocco Women's World Cup matchup on June 30, 2027. Follow the game on theScore. Sanchez scores 1st-half hat-trick as USWNT punches ticket to Brazil 🎟️.",
+   "edition": "women",
+   "image": "https://www.thescore.com/epl/event/102839/og-image",
+   "emoji": "🌎",
+   "bg": "#1f4b7a"
+  },
+  {
    "cat": "LIVESCORE",
    "title": "Morocco in the firing line of Spanish comments: Madrid raise the stakes over the 2030 World Cup final",
    "iso": "2026-12-26T19:49:50.000Z",
    "link": "https://www.livescore.com/en/news/football/more/morocco-in-the-firing-line-of-spanish-comments-madrid-raise-the-stakes-over-the-2030-world-cup-final-goal/",
    "lede": "The battle to host the biggest matches of the 2030 World Cup has taken a new turn as the decision on which stadiums will stage the tournament draws closer, with competition growing to host the final, the most important event of the tournament. Work to upgrade sporting facilities is still under way, but the Spanish Football Federation have already made their position clear: Madrid want the final. They accept, though, that world football's governing body will have the last word once it completes its assessments. According to Spanish newspaper Mundo Deportivo, Rafael Louzán, president of the Royal Spanish Football Federation, has urged caution over FIFA's decision, due in 2027, on which Spanish stadiums will host matches at the 2030 World Cup.",
    "edition": "men",
-   "image": "https://storage.lsmedia1.com/images/web/medium/news_article_default_image_2.jpg",
-   "emoji": "🔥",
-   "bg": "#7a2424"
+   "image": "https://storage.lsmedia1.com/images/web/medium/news_article_default_image_5.jpg",
+   "emoji": "🎯",
+   "bg": "#0c5c2e"
   },
   {
    "cat": "PAN AFRICA FOOTBALL",
@@ -53,8 +75,8 @@
    "lede": "In an unprecedented move, the 2027 FIFA Women’s World Cup-bound Malawi have received more funding for the forthcoming events than the Southern African country’s senior men's side. The Football Association of Malawi (FAM) issued a statement on 25 December announcing that the budget for the Scorchers is USD2.998, 898 million (MK5.2 billion) compared to USD1.326 million (MK2.13 billion) for the Flames. 1 USD=Malawi Kwacha 1.734. This post is from X, which can set cookies when it loads.",
    "edition": "women",
    "image": "https://panafricafootball.com/cdn-cgi/image/width=1200,fit=cover,quality=90,format=jpeg,onerror=redirect,height=630/cms-image?src=2026-12%2FScorchers%20in%20a%20training%20session.jpeg",
-   "emoji": "🌎",
-   "bg": "#1f4b7a"
+   "emoji": "📣",
+   "bg": "#5b2d6b"
   },
   {
    "cat": "懂球帝",
@@ -64,28 +86,6 @@
    "lede": "Live StreamsLive ScoresTV GuideLatest News. Mathieu Van der Poel won the Gavere World Cup in Belgium on Saturday despite a fall, holding off European champion Thibau Nys by 11 seconds for his fifth consecutive victory and the 27th of his career across competitions. The source described it as his most laborious World Cup win. The world champion, 31, has now won all three World Cup races he has entered this season, with six held so far.",
    "edition": "men",
    "image": "https://www.am850.com/wp-content/uploads/2026/12/1798306307_Not-even-a-fall-prevents-Van-der-Poel-from-winning.jpeg",
-   "emoji": "🎯",
-   "bg": "#0c5c2e"
-  },
-  {
-   "cat": "THESCORE",
-   "title": "France vs Iceland | June 27, 2027 | Women's World Cup Matchup",
-   "iso": "2026-12-26T14:27:39.000Z",
-   "link": "https://www.thescore.com/fmf_cl/event/102833",
-   "lede": "Live score, odds, stats, and updates for the France vs Iceland Women's World Cup matchup on June 27, 2027. Follow the game on theScore. Sanchez scores 1st-half hat-trick as USWNT punches ticket to Brazil 🎟️.",
-   "edition": "women",
-   "image": "https://www.thescore.com/fmf_cl/event/102833/og-image",
-   "emoji": "📣",
-   "bg": "#5b2d6b"
-  },
-  {
-   "cat": "懂球帝",
-   "title": "RFEF President: Gran Canaria 2030 World Cup hosting not yet confirmed, caution needed",
-   "iso": "2026-12-26T19:29:00.000Z",
-   "link": "https://m.dongqiudi.com/en/article/100106771",
-   "lede": "Live StreamsLive scoresFootball on TVTop picksOdds. According to Spanish outlet Sport, Spanish Football Federation (RFEF) president Rafael Louzán said at the inauguration of the sensory box at the Estadio de Gran Canaria that it is not yet possible to guarantee 100% that Gran Canaria will be a host venue for the 2030 World Cup, jointly hosted by Spain, Portugal and Morocco. The sensory box was created by the Las Palmas Inter-Island Football Federation Foundation. Louzán said: \"Gran Canaria has every chance of being a host venue, but right now we can only wait.",
-   "edition": "men",
-   "image": "https://img1.qunliao.info/fastdfs7/M00/F3/AB/1200x-/-/-/rBUC6GswFYiAe006AAInbTdM3hg805.jpg",
    "emoji": "🧤",
    "bg": "#2f5d2a"
   },
@@ -101,13 +101,13 @@
    "bg": "#1d6f42"
   },
   {
-   "cat": "AFRICASOCCER.COM",
-   "title": "Spain have reaffirmed their bid to host the 2030 World Cup final, with Gran Canaria among 10 venues being assessed by FIFA for the tournament.",
-   "iso": "2026-12-27T01:34:14.000Z",
-   "link": "https://africasoccer.com/spain-have-reaffirmed-their-bid-to-host-the-2030-world-cup-final-with-gran-canaria-among-10-venues-being-assessed-by-fifa-for-the-tournament/",
-   "lede": "Rafael Louzan, president of the Royal Spanish Football Federation, said Spain remained committed to staging the competition’s showpiece match, while.",
+   "cat": "懂球帝",
+   "title": "RFEF President: Gran Canaria 2030 World Cup hosting not yet confirmed, caution needed",
+   "iso": "2026-12-26T19:29:00.000Z",
+   "link": "https://m.dongqiudi.com/en/article/100106771",
+   "lede": "Live StreamsLive scoresFootball on TVTop picksOdds. According to Spanish outlet Sport, Spanish Football Federation (RFEF) president Rafael Louzán said at the inauguration of the sensory box at the Estadio de Gran Canaria that it is not yet possible to guarantee 100% that Gran Canaria will be a host venue for the 2030 World Cup, jointly hosted by Spain, Portugal and Morocco. The sensory box was created by the Las Palmas Inter-Island Football Federation Foundation. Louzán said: \"Gran Canaria has every chance of being a host venue, but right now we can only wait.",
    "edition": "men",
-   "image": "https://africasoccer.com/wp-content/uploads/2026/12/en_164473_z919lj57x9uhq1oxtsqrg438_en_translation.jpg",
+   "image": "https://img1.qunliao.info/fastdfs7/M00/F3/AB/1200x-/-/-/rBUC6GswFYiAe006AAInbTdM3hg805.jpg",
    "emoji": "🏆",
    "bg": "#3a2d6b"
   },
@@ -123,12 +123,13 @@
    "bg": "#7a5b16"
   },
   {
-   "cat": "THE NEW YORK TIMES",
-   "title": "Notts County win after bizarre own goal from ‘super football thick’ Cambridge United - The Athletic",
-   "iso": "2026-12-26T23:40:27.000Z",
-   "link": "https://www.nytimes.com/athletic/7889700/2026/12/26/notts-county-cambridge-united-league-one-bizarre-own-goal/",
-   "lede": "",
+   "cat": "AFRICASOCCER.COM",
+   "title": "Spain have reaffirmed their bid to host the 2030 World Cup final, with Gran Canaria among 10 venues being assessed by FIFA for the tournament.",
+   "iso": "2026-12-27T01:34:14.000Z",
+   "link": "https://africasoccer.com/spain-have-reaffirmed-their-bid-to-host-the-2030-world-cup-final-with-gran-canaria-among-10-venues-being-assessed-by-fifa-for-the-tournament/",
+   "lede": "Rafael Louzan, president of the Royal Spanish Football Federation, said Spain remained committed to staging the competition’s showpiece match, while.",
    "edition": "men",
+   "image": "https://africasoccer.com/wp-content/uploads/2026/12/en_164473_z919lj57x9uhq1oxtsqrg438_en_translation.jpg",
    "emoji": "🔥",
    "bg": "#7a2424"
   }
