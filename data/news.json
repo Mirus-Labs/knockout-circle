@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T09:56:42.060Z",
+ "updated": "2026-12-29T10:05:31.843Z",
  "news": [
   {
    "cat": "懂球帝",
@@ -41,15 +41,15 @@
    "link": "https://m.dongqiudi.com/en/article/100110215",
    "lede": "Live StreamsLive scoresFootball on TVTop picksOdds. Football Association of Zambia (FAZ) president Keith Mweemba has revealed that FIFA Chief of Global Football Development Arsène Wenger personally praised the nation's Under-15 boys following their 2026 FIFA U15 World Cup campaign. According to Zambian Football, Wenger urged the association to carefully manage the youngsters' progression and keep the group intact for the long term. Speaking in his end-of-year address, Mweemba quoted Wenger's advice to retain the squad under FIFA's Talent Development Scheme (TDS) Programme.",
    "edition": "men",
-   "image": "https://img1.qunliao.info/fastdfs7/M00/61/7A/1200x-/-/-/rBUBsmszaEaAEjzqAAMWkKfCmuk830.jpg",
+   "image": "https://img1.qunliao.info/fastdfs8/M00/57/95/1200x-/-/-/rBXRn2szgWGAfQydABoXjA2NYEc687.jpg",
    "emoji": "🔥",
    "bg": "#7a2424"
   },
   {
-   "cat": "CBC",
-   "title": "Women's hockey in East Africa? Meet the Kenya Ice Lionesses",
-   "iso": "2026-12-29T09:04:53.000Z",
-   "link": "https://www.cbc.ca/player/play/video/9.7472218",
+   "cat": "THE GUARDIAN",
+   "title": "Chukwu to Yohannes: the best young players in line for Women’s World Cup debuts",
+   "iso": "2026-12-29T10:00:00.000Z",
+   "link": "https://www.theguardian.com/football/2026/dec/29/chukwu-yohannes-best-young-players-2027-womens-world-cup-football",
    "lede": "",
    "edition": "women",
    "emoji": "🌎",
@@ -57,7 +57,7 @@
   },
   {
    "cat": "THE SUN",
-   "title": "World Cup star heartbroken as model wife tragically dies at 35 just days after pair posed happily at Christmas",
+   "title": "World Cup star heartbroken as model wife tragically dies days after Xmas post",
    "iso": "2026-12-29T07:54:00.000Z",
    "link": "https://www.thesun.co.uk/sport/41537192/world-cup-star-julian-quinones-heartbroken-wife-dies/",
    "lede": "MEXICO striker Julian Quinones is mourning the death of his model and influencer wife Ana Gabriela Amato. The Colombian-born footballer’s Saudi Arabian club Al Qadsiah announced her passing late yesterday in a statement, saying it was “standing with Julian and his loved ones” but offering no information about the circumstances surrounding her mystery death. The Mexican Football Federation also offered its condolences. Julian, who scored the 2026 World Cup’s first goal, was on holiday in his wife’s homeland of Mexico when the tragic news was made public.",
@@ -68,9 +68,9 @@
   },
   {
    "cat": "CBC",
-   "title": "Kenya Lionesses women's hockey team to make international debut at Canadian festival",
-   "iso": "2026-12-29T09:04:28.000Z",
-   "link": "https://www.cbc.ca/sports/kenya-lionesses-womens-hockey-program-9.7474370",
+   "title": "Women's hockey in East Africa? Meet the Kenya Ice Lionesses",
+   "iso": "2026-12-29T09:04:53.000Z",
+   "link": "https://www.cbc.ca/player/play/video/9.7472218",
    "lede": "",
    "edition": "women",
    "emoji": "📣",
@@ -88,13 +88,12 @@
    "bg": "#2f5d2a"
   },
   {
-   "cat": "THISDAYLIVE",
-   "title": "Ghana, South Africa for FIFA Women’s World Cup 2027 Play-off",
-   "iso": "2026-12-29T05:14:51.000Z",
-   "link": "https://www.thisdaylive.com/2026/12/07/ghana-south-africa-for-fifa-womens-world-cup-2027-play-off/",
+   "cat": "CBC",
+   "title": "Kenya Lionesses women's hockey team to make international debut at Canadian festival",
+   "iso": "2026-12-29T09:04:28.000Z",
+   "link": "https://www.cbc.ca/sports/kenya-lionesses-womens-hockey-program-9.7474370",
    "lede": "",
    "edition": "women",
-   "image": "https://global.ariseplay.com/amg/www.thisdaylive.com/uploads/images-350.jpeg",
    "emoji": "⚽",
    "bg": "#1d6f42"
   },
@@ -110,21 +109,20 @@
    "bg": "#3a2d6b"
   },
   {
-   "cat": "CITIZEN DIGITAL",
-   "title": "Knight Otuoma: From kabaddi to rugby, guiding Lionesses to Olympic gold and earning the OGW",
-   "iso": "2026-12-29T05:00:00.000Z",
-   "link": "https://citizen.digital/article/knight-otuoma-from-kabaddi-to-rugby-guiding-lionesses-to-olympic-gold-and-earning-the-ogw-n396267",
-   "lede": "Eventually, her grit and desire earned her a Kenya Lionesses camp call-up in April 2019 and making her international 15s debut in that year's Elgon Cup, she est.",
+   "cat": "THISDAYLIVE",
+   "title": "Ghana, South Africa for FIFA Women’s World Cup 2027 Play-off",
+   "iso": "2026-12-29T05:14:51.000Z",
+   "link": "https://www.thisdaylive.com/2026/12/07/ghana-south-africa-for-fifa-womens-world-cup-2027-play-off/",
+   "lede": "",
    "edition": "women",
-   "image": "https://assets.citizen.digital/178966/0aaf3e65-f6b5-42f4-a9b9-e459cadd3350_Photo-credit-DKWERE.jpg?x-image-process=image/resize,m_mfit,w_1200,h_630,limit_0/crop,w_1200,h_630,g_top/format,jpg/quality,q_80",
    "emoji": "🏟️",
    "bg": "#7a5b16"
   },
   {
-   "cat": "THE MERCURY",
+   "cat": "NEWS.COM.AU",
    "title": "Shock as World Cup hero’s wife dies suddenly",
-   "iso": "2026-12-29T09:41:47.000Z",
-   "link": "https://www.themercury.com.au/sport/football/wife-of-mexicos-world-cup-hero-julian-quinones-dies-days-after-christmas/news-story/c90b371b8455f480b7f2b1fb73cd402c",
+   "iso": "2026-12-29T09:47:37.000Z",
+   "link": "https://www.news.com.au/sport/football/wife-of-mexicos-world-cup-hero-julian-quinones-dies-days-after-christmas/news-story/c90b371b8455f480b7f2b1fb73cd402c",
    "lede": "",
    "edition": "men",
    "emoji": "🔥",
