@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T03:40:15.688Z",
+ "updated": "2026-12-30T03:48:02.372Z",
  "news": [
   {
    "cat": "SOCCER AMERICA",
@@ -79,13 +79,12 @@
    "bg": "#5b2d6b"
   },
   {
-   "cat": "DW.COM",
-   "title": "Men's World Cup: Mexico's most creative football pitches",
-   "iso": "2026-12-29T22:36:51.000Z",
-   "link": "https://www.dw.com/en/2026-mens-world-cup-mexicos-most-creative-football-pitches/g-77490969",
-   "lede": "On the southern outskirts of Mexico City, amateur teams meet on a very unique football pitch every Sunday. Known as the \"Field of the Gods,\" it is perched inside the extinct Teoca volcano and situated a breathtaking 2,700 meters (8,800 feet) above sea level. The pitch was created by the nearby community more than 60 years ago and is a source of local pride. Cars above, sports below: this pitch in Mexico City's colorful Las Aguilas neighborhood gives people the space to play soccer beneath a highway overpass.",
+   "cat": "FOX4KC.COM",
+   "title": "A year of soccer in Kansas City: 2026 in review",
+   "iso": "2026-12-30T03:02:59.000Z",
+   "link": "https://fox4kc.com/sports/a-year-of-soccer-in-kansas-city-2026-in-review/",
+   "lede": "",
    "edition": "men",
-   "image": "https://static.dw.com/image/77484405_6.jpg",
    "emoji": "🧤",
    "bg": "#2f5d2a"
   },
@@ -101,10 +100,10 @@
    "bg": "#1d6f42"
   },
   {
-   "cat": "FOX4KC.COM",
-   "title": "A year of soccer in Kansas City: 2026 in review",
-   "iso": "2026-12-30T03:02:59.000Z",
-   "link": "https://fox4kc.com/sports/a-year-of-soccer-in-kansas-city-2026-in-review/",
+   "cat": "TELEGRAPH INDIA",
+   "title": "Wizards wind up: Messi, Ronaldo bid farewell as world football turns a new page",
+   "iso": "2026-12-30T02:44:15.000Z",
+   "link": "https://www.telegraphindia.com/sports/football/wizards-wind-up-messi-ronaldo-bid-farewell-as-world-football-turns-a-new-page-prnt/cid/2196741",
    "lede": "",
    "edition": "men",
    "emoji": "🏆",
@@ -122,10 +121,10 @@
    "bg": "#7a5b16"
   },
   {
-   "cat": "TELEGRAPH INDIA",
-   "title": "Wizards wind up: Messi, Ronaldo bid farewell as world football turns a new page",
-   "iso": "2026-12-30T02:44:15.000Z",
-   "link": "https://www.telegraphindia.com/sports/football/wizards-wind-up-messi-ronaldo-bid-farewell-as-world-football-turns-a-new-page-prnt/cid/2196741",
+   "cat": "ESPN",
+   "title": "Sources: KC Current trade Haley Hopkins to Orlando Pride for $400K",
+   "iso": "2026-12-30T02:19:00.000Z",
+   "link": "https://www.espn.com/soccer/story/_/id/50915660/kansas-city-trades-championship-run-hero-haley-hopkins-orlando",
    "lede": "",
    "edition": "men",
    "emoji": "🔥",
