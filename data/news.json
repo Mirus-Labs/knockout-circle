@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T18:39:50.845Z",
+ "updated": "2026-12-30T19:40:13.566Z",
  "news": [
   {
    "cat": "DAVE.SPORT",
@@ -13,24 +13,24 @@
    "bg": "#1d6f42"
   },
   {
-   "cat": "THE IRISH SUN",
+   "cat": "THE SUN",
    "title": "How Haaland and a 40-year-old broke internet to become footy social media kings",
-   "iso": "2026-12-30T18:03:32.000Z",
-   "link": "https://www.thesun.ie/sport/18136706/haaland-bellingham-social-media-kings/",
+   "iso": "2026-12-30T17:58:00.000Z",
+   "link": "https://www.thesun.co.uk/sport/41562695/haaland-bellingham-social-media-kings/",
    "lede": "FOR too long Cristiano Ronaldo and Lionel Messi have been football’s kings when it’s come to social media. Between them, the pair have a combined 1.1 billion followers on Instagram, and they’re still untouchable in that regard. But, in 2006 these footballers have been the biggest growers – boosted by a blockbuster summer at the World Cup. According to year-end data from Football Benchmark and Sportico, the past 12 months saw the biggest single-year follower explosions in the sport’s history.",
    "edition": "men",
-   "image": "https://www.thesun.ie/wp-content/uploads/sites/3/2026/12/RAS-FOOTBALLS-NEW-SOCIAL-MEDIA-KINGS_OP-3.jpg?quality=90&strip=all&w=1920&h=1080&crop=1",
+   "image": "https://www.thesun.co.uk/wp-content/uploads/2026/12/RAS-FOOTBALLS-NEW-SOCIAL-MEDIA-KINGS_OP-3.jpg?quality=90&strip=all&w=1920&h=1080&crop=1",
    "emoji": "🏆",
    "bg": "#3a2d6b"
   },
   {
-   "cat": "SKY SPORTS",
-   "title": "The best of women's sport in 2027",
-   "iso": "2026-12-30T16:59:26.000Z",
-   "link": "https://www.skysports.com/football/story-telling/13625469/womens-world-cup-british-irish-lions-womens-tour-and-the-womens-ashes-the-unmissable-womens-sporting-events-in-2027",
-   "lede": "Sarina Wiegman’s England tenure has been strewn with success. The 2022 and 2026 European Championship-winning campaigns have inspired a generation of female footballers - and yet, she does not feel her work is done yet. The painful 1-0 defeat to Spain in the 2023 World Cup will still live in the memory of many England fans and is loss they will be keen to avenge at the 2027 World Cup in Brazil. But they are far from the only contenders.",
+   "cat": "KARLOBAG.EU",
+   "title": "Women's Sport in 2027: Brazil World Cup, Historic Lions Tour and Women's Ashes",
+   "iso": "2026-12-30T16:26:52.000Z",
+   "link": "https://karlobag.eu/en/sports/women-s-sport-in-2027-brazil-world-cup-historic-lions-tour-and-women-s-ashes-th8zu/",
+   "lede": "Brazil will host the 2027 FIFA Women's World Cup from 24 June to 25 July, featuring 32 national teams. The calendar also includes the first British & Irish Lions women's tour to New Zealand and the Women's Ashes cricket series between England and Australia. This text was prepared with the help of artificial intelligence tools. AI illustration — this image is not a real photograph and does not depict an actual event.",
    "edition": "women",
-   "image": "https://e0.365dm.com/26/12/1600x900/skysports-womens-sport-2027_7436915.jpg?20261218205327&outputformat=webp",
+   "image": "https://karlobag.eu/images/upload/pw9jc.jpg",
    "emoji": "🏟️",
    "bg": "#7a5b16"
   },
@@ -46,13 +46,13 @@
    "bg": "#7a2424"
   },
   {
-   "cat": "KARLOBAG.EU",
-   "title": "Women's Sport in 2027: Brazil World Cup, Historic Lions Tour and Women's Ashes",
-   "iso": "2026-12-30T16:26:52.000Z",
-   "link": "https://karlobag.eu/en/sports/women-s-sport-in-2027-brazil-world-cup-historic-lions-tour-and-women-s-ashes-th8zu/",
-   "lede": "Brazil will host the 2027 FIFA Women's World Cup from 24 June to 25 July, featuring 32 national teams. The calendar also includes the first British & Irish Lions women's tour to New Zealand and the Women's Ashes cricket series between England and Australia. This text was prepared with the help of artificial intelligence tools. AI illustration — this image is not a real photograph and does not depict an actual event.",
+   "cat": "SKY SPORTS",
+   "title": "The best of women's sport in 2027",
+   "iso": "2026-12-30T16:01:14.000Z",
+   "link": "https://www.skysports.com/football/story-telling/13625469/womens-world-cup-british-and-irish-lions-womens-tour-and-the-womens-ashes-the-unmissable-womens-sporting-events-in-2027",
+   "lede": "Sarina Wiegman’s England tenure has been strewn with success. The 2022 and 2026 European Championship-winning campaigns have inspired a generation of female footballers - and yet, she does not feel her work is done yet. The painful 1-0 defeat to Spain in the 2023 World Cup will still live in the memory of many England fans and is loss they will be keen to avenge at the 2027 World Cup in Brazil. But they are far from the only contenders.",
    "edition": "women",
-   "image": "https://karlobag.eu/images/upload/pw9jc.jpg",
+   "image": "https://e0.365dm.com/26/12/1600x900/skysports-womens-sport-2027_7436915.jpg?20261218205327&outputformat=webp",
    "emoji": "🌎",
    "bg": "#1f4b7a"
   },
@@ -79,13 +79,13 @@
    "bg": "#5b2d6b"
   },
   {
-   "cat": "CURAÇAO CHRONICLE",
-   "title": "Sports Minister Supports Documentary on Curaçao’s Historic World Cup Journey but Lacks Funding",
-   "iso": "2026-12-30T15:39:19.000Z",
-   "link": "https://www.curacaochronicle.com/post/unknown/sports-minister-supports-documentary-on-curacaos-historic-world-cup-journey-but-lacks-funding",
-   "lede": "WILLEMSTAD – Minister of Education, Science, Culture and Sport Sithree van Heydoorn supports the production of a professional documentary capturing Curaçao’s historic journey to the 2026 FIFA World Cup. However, his ministry currently lacks the financial resources to fund the project. The minister made the announcement in response to parliamentary questions submitted by MFK Member of Parliament Ishahier Monte, who previously proposed documenting the national football team's World Cup adventure and preserving its historical significance. Van Heydoorn indicated that he is willing to explore opportunities to support or facilitate the documentary.",
+   "cat": "NICE-MATIN",
+   "title": "\"It Was Obviously a Bad Thing For Us\": Former US Coach Mauricio Pochettino Looks Back on the Balogun Affair at the 2026 World Cup",
+   "iso": "2026-12-30T16:10:05.000Z",
+   "link": "https://www.nicematin.com/en/sports/football/it-was-obviously-a-bad-thing-for-us-former-us-coach-mauricio-pochettino-looks-back-on-the-balogun-affair-at-the-2026-world-cup-10783825",
+   "lede": "Balogun, initially suspended after receiving a red card against Bosnia-Herzegovina, was reinstated in a surprise move following controversial intervention by US President Donald Trump with FIFA. Ultimately, the presence of the striker for the previously undefeated American side did not propel the host country to the expected success against the Belgian Red Devils, who won 4-1 on July 7 in Seattle in the round of 16. \"It was obviously a bad thing for us,\" Pochettino said on Tuesday in Manchester. He left his position as national team coach last month to take the reins of Manchester United in the English Premier League.",
    "edition": "men",
-   "image": "https://www.curacaochronicle.com/media/posts/curacao_blue_wave_spectators.jpg",
+   "image": "https://assets.nicematin.com/articles/10/78/38/25/OG-10783825-1200-800-b4a1004_ftp-1-taqojdxmu7jo-20260228nim4376.jpg?width=1200&crop=3:2,smart&format=auto&quality=75&optimize=medium&upscale=false",
    "emoji": "🧤",
    "bg": "#2f5d2a"
   },
@@ -101,13 +101,13 @@
    "bg": "#1d6f42"
   },
   {
-   "cat": "懂球帝",
-   "title": "Thibau Nys quits Besançon World Cup after two laps with back pain: \"It was my fault\"",
-   "iso": "2026-12-30T14:06:00.000Z",
-   "link": "https://m.dongqiudi.com/en/news/555455",
-   "lede": "Live StreamsLive ScoresTV GuideLatest News. Thibau Nys (Baloise Verzekeringen-Het Poetsbureau Lions) abandoned the cyclocross World Cup in Besançon after only two laps, unable to recover from a crash two days earlier. The Belgian, who is the European cyclocross champion, quickly dropped to ninth on the muddy course in eastern France and was seen walking the technical sections and shaking his head at his team in the pits before withdrawing. It was later reported that Nys was suffering with back problems in the mud, which led to his withdrawal.",
+   "cat": "CURAÇAO CHRONICLE",
+   "title": "Sports Minister Supports Documentary on Curaçao’s Historic World Cup Journey but Lacks Funding",
+   "iso": "2026-12-30T15:39:19.000Z",
+   "link": "https://www.curacaochronicle.com/post/unknown/sports-minister-supports-documentary-on-curacaos-historic-world-cup-journey-but-lacks-funding",
+   "lede": "WILLEMSTAD – Minister of Education, Science, Culture and Sport Sithree van Heydoorn supports the production of a professional documentary capturing Curaçao’s historic journey to the 2026 FIFA World Cup. However, his ministry currently lacks the financial resources to fund the project. The minister made the announcement in response to parliamentary questions submitted by MFK Member of Parliament Ishahier Monte, who previously proposed documenting the national football team's World Cup adventure and preserving its historical significance. Van Heydoorn indicated that he is willing to explore opportunities to support or facilitate the documentary.",
    "edition": "men",
-   "image": "https://mybike.com.co/wp-content/uploads/2026/12/39No-me-lo-esperaba39-Emiel-Verstrynge-se-sorprende-con-el.jpg",
+   "image": "https://www.curacaochronicle.com/media/posts/curacao_blue_wave_spectators.jpg",
    "emoji": "🏆",
    "bg": "#3a2d6b"
   },
@@ -123,10 +123,10 @@
    "bg": "#7a5b16"
   },
   {
-   "cat": "THE NEW YORK TIMES",
-   "title": "Kansas City Current trades Haley Hopkins to Orlando Pride for $400k, sources",
-   "iso": "2026-12-30T17:34:38.000Z",
-   "link": "https://www.nytimes.com/athletic/7898734/2026/12/30/haley-hopkins-kansas-city-current-orlando-pride-trade/",
+   "cat": "IMDB",
+   "title": "The 100 Most-Watched Primetime Telecasts of 2026: Football, World Cup, Oscars — Plus So Many ‘Tracker’ and ‘Marshals’ Episodes",
+   "iso": "2026-12-30T18:36:33.000Z",
+   "link": "https://www.imdb.com/news/ni66172122/?ref_=tt_nwr_2",
    "lede": "",
    "edition": "men",
    "emoji": "🔥",
