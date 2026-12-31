@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:15:42.542Z",
+ "updated": "2026-12-31T21:35:48.322Z",
  "news": [
   {
    "cat": "CBS SPORTS",
@@ -30,7 +30,7 @@
    "link": "https://m.dongqiudi.com/en/news/564732",
    "lede": "Live Cricket ScoresIndia & World Cricket HubLive StreamsLive ScoresTV GuideLatest News. Indian sport faces a high-stakes 2027, headlined by the men's ODI World Cup, the inaugural Women's Champions Trophy on home soil, and a pivotal phase in the qualification race for the 2028 Los Angeles Olympics across several disciplines. The men's ODI World Cup runs from October 2 to November 21 in South Africa, Zimbabwe and Namibia, featuring 14 teams and 57 matches. India are in Group A with defending champions Australia, Pakistan, Afghanistan, Zimbabwe and a qualifier.",
    "edition": "women",
-   "image": "https://m.dongqiudi.com/_zb/og/af.png",
+   "image": "https://i.tribune.com.pk/media/images/11798553782-0/11798553782-0.webp",
    "emoji": "🏟️",
    "bg": "#7a5b16"
   },
@@ -46,13 +46,13 @@
    "bg": "#7a2424"
   },
   {
-   "cat": "STARS AND STRIPES FC",
-   "title": "For the USWNT, is it time to look beyond the NWSL?",
-   "iso": "2026-12-31T16:51:51.000Z",
-   "link": "https://www.starsandstripesfc.com/uswnt-news/47603/for-the-uswnt-is-it-time-to-look-beyond-the-nwsl",
-   "lede": "As the 2027 World Cup looms the NWSL offseason has been in full swing. Several names on the USWNT have moved to new teams within the league, decisions that illustrate the path to Brazil that the team is taking. So far this offseason Michelle Cooper and Mandy McGlynn have moved to new teams while Mallory Swanson elected to stay with Chicago. For Cooper, the move set a record transfer of $1.6 million within the league showing her value in the domestic league.",
+   "cat": "懂球帝",
+   "title": "Ekiti First Lady Honours Flamingos Defender Success Adesuyi After World Cup",
+   "iso": "2026-12-31T19:40:00.000Z",
+   "link": "https://m.dongqiudi.com/en/article/100113935",
+   "lede": "Live StreamsLive scoresFootball on TVTop picksOdds. Professor Olayemi Oyebanji, the First Lady of Ekiti State, has paid tribute to Nigeria U-17 women's national team defender Success Elizabeth Adesuyi after her performances for the Flamingos at the FIFA U-17 Women’s World Cup in Morocco. According to Sports247, Oyebanji hosted the young player in Ikogosi-Ekiti, stating that her accomplishments have brought pride to both Ekiti State and the nation. Reflecting on the defender's rise from Ipoti-Ekiti to global recognition, the First Lady emphasized the personal qualities behind her success.",
    "edition": "women",
-   "image": "https://platform.starsandstripesfc.com/wp-content/uploads/sites/151/2026/12/gettyimages-2309122180.jpg?quality=90&strip=all&crop=0%2C10.737892056687%2C100%2C78.524215886627&w=1200",
+   "image": "https://bdimg7.qunliao.info/fastdfs7/M00/55/49/1200x-/-/-/rBUBsmsP_uOABSNHAAJq0sNWCGg549.jpg",
    "emoji": "🌎",
    "bg": "#1f4b7a"
   },
@@ -68,13 +68,13 @@
    "bg": "#0c5c2e"
   },
   {
-   "cat": "懂球帝",
-   "title": "Ekiti First Lady Honours Flamingos Defender Success Adesuyi After World Cup",
-   "iso": "2026-12-31T19:40:00.000Z",
-   "link": "https://m.dongqiudi.com/en/article/100113935",
-   "lede": "Live StreamsLive scoresFootball on TVTop picksOdds. Professor Olayemi Oyebanji, the First Lady of Ekiti State, has paid tribute to Nigeria U-17 women's national team defender Success Elizabeth Adesuyi after her performances for the Flamingos at the FIFA U-17 Women’s World Cup in Morocco. According to Sports247, Oyebanji hosted the young player in Ikogosi-Ekiti, stating that her accomplishments have brought pride to both Ekiti State and the nation. Reflecting on the defender's rise from Ipoti-Ekiti to global recognition, the First Lady emphasized the personal qualities behind her success.",
+   "cat": "ONWARD STATE",
+   "title": "Penn State Women’s Soccer Defender Lily Boyden Signs With NWSL’s Washington Spirit",
+   "iso": "2026-12-31T19:08:50.000Z",
+   "link": "https://onwardstate.com/2026/12/31/penn-state-womens-soccer-defender-lily-boyden-signs-with-nwsls-washington-spirit/",
+   "lede": "Boyden is the 39th Nittany Lion to join the NWSL.",
    "edition": "women",
-   "image": "https://bdimg7.qunliao.info/fastdfs7/M00/55/49/1200x-/-/-/rBUBsmsP_uOABSNHAAJq0sNWCGg549.jpg",
+   "image": "https://cdn.onwardstate.com/uploads/2026/10/CMG_20261017092-1-scaled.jpg",
    "emoji": "📣",
    "bg": "#5b2d6b"
   },
@@ -90,13 +90,12 @@
    "bg": "#2f5d2a"
   },
   {
-   "cat": "ONWARD STATE",
-   "title": "Penn State Women’s Soccer Defender Lily Boyden Signs With NWSL’s Washington Spirit",
-   "iso": "2026-12-31T19:08:50.000Z",
-   "link": "https://onwardstate.com/2026/12/31/penn-state-womens-soccer-defender-lily-boyden-signs-with-nwsls-washington-spirit/",
-   "lede": "Boyden is the 39th Nittany Lion to join the NWSL.",
+   "cat": "VOLLEYBALL WORLD",
+   "title": "To be decided vs To be decided – Women's World Cup 2027",
+   "iso": "2026-12-31T17:39:02.000Z",
+   "link": "https://www.volleyballworld.com/volleyball/competitions/women-world-cup/matches/30735",
+   "lede": "",
    "edition": "women",
-   "image": "https://cdn.onwardstate.com/uploads/2026/10/CMG_20261017092-1-scaled.jpg",
    "emoji": "⚽",
    "bg": "#1d6f42"
   },
@@ -112,23 +111,24 @@
    "bg": "#3a2d6b"
   },
   {
-   "cat": "NEW AGE BD",
-   "title": "BKSP hits Siraj for six in Women’s Football League",
-   "iso": "2026-12-31T18:00:00.000Z",
-   "link": "https://www.newagebd.net/post/football/329474/bksp-hits-siraj-for-six-in-womens-football-league",
-   "lede": "",
+   "cat": "YAHOO SPORTS",
+   "title": "For the USWNT, is it time to look beyond the NWSL?",
+   "iso": "2026-12-31T16:51:51.000Z",
+   "link": "https://sports.yahoo.com/womens-college-basketball/articles/uswnt-time-look-beyond-nwsl-165151404.html",
+   "lede": "Are consistent minutes at home enough, or does the USWNT need more of its top players tested in Europe?",
    "edition": "women",
+   "image": "https://s.yimg.com/lo/mysterio/api/76b7b8a404d89abbcd066c07d332d95f239fee9c01d704f8096141bd432266a8/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F47efdc491bc8c3fe2cb523068b81b67f.jpg",
    "emoji": "🏟️",
    "bg": "#7a5b16"
   },
   {
-   "cat": "HIIRAAN ONLINE",
-   "title": "Somali referee handed historic UEFA appointment after being barred from World Cup",
-   "iso": "2026-12-31T17:31:38.000Z",
-   "link": "https://www.hiiraan.com/sports4/2026/Dec/206949/somali_referee_handed_historic_uefa_appointment_after_being_barred_from_world_cup.aspx",
-   "lede": "By Philip Buckingham Tuesday December 8, 2026. Omar Artan took charge of the UEFA Super Cup final between Paris Saint-Germain and Aston Villa this season. Alex Grimm / Getty Images. Omar Artan, the Somali referee denied entry to the United States for the World Cup this summer, will get the opportunity to further his career with UEFA after being appointed to officiate in the Conference League this week.",
+   "cat": "懂球帝",
+   "title": "Gosau eyes World Cup classic after 7,500 fans attend debut; Ljutic and Shiffrin win",
+   "iso": "2026-12-31T18:03:00.000Z",
+   "link": "https://m.dongqiudi.com/en/news/565158",
+   "lede": "Live StreamsLive ScoresTV GuideLatest News. The alpine Ski World Cup held a successful premiere in Gosau/Dachstein West, and the Austrian Ski Association (ÖSV) wants to anchor the venue firmly in the calendar. Under the plan, Gosau would alternate with Semmering, hosting a women's giant slalom and a slalom every two years between Christmas and New Year. \"I believe Gosau has what it takes to become a classic.",
    "edition": "men",
-   "image": "https://www.hiiraan.com/uploads/2026/12/1796716634omar.png",
+   "image": "https://imgl.krone.at/scaled/4428839/v861750/og_image.jpg",
    "emoji": "🔥",
    "bg": "#7a2424"
   }
