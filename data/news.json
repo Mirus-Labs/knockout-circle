@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T02:01:06.879Z",
+ "updated": "2027-01-01T02:13:05.535Z",
  "news": [
   {
    "cat": "매일경제",
@@ -13,36 +13,14 @@
    "bg": "#1d6f42"
   },
   {
-   "cat": "SKY SPORTS",
-   "title": "Sky Sports football Christmas quiz: Test your knowledge on Premier League, transfers, World Cup and more from 2026",
-   "iso": "2027-01-01T00:36:37.000Z",
-   "link": "https://www.skysports.com/football/news/13624988/sky-sports-football-christmas-quiz-test-your-knowledge-on-premier-league-transfers-world-cup-and-more-from-2026",
-   "lede": "The festive season is upon us - but how much can you remember from football over the last 12 months? There was plenty to get stuck in to in 2026 - from Arsenal's Premier League win and Alexia Putellas' star arrival in the WSL to a huge World Cup in the USA, Mexico and Canada. Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream PL games with no contract 📺 There have also been some bumper transfer windows, with incomings and outgoings of players, managers and teams, with Sky Sports bringing you all the action.",
-   "edition": "men",
-   "image": "https://e0.365dm.com/26/12/1600x900/skysports-eoy-eoy-2026-end-of-year_7435780.jpg?20261217161419&outputformat=webp",
-   "emoji": "🏆",
-   "bg": "#3a2d6b"
-  },
-  {
-   "cat": "懂球帝",
-   "title": "Trần Anh Tú: Vietnam women's futsal World Cup ticket \"not easy\" as Thái Sơn Nam win fifth title",
-   "iso": "2026-12-31T18:48:00.000Z",
-   "link": "https://m.dongqiudi.com/en/news/565475",
-   "lede": "Live StreamsLive ScoresTV GuideBest PicksOddsAcca TipsATS Table. Vietnam Football Federation (VFF) vice president Trần Anh Tú has said that securing a ticket to the women's futsal World Cup is not a simple target for Vietnam. Speaking on the sidelines of the awards ceremony for Thái Sơn Nam women's team, he set out a step-by-step approach beginning with AIMAG 2026. \"Getting a ticket to the women's futsal World Cup is not easy.",
-   "edition": "women",
-   "image": "https://vcdn1-thethao.vnecdn.net/2026/12/31/1796993470307aa81b787399344398-6284-9578-1798696280.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=gkyoyJV-OKn78dClT7k-sg",
-   "emoji": "🏟️",
-   "bg": "#7a5b16"
-  },
-  {
    "cat": "GOAL.COM",
    "title": "Celia Balf",
    "iso": "2027-01-01T00:04:38.000Z",
    "link": "https://www.goal.com/en-us/author/celia-balf/19/blt96c9f944c7ae868a",
    "lede": "In the first match in USL Super League history, Carolina Ascent defeat visitors DC Power, 1-0. Ahead of the USL Super League's inaugural season, INDIVISA ranks the eight teams. 'Triple Espresso' the self-proclaimed nickname for the U.S. front line trio of Rodman, Smith and Swanson. The Selecao are through to the final after shocking the reigning World Champions in Olympic semifinal.",
    "edition": "men",
-   "emoji": "🔥",
-   "bg": "#7a2424"
+   "emoji": "🏆",
+   "bg": "#3a2d6b"
   },
   {
    "cat": "CBS SPORTS",
@@ -52,6 +30,28 @@
    "lede": "It's been one heck of a year for soccer. The biggest-ever World Cup was won by Spain after an avalanche of games and water breaks, Mikel Arteta's Arsenal finally broke through to win the Premier League (before losing a penalty shootout to hand Paris Saint-Germain a second straight Champions League title). Mauricio Pochettino's tenure with the U.S. men's national team came to an abrupt end when he left to lead Manchester United following an unexpectedly turbulent run at the World Cup, where the controversial overturn of Folarin Balogun's red card may have contributed to Belgium's fiery ouster of the Stars and Stripes. Emma Hayes hit her first speed bump as USWNT coach when Jamaica defeated the Americans in the Concacaf W Championship, a result that dropped the U.S. to fourth in FIFA's global rankings.",
    "edition": "women",
    "image": "https://sportshub.cbsistatic.com/i/r/2026/12/31/1632477d-e357-492c-9624-f234e0762e00/thumbnail/1200x675/c21ebea973ded9269fa31b748810639e/soccerboldpredicitons.jpg",
+   "emoji": "🏟️",
+   "bg": "#7a5b16"
+  },
+  {
+   "cat": "SKY SPORTS",
+   "title": "Sky Sports football Christmas quiz: Test your knowledge on Premier League, transfers, World Cup and more from 2026",
+   "iso": "2026-12-31T23:38:27.000Z",
+   "link": "https://www.skysports.com/football/news/13624988/sky-sports-football-christmas-quiz-test-your-knowledge-on-premier-league-transfers-world-cup-and-more-from-2026",
+   "lede": "The festive season is upon us - but how much can you remember from football over the last 12 months? There was plenty to get stuck in to in 2026 - from Arsenal's Premier League win and Alexia Putellas' star arrival in the WSL to a huge World Cup in the USA, Mexico and Canada. Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream PL games with no contract 📺 There have also been some bumper transfer windows, with incomings and outgoings of players, managers and teams, with Sky Sports bringing you all the action.",
+   "edition": "men",
+   "image": "https://e0.365dm.com/26/12/1600x900/skysports-eoy-eoy-2026-end-of-year_7435780.jpg?20261217161419&outputformat=webp",
+   "emoji": "🔥",
+   "bg": "#7a2424"
+  },
+  {
+   "cat": "STARS AND STRIPES FC",
+   "title": "For the USWNT, is it time to look beyond the NWSL?",
+   "iso": "2026-12-31T16:51:51.000Z",
+   "link": "https://www.starsandstripesfc.com/uswnt-news/47603/for-the-uswnt-is-it-time-to-look-beyond-the-nwsl",
+   "lede": "As the 2027 World Cup looms the NWSL offseason has been in full swing. Several names on the USWNT have moved to new teams within the league, decisions that illustrate the path to Brazil that the team is taking. So far this offseason Michelle Cooper and Mandy McGlynn have moved to new teams while Mallory Swanson elected to stay with Chicago. For Cooper, the move set a record transfer of $1.6 million within the league showing her value in the domestic league.",
+   "edition": "women",
+   "image": "https://platform.starsandstripesfc.com/wp-content/uploads/sites/151/2026/12/gettyimages-2309122180.jpg?quality=90&strip=all&crop=0%2C10.737892056687%2C100%2C78.524215886627&w=1200",
    "emoji": "🌎",
    "bg": "#1f4b7a"
   },
@@ -67,13 +67,12 @@
    "bg": "#0c5c2e"
   },
   {
-   "cat": "懂球帝",
-   "title": "India's 2027: Kohli and Rohit's ODI World Cup swansong, Women's Champions Trophy at home",
-   "iso": "2026-12-31T17:04:00.000Z",
-   "link": "https://m.dongqiudi.com/en/news/564732",
-   "lede": "Live Cricket ScoresIndia & World Cricket HubLive StreamsLive ScoresTV GuideLatest News. Indian sport faces a high-stakes 2027, headlined by the men's ODI World Cup, the inaugural Women's Champions Trophy on home soil, and a pivotal phase in the qualification race for the 2028 Los Angeles Olympics across several disciplines. The men's ODI World Cup runs from October 2 to November 21 in South Africa, Zimbabwe and Namibia, featuring 14 teams and 57 matches. India are in Group A with defending champions Australia, Pakistan, Afghanistan, Zimbabwe and a qualifier.",
+   "cat": "VOLLEYBALL WORLD",
+   "title": "To be decided vs To be decided – Women's World Cup 2027",
+   "iso": "2026-12-31T23:06:40.000Z",
+   "link": "https://www.volleyballworld.com/volleyball/competitions/women-world-cup/matches/30744",
+   "lede": "",
    "edition": "women",
-   "image": "https://cdn.punchng.com/wp-content/uploads/2026/12/31235408/Screenshot-2026-12-31-235335_1798757648-1200x630.webp",
    "emoji": "📣",
    "bg": "#5b2d6b"
   },
@@ -89,13 +88,13 @@
    "bg": "#2f5d2a"
   },
   {
-   "cat": "STARS AND STRIPES FC",
-   "title": "For the USWNT, is it time to look beyond the NWSL?",
-   "iso": "2026-12-31T16:51:51.000Z",
-   "link": "https://www.starsandstripesfc.com/uswnt-news/47603/for-the-uswnt-is-it-time-to-look-beyond-the-nwsl",
-   "lede": "As the 2027 World Cup looms the NWSL offseason has been in full swing. Several names on the USWNT have moved to new teams within the league, decisions that illustrate the path to Brazil that the team is taking. So far this offseason Michelle Cooper and Mandy McGlynn have moved to new teams while Mallory Swanson elected to stay with Chicago. For Cooper, the move set a record transfer of $1.6 million within the league showing her value in the domestic league.",
+   "cat": "ONWARD STATE",
+   "title": "Penn State Women’s Soccer Defender Lily Boyden Signs With NWSL’s Washington Spirit",
+   "iso": "2026-12-31T19:08:50.000Z",
+   "link": "https://onwardstate.com/2026/12/31/penn-state-womens-soccer-defender-lily-boyden-signs-with-nwsls-washington-spirit/",
+   "lede": "Boyden is the 39th Nittany Lion to join the NWSL.",
    "edition": "women",
-   "image": "https://platform.starsandstripesfc.com/wp-content/uploads/sites/151/2026/12/gettyimages-2309122180.jpg?quality=90&strip=all&crop=0%2C10.737892056687%2C100%2C78.524215886627&w=1200",
+   "image": "https://cdn.onwardstate.com/uploads/2026/10/CMG_20261017092-1-scaled.jpg",
    "emoji": "⚽",
    "bg": "#1d6f42"
   },
@@ -111,10 +110,10 @@
    "bg": "#3a2d6b"
   },
   {
-   "cat": "VOLLEYBALL WORLD",
-   "title": "To be decided vs To be decided – Women's World Cup 2027",
-   "iso": "2026-12-31T23:06:40.000Z",
-   "link": "https://www.volleyballworld.com/volleyball/competitions/women-world-cup/matches/30744",
+   "cat": "懂球帝",
+   "title": "Trần Anh Tú: Vietnam women's futsal World Cup ticket \"not easy\" as Thái Sơn Nam win fifth title",
+   "iso": "2026-12-31T18:48:00.000Z",
+   "link": "https://m.dongqiudi.com/en/news/565475",
    "lede": "",
    "edition": "women",
    "emoji": "🏟️",
