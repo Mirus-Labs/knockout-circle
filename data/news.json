@@ -1,6 +1,72 @@
 {
- "updated": "2027-01-01T18:17:21.123Z",
+ "updated": "2027-01-01T23:28:41.815Z",
  "news": [
+  {
+   "cat": "NEW YORK POST",
+   "title": "NWSL star reveals death of sister in emotional post",
+   "iso": "2027-01-01T21:23:00.000Z",
+   "link": "https://nypost.com/2027/01/01/sports/nwsl-star-reveals-death-of-sister-in-emotional-post/",
+   "lede": "See more of our coverage in your search results. An NWSL star revealed the emotional anguish she has been going through, revealing that she lost her “sweet baby sister” nearly two months ago. Washington Spirit and U.S. women’s national team forward Tara Rudd, 27, shared a heartbreaking New Year’s Eve post on social media about her younger sister, Kaitlyn Delaney McKeown Clark, who died on Nov. 4 at the age of just 25. Rudd shared several photos and a video of herself with her sister.",
+   "edition": "women",
+   "image": "https://nypost.com/wp-content/uploads/sites/2/2027/01/153464870.jpg?quality=75&strip=all&w=1200",
+   "emoji": "⚽",
+   "bg": "#1d6f42"
+  },
+  {
+   "cat": "NZ HERALD",
+   "title": "The standout Kiwi who lit up the football field – and those left wanting",
+   "iso": "2027-01-01T21:05:11.000Z",
+   "link": "https://www.nzherald.co.nz/sport/football/football-world-cup/fifa-world-cup-all-whites-report-card-finn-surman-breakout-sarpreet-singh-struggles-michael-burgess/premium/TM5M2O7DYFHGDF7OBZ2XSBQNZ4/",
+   "lede": "OPINION: Who rose to the occasion when the All Whites took to the field at the World Cup? As we look back on 2026, we’re republishing some of the NZ Herald’s best stories of the year. This was one of them - it was first published on July 2, 2026.... New Zealand's group also includes North Korea and Austria or El Salvador.",
+   "edition": "men",
+   "image": "https://www.nzherald.co.nz/resizer/v2/FFCOCLNIZRDSNCITQKASU2WCIM.gif?auth=11c4a80728ff7be2d2f585d06293f8d9befead4ced56ffe02b76274fdf03e3d4&width=1200&height=675&quality=70&smart=true",
+   "emoji": "🏆",
+   "bg": "#3a2d6b"
+  },
+  {
+   "cat": "懂球帝",
+   "title": "Braathen Leads Odermatt and Colturi Tops Women's Standings as Alpine World Cup January Begins",
+   "iso": "2027-01-01T21:02:00.000Z",
+   "link": "https://m.dongqiudi.com/en/news/572958",
+   "lede": "Live StreamsLive ScoresTV GuideLatest News. The Alpine Ski World Cup enters its most intense phase in January, with a packed calendar of classic races, legendary runs, spectacular descents and slaloms that could reshape the standings, Quotidiano Sportivo reported on December 30, 2026. The season has two clear leaders. In the men's race, Brazil's Lucas Pinheiro Braathen sits ahead of Marco Odermatt, a duel expected to continue through the season.",
+   "edition": "women",
+   "image": "https://sport.quotidiano.net/image-service/view/acePublic/alias/contentid/ZWNmYWY1MzgtOTZlOC00/0/sci-paris-3-o-in-discesa-wengen-e-rivince-odermatt.webp?f=16%3A9&q=0.75&w=1200",
+   "emoji": "🏟️",
+   "bg": "#7a5b16"
+  },
+  {
+   "cat": "懂球帝",
+   "title": "Kanitkar hails Kohli and Rohit as India's batting coach plots 2027 World Cup path",
+   "iso": "2027-01-01T21:02:00.000Z",
+   "link": "https://m.dongqiudi.com/en/news/572931",
+   "lede": "Live Cricket ScoresIndia & World Cricket HubLive StreamsLive ScoresTV GuideLatest News. India batting coach Hrishikesh Kanitkar said the team is approaching the 2027 Men's Cricket World Cup one series at a time, speaking to the media before the first ODI against Zimbabwe. He said consistency across departments is what builds readiness for a major tournament. \"We take it one series at a time,\" Kanitkar said.",
+   "edition": "men",
+   "image": "https://www.spaziotennis.com/wp-content/uploads/2026/11/Daniil-Medvedev-Foto-ZUMAPRESS.com_ipa-agency.net_-scaled-e1794955396698.jpg",
+   "emoji": "🔥",
+   "bg": "#7a2424"
+  },
+  {
+   "cat": "DIGG",
+   "title": "NWSL: Utah Royals sign Ashley Hatch through 2029",
+   "iso": "2027-01-01T17:42:01.000Z",
+   "link": "https://digg.com/sports/aagb5w3v",
+   "lede": "The Athletic reports Utah acquired Hatch from the Washington Spirit in exchange for an international roster spot. A decade after graduating from BYU, Ashley Hatch is returning to Utah as a Royal, The Athletic reports. The NWSL announced her signing through 2029, while The Athletic reports that Washington receives an international roster spot in the deal.",
+   "edition": "women",
+   "image": "https://digg.com/sports/aagb5w3v/opengraph-image?d05e320490a96d63",
+   "emoji": "🌎",
+   "bg": "#1f4b7a"
+  },
+  {
+   "cat": "3NEWS",
+   "title": "Ibrahim Adamu plays football on one crutch and wants to join Ghana's world champions",
+   "iso": "2027-01-01T20:23:00.000Z",
+   "link": "https://3news.com/sports/football/ibrahim-adamu-one-crutch-footballer-obuasi-black-challenge",
+   "lede": "The 19-year-old plays midfield for a youth team in Obuasi. Ghana's amputee World Cup win has given him a new target. Ibrahim Adamu plays midfield on one crutch for a youth team in Obuasi, alongside able-bodied teammates. Now the 19-year-old wants to play for Ghana.",
+   "edition": "men",
+   "image": "https://media.3news.com/ibrahim-adamu-one-crutch-obuasi-1200x630.jpg",
+   "emoji": "🎯",
+   "bg": "#0c5c2e"
+  },
   {
    "cat": "SPORT NEWS AFRICA",
    "title": "2027 sports calendar: AFCON, Women's World Cup and rugby headline a packed year",
@@ -9,19 +75,18 @@
    "lede": "The year 2027 promises a packed calendar for world sport. From the Africa Cup of Nations in Kenya, Tanzania and Uganda to the Women's World Cup in Brazil, the basketball and rugby World Cups and major tennis and athletics competitions, fans will have plenty to follow. Here are the main events over the next twelve months. Rieltony LOUBOKO · Author profile · 01/01/2027 13:25 UTC.",
    "edition": "women",
    "image": "https://sportnewsafrica.com/cms/media/g/newsroom-8f434bb16b474415a41846b1018f17f7.webp",
-   "emoji": "⚽",
-   "bg": "#1d6f42"
+   "emoji": "📣",
+   "bg": "#5b2d6b"
   },
   {
-   "cat": "ORLANDO CITY",
-   "title": "The 2026-27 offseason transaction tracker",
-   "iso": "2027-01-01T18:02:44.000Z",
-   "link": "https://www.orlandocitysc.com/pride/news/the-2026-27-offseason-transaction-tracker",
-   "lede": "Check back periodically to make sure you don't miss a single move during the 2026-27 NWSL offseason. January 1st: Acquired forward Haley Hopkins from the Kansas City Current in exchange for $400,000 in intraleague transfer funds and a 2027 international roster spot. December 28th: Signed midfielder Evelina Duljan through the 2029 NWSL season. December 21st: Signed midfielder Kaleigh McPherson through the 2029 NWSL season, with a mutual option for the 2030 season.",
+   "cat": "THE NEW YORK TIMES",
+   "title": "Georgia’s Rasean Dinkins appears to celebrate interception with handcuff motion, 1 week after arrest",
+   "iso": "2027-01-01T22:22:33.000Z",
+   "link": "https://www.nytimes.com/athletic/7902745/2027/01/01/rasean-dinkins-celebration-georgia-byu-cfp/",
+   "lede": "",
    "edition": "men",
-   "image": "https://images.mlssoccer.com/image/private/t_editorial_landscape_3_4_desktop/mls-orl/bq79k4wfek4onti3bhss.png",
-   "emoji": "🏆",
-   "bg": "#3a2d6b"
+   "emoji": "🧤",
+   "bg": "#2f5d2a"
   },
   {
    "cat": "懂球帝",
@@ -31,19 +96,18 @@
    "lede": "Live StreamsLive ScoresTV GuideBest PicksOddsAcca TipsATS Table. The 2027 football calendar will be filled with major tournaments even without a men's World Cup or European Championship. The Africa Cup of Nations, the Women's World Cup and the Asian Cup headline the year, alongside the Champions League final and continental club competitions. The Spanish Super Cup opens the year's big events, with Istanbul hosting Barcelona, Real Madrid, Atletico Madrid and Real Sociedad from 2 to 7 February at the Ataturk Olympic Stadium.",
    "edition": "women",
    "image": "https://bdimg7.qunliao.info/fastdfs7/M00/F4/55/1200x-/-/-/rBUC6GsyOjSAJXmXAADyvRXJ1w8002.jpg",
-   "emoji": "🏟️",
-   "bg": "#7a5b16"
+   "emoji": "⚽",
+   "bg": "#1d6f42"
   },
   {
-   "cat": "REAL SALT LAKE",
-   "title": "URFC Acquires Washington Spirit Forward Ashley Hatch Through 2029 in Trade for International Roster Spot",
-   "iso": "2027-01-01T17:00:07.000Z",
-   "link": "https://www.rsl.com/utahroyals/news/urfc-acquires-washington-spirit-forward-ashley-hatch-through-2029-in-trade-for-international-roster-spot",
-   "lede": "HERRIMAN, Utah (Friday, January 1, 2026) - Utah Royals FC announced today a trade with the Washington Spirit for veteran forward Ashley Hatch through the 2029 NWSL season for an international roster spot.“. I’m thrilled to be back in Utah and to officially join the Utah Royals,” said Hatch. “Utah has always meant so much to me, and seeing what the club is building right now is exciting. I can’t wait to get started with this amazing group of players and be part of the Royals family!”",
+   "cat": "ESPN PHILIPPINES",
+   "title": "Chicago Stars FC Scores, Stats and Highlights",
+   "iso": "2027-01-01T22:06:11.000Z",
+   "link": "http://www.espn.ph/football/team/_/id/15360",
+   "lede": "",
    "edition": "men",
-   "image": "https://images.mlssoccer.com/image/private/t_editorial_landscape_3_4_desktop/mls-rsl/kl7wzuvfyrqiabeedtkz.png",
-   "emoji": "🔥",
-   "bg": "#7a2424"
+   "emoji": "🏆",
+   "bg": "#3a2d6b"
   },
   {
    "cat": "懂球帝",
@@ -52,83 +116,18 @@
    "link": "https://m.dongqiudi.com/en/news/569706",
    "lede": "Live StreamsLive ScoresTV GuideBest PicksOddsAcca TipsATS Table. FIFA has confirmed its 2027 calendar, featuring seven major international competitions headlined by the Women's World Cup in Brazil, according to the governing body's website on Friday. The tournaments will bring together national teams and clubs from across continents, with Brazil, Morocco, Qatar, El Salvador, Azerbaijan, Uzbekistan and the United States among the host destinations. The Women's World Cup will run from June 24 to July 25 in Brazil, marking the first time the tournament is staged in South America.",
    "edition": "women",
-   "image": "https://m.dongqiudi.com/_zb/img/vcg/VCG31N2310125793.jpg",
-   "emoji": "🌎",
-   "bg": "#1f4b7a"
-  },
-  {
-   "cat": "懂球帝",
-   "title": "Pokljuka World Cup schedule flipped: relays Saturday, Vittozzi and Giacomel sprints Sunday",
-   "iso": "2027-01-01T15:53:00.000Z",
-   "link": "https://m.dongqiudi.com/en/news/571028",
-   "lede": "Live StreamsLive ScoresTV GuideLatest News. The biathlon World Cup returns after a three-week break, but the programme for the Pokljuka stage has been reorganised because of heavy snow forecast in the Slovenian venue over the weekend of 2-3 January. Organisers have reversed the scheduled races, moving the two relays to Saturday and postponing the two sprints to Sunday. Under the new schedule, the men's relay starts at 11.25 on Saturday and the women's relay at 14.10.",
-   "edition": "men",
-   "image": "https://m.dongqiudi.com/_zb/og/comp-61.png",
-   "emoji": "🎯",
-   "bg": "#0c5c2e"
-  },
-  {
-   "cat": "PUNCH NEWSPAPERS",
-   "title": "FULL LIST: Women’s World Cup, seven other FIFA tournaments scheduled for 2027",
-   "iso": "2027-01-01T11:46:37.000Z",
-   "link": "https://punchng.com/full-list-womens-world-cup-seven-other-fifa-tournaments-scheduled-for-2027/",
-   "lede": "The 2027 FIFA calendar will feature seven major international competitions, headlined by the Women’s World Cup in Brazil, alongside youth tournaments, beach soccer and the Women’s Champions Cup. According to reports on FIFA’s website on Friday, the competitions will bring together national teams and clubs from different continents, with Brazil, Morocco, Qatar, El Salvador, Azerbaijan, Uzbekistan and the United States among the host destinations. The FIFA Women’s World Cup will take centre stage from June 24 to July 25 in Brazil, marking the first time the tournament will be held in South America. A total of 32 countries will compete for the title, with defending champions Spain drawn in Group C and 2023 runners-up England placed in Group B.",
-   "edition": "women",
-   "image": "https://cdn.punchng.com/wp-content/uploads/2016/07/25020434/FIFA-PRESIDENT-Mr.-Gianni-Infantino.jpg",
-   "emoji": "📣",
-   "bg": "#5b2d6b"
-  },
-  {
-   "cat": "RFI",
-   "title": "From the Dakar Rally to the Rugby World Cup, 15 sporting events to watch in 2027",
-   "iso": "2027-01-01T15:27:25.000Z",
-   "link": "https://www.rfi.fr/en/sports/20270101-from-the-dakar-rally-to-the-rugby-world-cup-15-sporting-events-to-watch-in-2027",
-   "lede": "The Dakar Rally returns to Africa for the first time in 20 years in January – kicking off a sporting year that will see France chase their first World Cup titles in women's football, men's basketball and men's rugby. Senegal will defend their African football crown, while Paris Saint-Germain chase a third straight Champions League title. Initially scheduled to take place in Saudi Arabia, the 2027 Dakar Rally has moved to Portugal and Morocco because of security concerns in the Middle East. The 7,824km route will take competitors from southern Portugal to Marrakech in Morocco, passing through Bouarfa, Zagora and Agadir between 9 and 23 January.",
-   "edition": "men",
-   "image": "https://s.rfi.fr/media/display/985121bc-d1f0-11f1-9512-4d317af013fd/w:1280/p:16x9/psg-5.jpg",
-   "emoji": "🧤",
-   "bg": "#2f5d2a"
-  },
-  {
-   "cat": "HOWL.LINK",
-   "title": "Nike Germany Women 2027 Women's World Cup Away Kit Leaked - Long-Sleeve Version",
-   "iso": "2027-01-01T10:35:51.000Z",
-   "link": "https://t.co/VZdrluGz64",
-   "lede": "Update - Jan 1, 2027: Footy Headlines can leak the new images of Germany's 2027 women's away kit in the long-sleeve version. Big thanks to @vladieboi. Update - Dec 29, 2026: Footy Headlines can provide you with a full look at the Nike Germany 2027 women's away shirt. Update - Dec 9, 2026: Confirming our leak, the Nike Germany 2027 women's away kit has been spotted in store by Active_Mud_7138.",
-   "edition": "women",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhT5p6iugMxZrv5Pxm394g4HfzupHNBQkspmLBPNEt_jd67GUnl0HJ_QYLtQ3ngTHImJt0ZVKyzA8ZQvRVCIhELgEiMtW_-WQj0X7C53vVWfeWJdpGn8VyOEfCLgHZtVLs6RVrkE1BinSjHV6PvdYgykzAs7G5isZwkX9Huh1Ub7N363rj4qBGkQiNNuK8/s0/dfb-2027-away-women%2520%25281%2529.jpg",
-   "emoji": "⚽",
-   "bg": "#1d6f42"
-  },
-  {
-   "cat": "AFRIK-FOOT",
-   "title": "Super Falcons & Nigeria to miss World Cup and 5 other major tournaments in 2027",
-   "iso": "2027-01-01T15:23:05.000Z",
-   "link": "https://www.afrik-foot.com/en-ng/super-falcons-nigeria-world-cup-2027",
-   "lede": "Published on 1 Jan 2027 at 16:23 by Kelvin Omachonu. The new year 2027 is here, and of course, just like every other year, Nigeria’s Super Falcons, Super Eagles, Flying Eagles, and all other cadres of the national team will be in action. But unfortunately, Nigerian football is heading into a difficult 2027, as the Super Falcons, Flying Eagles, Golden Eaglets and Super Sand Eagles set to miss six major international competitions due to a series of disappointing qualification campaigns. Recall that last year, the Super Eagles failed to qualify for the 2026 FIFA World Cup, in what was a tough blow for Nigerian football.",
-   "edition": "men",
-   "image": "https://www.afrik-foot.com/en-ng/thumbor/_EtB0hGhO9BfxZkSqQTa-OVJE4o=/1200x630/smart/filters:format(webp)/https%3A%2F%2Fmedia.afrik-foot.com%2Fen-ng%2F2026%2F10%2Fimago1080475914h.jpg",
-   "emoji": "🏆",
-   "bg": "#3a2d6b"
-  },
-  {
-   "cat": "재경일보",
-   "title": "South Korean football in 2027: A series of major stages from the Women's World Cup to the Asian Cup",
-   "iso": "2027-01-01T08:30:06.000Z",
-   "link": "https://news.jkn.co.kr/editions/english/post/1219915",
-   "lede": "The South Korean women's national football team competing against Australia in the 2026 AFC Women's Asian Cup (file photo) (Photo: YouTube 'Coupang Play Sports' channel screen). In 2027, South Korean football will host a series of events, including the Women's World Cup and the Men's Asian Cup, as well as Olympic qualifiers and age-group international tournaments. The women's national team will prepare for the World Cup with the SheBelieves Cup, while the men's national team will challenge for its first Asian Cup title in 67 years. The South Korean women's national team, led by head coach Shin Sang-woo, will participate in the SheBelieves Cup, a four-nation friendly tournament held in the United States in February 2027.",
-   "edition": "women",
-   "image": "https://images.jkn.co.kr/data/images/full/119/72/1197211.jpg?v=1798784939&width=1200&aspect_ratio=40:21",
+   "image": "https://lncimg.lance.com.br/cdn-cgi/image/width=1200,height=630,quality=75,fit=cover,format=webp/uploads/2026/12/trofeu-copa-mundo-feminina-aspect-ratio-512-320-2.jpg",
    "emoji": "🏟️",
    "bg": "#7a5b16"
   },
   {
-   "cat": "THE NEW YORK TIMES",
-   "title": "Baylor-Missouri on-field fight leads to 8 ejections near end of Texas Bowl",
-   "iso": "2027-01-01T18:00:40.000Z",
-   "link": "https://www.nytimes.com/athletic/7901962/2027/01/01/baylor-missouri-fight-texas-bowl-multiple-ejections/",
-   "lede": "",
+   "cat": "FOOTBALL GROUND GUIDE",
+   "title": "2002 World Cup stadium chosen as ‘candidate site’ for new 39,000-seat domed venue",
+   "iso": "2027-01-01T21:32:20.000Z",
+   "link": "https://footballgroundguide.com/news/2002-world-cup-stadium-chosen-as-candidate-site-for-new-39000-seat-domed-venue.html",
+   "lede": "A stadium steeped in South Korea's sporting history looks set for a major transformation after being selected as a candidate site for a new domed venue that.",
    "edition": "men",
+   "image": "https://footballgroundguide.com/thumbor/s7bQ9bLp_cgB4GpThkeX1VSDgvc=/1200x630/smart/filters:format(webp)/https%3A%2F%2Fmedia.footballgroundguide.com%2Fmain%2F2027%2F01%2FICONSPORT_011423_0120.jpg",
    "emoji": "🔥",
    "bg": "#7a2424"
   }
